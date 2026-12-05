@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.burst\", \"fallback\": \"Picos de Carga\"}",
     "description": [
-      "Clientes **burst** têm picos de carga. Precisas de núcleos de sobra."
+      "Clientes **burst** têm picos de carga. Precisas de núcleos de sobra.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "**Burst** customers have load spikes. You need spare cores.",
+      "",
+      "</details>"
     ],
     "groups": {
       "4 · Hyperscaler": {

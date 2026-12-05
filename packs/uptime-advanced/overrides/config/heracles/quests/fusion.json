@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.fusion\", \"fallback\": \"Fusão\"}",
     "description": [
-      "O **Reator de Fusão**: a energia de uma estrela para o teu datacenter."
+      "O **Reator de Fusão**: a energia de uma estrela para o teu datacenter.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **Fusion Reactor**: the power of a star for your datacenter.",
+      "",
+      "</details>"
     ],
     "groups": {
       "5 · Energia a Sério": {

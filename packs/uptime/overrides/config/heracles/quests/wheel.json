@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.wheel\", \"fallback\": \"Rodar\"}",
     "description": [
-      "O **Create** dá força mecânica. Uma roda de água é o início."
+      "O **Create** dá força mecânica. Uma roda de água é o início.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "**Create** gives mechanical power. A water wheel is the start.",
+      "",
+      "</details>"
     ],
     "groups": {
       "5 · Energia": {

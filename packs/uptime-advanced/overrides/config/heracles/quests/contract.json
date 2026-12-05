@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.contract\", \"fallback\": \"Assinado\"}",
     "description": [
-      "Um contrato **Básico** é o primeiro cliente. Mete-o na consola e mantém a rede ligada."
+      "Um contrato **Básico** é o primeiro cliente. Mete-o na consola e mantém a rede ligada.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "A **Basic** contract is your first customer. Put it in the console and keep the network up.",
+      "",
+      "</details>"
     ],
     "groups": {
       "2 · Startup": {

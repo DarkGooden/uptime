@@ -13,7 +13,17 @@
       "",
       "O modo é **CASUAL**: um rack quente desliga-se até arrefecer, sem perder nada.",
       "",
-      "O Manual (item) e o JEI explicam cada bloco. Marca esta quest para começar."
+      "O Manual (item) e o JEI explicam cada bloco. Marca esta quest para começar.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "You build a **real datacenter**: racks, servers, power, heat and paying customers.",
+      "",
+      "The mode is **CASUAL**: a hot rack shuts down until it cools, losing nothing.",
+      "",
+      "The Manual (item) and JEI explain every block. Check this quest to start.",
+      "",
+      "</details>"
     ],
     "groups": {
       "1 · Garagem": {

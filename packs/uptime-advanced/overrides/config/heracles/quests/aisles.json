@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.aisles\", \"fallback\": \"Corredor Quente, Corredor Frio\"}",
     "description": [
-      "Os **painéis de contenção** separam o ar quente do frio. Os racks ficam mais frescos."
+      "Os **painéis de contenção** separam o ar quente do frio. Os racks ficam mais frescos.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "**Containment panels** separate hot air from cold. Racks run cooler.",
+      "",
+      "</details>"
     ],
     "groups": {
       "4 · Hyperscaler": {

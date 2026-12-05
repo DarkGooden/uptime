@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.enterprise\", \"fallback\": \"Enterprise\"}",
     "description": [
-      "O contrato mais exigente e o que paga melhor. Nada pode falhar."
+      "O contrato mais exigente e o que paga melhor. Nada pode falhar.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The most demanding contract, and the best paid. Nothing may fail.",
+      "",
+      "</details>"
     ],
     "groups": {
       "4 · Hyperscaler": {

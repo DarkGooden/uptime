@@ -10,7 +10,14 @@
     "title": "{\"translate\": \"quest.uptime.controller\", \"fallback\": \"O Controlador\"}",
     "description": [
       "O **Controlador** é o cérebro da rede: só pode haver um por rede.",
-      "No Uptime Advanced leva aço e circuitos avançados do Mekanism (capítulo 5)."
+      "No Uptime Advanced leva aço e circuitos avançados do Mekanism (capítulo 5).",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **Controller** is the network's brain: one per network.",
+      "In Uptime Advanced it takes steel and Mekanism advanced circuits (chapter 5).",
+      "",
+      "</details>"
     ],
     "groups": {
       "1 · Garagem": {

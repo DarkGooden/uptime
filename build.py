@@ -94,7 +94,7 @@ def build(pack_id, download=None, update=False):
             json.dump({"mods": meta["mods"], "versions": {p["slug"]: v["id"] for p, v in
                                                           sorted(resolved.values(), key=lambda pv: pv[0]["slug"])}}, f, indent=1)
             f.write("\n")
-    files, lines = [], []
+    files, lines, wanted = [], [], set()
     for project, version in sorted(resolved.values(), key=lambda pv: pv[0]["title"].lower()):
         f = next((x for x in version["files"] if x["primary"]), version["files"][0])
         env = {"client": side(project["client_side"]), "server": side(project["server_side"])}
@@ -106,6 +106,7 @@ def build(pack_id, download=None, update=False):
         if download and env["server"] != "unsupported":
             os.makedirs(os.path.join(download, "mods"), exist_ok=True)
             target = os.path.join(download, "mods", f["filename"])
+            wanted.add(f["filename"])
             if not os.path.exists(target):
                 data = requests.get(f["url"], headers=HEADERS, timeout=120).content
                 if hashlib.sha1(data).hexdigest() != f["hashes"]["sha1"]:
@@ -126,6 +127,9 @@ def build(pack_id, download=None, update=False):
                     z.write(full, "overrides/" + os.path.relpath(full, base).replace(os.sep, "/"))
         z.write(jar, "overrides/mods/" + os.path.basename(jar))
     if download:
+        for old in os.listdir(os.path.join(download, "mods")):  # a mod taken out of the pack (or an old version)
+            if old.endswith(".jar") and old not in wanted:
+                os.remove(os.path.join(download, "mods", old))
         shutil.copy(jar, os.path.join(download, "mods"))
         for base in (os.path.join(HERE, "shared"), os.path.join(pack_dir, "overrides")):
             if os.path.isdir(base):

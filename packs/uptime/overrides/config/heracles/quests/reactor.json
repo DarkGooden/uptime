@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.reactor\", \"fallback\": \"Reator\"}",
     "description": [
-      "O **Reator** do Powah aguenta um datacenter grande. Precisa de urânio e arrefecimento."
+      "O **Reator** do Powah aguenta um datacenter grande. Precisa de urânio e arrefecimento.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The Powah **Reactor** can carry a large datacenter. It needs uranium and cooling.",
+      "",
+      "</details>"
     ],
     "groups": {
       "5 · Energia": {

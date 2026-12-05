@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.wafer\", \"fallback\": \"Wafers\"}",
     "description": [
-      "O **Puxador de Cristal** faz o lingote de silício e a **Serra** corta-o em wafers."
+      "O **Puxador de Cristal** faz o lingote de silício e a **Serra** corta-o em wafers.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **Crystal Puller** grows the silicon ingot and the **Saw** slices it into wafers.",
+      "",
+      "</details>"
     ],
     "groups": {
       "3 · Fábrica de Chips": {

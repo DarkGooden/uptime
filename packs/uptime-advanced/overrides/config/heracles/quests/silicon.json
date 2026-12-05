@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.silicon\", \"fallback\": \"Silício\"}",
     "description": [
-      "O **Forno de Arco** (multibloco) transforma quartzo em silício metalúrgico."
+      "O **Forno de Arco** (multibloco) transforma quartzo em silício metalúrgico.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **Arc Furnace** (multiblock) turns quartz into metallurgical silicon.",
+      "",
+      "</details>"
     ],
     "groups": {
       "3 · Fábrica de Chips": {

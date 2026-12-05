@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.legend\", \"fallback\": \"Uptime\"}",
     "description": [
-      "Todas as conquistas do datacenter. Parabéns: o teu datacenter é lenda."
+      "Todas as conquistas do datacenter. Parabéns: o teu datacenter é lenda.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "Every datacenter advancement. Congratulations: your datacenter is a legend.",
+      "",
+      "</details>"
     ],
     "groups": {
       "7 · Fim de Jogo": {

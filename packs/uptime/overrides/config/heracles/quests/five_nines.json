@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.five_nines\", \"fallback\": \"Cinco Noves\"}",
     "description": [
-      "99,999% de uptime: cinco minutos de falha por ano. Três contratos Enterprise ao mesmo tempo."
+      "99,999% de uptime: cinco minutos de falha por ano. Três contratos Enterprise ao mesmo tempo.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "99.999% uptime: five minutes of downtime a year. Three Enterprise contracts at once.",
+      "",
+      "</details>"
     ],
     "groups": {
       "7 · Fim de Jogo": {

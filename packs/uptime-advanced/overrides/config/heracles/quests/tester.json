@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.tester\", \"fallback\": \"Binning\"}",
     "description": [
-      "O **Testador de Chips** separa os dies por qualidade. Os melhores dão CPUs Pro."
+      "O **Testador de Chips** separa os dies por qualidade. Os melhores dão CPUs Pro.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **Chip Tester** bins dies by quality. The best become Pro CPUs.",
+      "",
+      "</details>"
     ],
     "groups": {
       "3 · Fábrica de Chips": {

@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.moon\", \"fallback\": \"Um Pequeno Passo\"}",
     "description": [
-      "Aterra na **Lua**."
+      "Aterra na **Lua**.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "Land on the **Moon**.",
+      "",
+      "</details>"
     ],
     "groups": {
       "6 · Espaço": {

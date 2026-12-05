@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.litho\", \"fallback\": \"Vida de Fábrica\"}",
     "description": [
-      "A **Litografia** grava o desenho da máscara no wafer. Daqui sai o primeiro die."
+      "A **Litografia** grava o desenho da máscara no wafer. Daqui sai o primeiro die.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "**Lithography** prints the mask's design onto the wafer. Your first die comes out of it.",
+      "",
+      "</details>"
     ],
     "groups": {
       "3 · Fábrica de Chips": {

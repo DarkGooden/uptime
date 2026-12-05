@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.immersion\", \"fallback\": \"Mergulho\"}",
     "description": [
-      "Servidores dentro de líquido dielétrico: o arrefecimento mais eficiente que há."
+      "Servidores dentro de líquido dielétrico: o arrefecimento mais eficiente que há.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "Servers inside dielectric fluid: the most efficient cooling there is.",
+      "",
+      "</details>"
     ],
     "groups": {
       "4 · Hyperscaler": {

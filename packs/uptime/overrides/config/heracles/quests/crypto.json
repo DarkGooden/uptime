@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.crypto\", \"fallback\": \"Prova de Trabalho\"}",
     "description": [
-      "Com GPUs a **Consola Cripto** mina **DataCoin**. Há halvings: quanto mais cedo, melhor."
+      "Com GPUs a **Consola Cripto** mina **DataCoin**. Há halvings: quanto mais cedo, melhor.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "With GPUs the **Crypto Console** mines **DataCoin**. There are halvings: the earlier, the better.",
+      "",
+      "</details>"
     ],
     "groups": {
       "2 · Startup": {

@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.bigreactor\", \"fallback\": \"Grande Reator\"}",
     "description": [
-      "O **Extreme Reactors** constrói reatores de yellorium do tamanho que quiseres."
+      "O **Extreme Reactors** constrói reatores de yellorium do tamanho que quiseres.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "**Extreme Reactors** builds yellorium reactors of any size you like.",
+      "",
+      "</details>"
     ],
     "groups": {
       "5 · Energia a Sério": {

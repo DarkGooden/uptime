@@ -14,7 +14,18 @@
       "O modo é **HARDCORE**: um rack quente corrompe dados e queima peças, e os clientes saem à 2.ª falha.",
       "As receitas são **realistas**: placas, CPUs, RAM e discos só saem das máquinas.",
       "",
-      "O Manual (item) e o JEI explicam cada bloco. Marca esta quest para começar."
+      "O Manual (item) e o JEI explicam cada bloco. Marca esta quest para começar.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "You build a **real datacenter**: racks, servers, power, heat and paying customers.",
+      "",
+      "The mode is **HARDCORE**: a hot rack corrupts data and burns parts, and customers leave after the 2nd outage.",
+      "Recipes are **realistic**: boards, CPUs, RAM and disks only come out of machines.",
+      "",
+      "The Manual (item) and JEI explain every block. Check this quest to start.",
+      "",
+      "</details>"
     ],
     "groups": {
       "1 · Garagem": {

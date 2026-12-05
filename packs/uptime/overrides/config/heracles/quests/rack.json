@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.rack\", \"fallback\": \"Rack de Servidores\"}",
     "description": [
-      "Um **Rack** leva até 8 servidores. Cada servidor precisa de energia e arrefecimento."
+      "Um **Rack** leva até 8 servidores. Cada servidor precisa de energia e arrefecimento.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "A **Rack** holds up to 8 servers. Each server needs power and cooling.",
+      "",
+      "</details>"
     ],
     "groups": {
       "1 · Garagem": {

@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.gas\", \"fallback\": \"Queimar\"}",
     "description": [
-      "O **Gerador a Gás** com etileno é a primeira energia a sério."
+      "O **Gerador a Gás** com etileno é a primeira energia a sério.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **Gas-Burning Generator** on ethylene is the first serious power.",
+      "",
+      "</details>"
     ],
     "groups": {
       "5 · Energia a Sério": {

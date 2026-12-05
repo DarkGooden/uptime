@@ -28,6 +28,7 @@
  "quest.uptime.legend": "Uptime",
  "quest.uptime.litho": "Vida de Fábrica",
  "quest.uptime.machines": "Oficina",
+ "quest.uptime.machines.sub": "Opcional no Uptime: as receitas simples também fazem chips",
  "quest.uptime.mars": "Planeta Vermelho",
  "quest.uptime.moon": "Um Pequeno Passo",
  "quest.uptime.noc": "Centro de Operações",

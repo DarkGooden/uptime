@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.workbench\", \"fallback\": \"Ciência de Foguetões\"}",
     "description": [
-      "A **Bancada da NASA** do Ad Astra faz foguetões. Começa por juntar aço e combustível."
+      "A **Bancada da NASA** do Ad Astra faz foguetões. Começa por juntar aço e combustível.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "Ad Astra's **NASA Workbench** builds rockets. Start by gathering steel and fuel.",
+      "",
+      "</details>"
     ],
     "groups": {
       "6 · Espaço": {

@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.hyperscale\", \"fallback\": \"Hyperscaler\"}",
     "description": [
-      "Uma sala cheia de racks topo de gama."
+      "Uma sala cheia de racks topo de gama.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "A room full of top-end racks.",
+      "",
+      "</details>"
     ],
     "groups": {
       "7 · Fim de Jogo": {

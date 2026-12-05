@@ -10,7 +10,14 @@
     "title": "{\"translate\": \"quest.uptime.machines\", \"fallback\": \"Oficina\"}",
     "description": [
       "Britadeira, Forno de Ligas, Prensa e Trefiladora: as máquinas base da produção.",
-      "Precisam de **Carcaças de Máquina** (ferro + estanho) e de energia."
+      "Precisam de **Carcaças de Máquina** (ferro + estanho) e de energia.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "Crusher, Alloy Furnace, Press and Wire Drawer: the base production machines.",
+      "They need **Machine Casings** (iron + tin) and power.",
+      "",
+      "</details>"
     ],
     "groups": {
       "3 · Fábrica de Chips": {
@@ -20,7 +27,7 @@
         ]
       }
     },
-    "subtitle": "{\"text\": \"Opcional no Uptime: as receitas simples também fazem chips\"}"
+    "subtitle": "{\"translate\": \"quest.uptime.machines.sub\", \"fallback\": \"Opcional no Uptime: as receitas simples também fazem chips\"}"
   },
   "settings": {
     "hidden": "LOCKED",

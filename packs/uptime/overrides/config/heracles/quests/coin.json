@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.coin\", \"fallback\": \"Primeira Moeda\"}",
     "description": [
-      "Mina a primeira DataCoin. Fica como item ou como saldo da rede."
+      "Mina a primeira DataCoin. Fica como item ou como saldo da rede.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "Mine your first DataCoin. Keep it as an item or as network balance.",
+      "",
+      "</details>"
     ],
     "groups": {
       "2 · Startup": {

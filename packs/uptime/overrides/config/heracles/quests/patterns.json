@@ -10,7 +10,14 @@
     "title": "{\"translate\": \"quest.uptime.patterns\", \"fallback\": \"Ensinar as Máquinas\"}",
     "description": [
       "O **Pattern Provider** e os **Processing Patterns** deixam o autocrafting usar qualquer máquina,",
-      "também de outros mods, com fluidos à entrada e à saída."
+      "também de outros mods, com fluidos à entrada e à saída.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **Pattern Provider** and **Processing Patterns** let autocrafting use any machine,",
+      "from other mods too, with fluids in and out.",
+      "",
+      "</details>"
     ],
     "groups": {
       "2 · Startup": {

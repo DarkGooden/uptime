@@ -10,7 +10,14 @@
     "title": "{\"translate\": \"quest.uptime.parts\", \"fallback\": \"Peças\"}",
     "description": [
       "CPU básico, 16 GB de RAM, o SO de armazenamento e um disco HDD. Saem da Montadora e do Testador de Chips.",
-      "O SO decide o que o servidor faz: **armazenamento**, **computação** ou **hipervisor**."
+      "O SO decide o que o servidor faz: **armazenamento**, **computação** ou **hipervisor**.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "A basic CPU, 16 GB of RAM, the storage OS and an HDD. They come out of the Assembler and the Chip Tester.",
+      "The OS decides what the server does: **storage**, **compute** or **hypervisor**.",
+      "",
+      "</details>"
     ],
     "groups": {
       "3 · Fábrica de Chips": {

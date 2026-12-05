@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.fission\", \"fallback\": \"Fissão\"}",
     "description": [
-      "O **Reator de Fissão**: imensa energia, imenso risco. Vigia a temperatura."
+      "O **Reator de Fissão**: imensa energia, imenso risco. Vigia a temperatura.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **Fission Reactor**: huge power, huge risk. Watch the temperature.",
+      "",
+      "</details>"
     ],
     "groups": {
       "5 · Energia a Sério": {

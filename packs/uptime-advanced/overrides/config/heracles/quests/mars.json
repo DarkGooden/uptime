@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.mars\", \"fallback\": \"Planeta Vermelho\"}",
     "description": [
-      "Um foguetão de nível 2 chega a **Marte**."
+      "Um foguetão de nível 2 chega a **Marte**.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "A tier 2 rocket reaches **Mars**.",
+      "",
+      "</details>"
     ],
     "groups": {
       "6 · Espaço": {

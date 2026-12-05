@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.furnator\", \"fallback\": \"Powah!\"}",
     "description": [
-      "O **Powah** é energia simples: o Furnator queima combustível e dá FE."
+      "O **Powah** é energia simples: o Furnator queima combustível e dá FE.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "**Powah** is simple power: the Furnator burns fuel and gives FE.",
+      "",
+      "</details>"
     ],
     "groups": {
       "5 · Energia": {

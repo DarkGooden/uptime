@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.jit\", \"fallback\": \"Just in Time\"}",
     "description": [
-      "O **Stock Keeper** mantém quantidades e o **Level Emitter** dá redstone quando há pouco."
+      "O **Stock Keeper** mantém quantidades e o **Level Emitter** dá redstone quando há pouco.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **Stock Keeper** keeps quantities up and the **Level Emitter** gives redstone when stock is low.",
+      "",
+      "</details>"
     ],
     "groups": {
       "2 · Startup": {

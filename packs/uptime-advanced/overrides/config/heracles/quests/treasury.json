@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.treasury\", \"fallback\": \"Tesouraria\"}",
     "description": [
-      "Junta DataCoin a sério. O mercado sobe e desce: vende na altura certa."
+      "Junta DataCoin a sério. O mercado sobe e desce: vende na altura certa.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "Stack serious DataCoin. The market goes up and down: sell at the right time.",
+      "",
+      "</details>"
     ],
     "groups": {
       "7 · Fim de Jogo": {

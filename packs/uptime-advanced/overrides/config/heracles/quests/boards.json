@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.boards\", \"fallback\": \"Circuitos Impressos\"}",
     "description": [
-      "O Reator Químico grava **placas de circuito**. Quase tudo no datacenter leva uma."
+      "O Reator Químico grava **placas de circuito**. Quase tudo no datacenter leva uma.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The Chemical Reactor etches **circuit boards**. Almost everything in the datacenter needs one.",
+      "",
+      "</details>"
     ],
     "groups": {
       "1 · Garagem": {

@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.storage_contract\", \"fallback\": \"Armazenamento à Venda\"}",
     "description": [
-      "Clientes de **armazenamento** pagam pelo espaço livre que lhes guardas."
+      "Clientes de **armazenamento** pagam pelo espaço livre que lhes guardas.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "**Storage** customers pay for the free space you keep for them.",
+      "",
+      "</details>"
     ],
     "groups": {
       "4 · Hyperscaler": {

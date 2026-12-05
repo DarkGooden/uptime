@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.san\", \"fallback\": \"SAN\"}",
     "description": [
-      "A **Consola SAN** divide o armazenamento em LUNs e decide quem vê o quê."
+      "A **Consola SAN** divide o armazenamento em LUNs e decide quem vê o quê.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **SAN Console** splits storage into LUNs and decides who sees what.",
+      "",
+      "</details>"
     ],
     "groups": {
       "4 · Hyperscaler": {

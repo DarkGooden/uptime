@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.circuits\", \"fallback\": \"Circuitos Melhores\"}",
     "description": [
-      "O controlador pede circuitos avançados. A Consola Cripto pede circuitos de elite."
+      "O controlador pede circuitos avançados. A Consola Cripto pede circuitos de elite.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The controller takes advanced circuits. The Crypto Console takes elite circuits.",
+      "",
+      "</details>"
     ],
     "groups": {
       "5 · Energia a Sério": {

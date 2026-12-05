@@ -10,7 +10,14 @@
     "title": "{\"translate\": \"quest.uptime.server\", \"fallback\": \"Bare Metal\"}",
     "description": [
       "Um servidor vazio não faz nada: precisa de **CPU**, **RAM**, **sistema operativo** e **discos**.",
-      "Mete as peças no servidor e o servidor no rack."
+      "Mete as peças no servidor e o servidor no rack.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "An empty server does nothing: it needs a **CPU**, **RAM**, an **operating system** and **disks**.",
+      "Put the parts in the server and the server in the rack.",
+      "",
+      "</details>"
     ],
     "groups": {
       "1 · Garagem": {

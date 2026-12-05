@@ -6,10 +6,10 @@ Dois modpacks para **Minecraft 1.21.1 / NeoForge** construídos à volta do [Adv
 |---|---|---|
 | Estilo | Descontraído: constrói bonito, nada se perde | Hardcore: racks que queimam, discos que corrompem, clientes que saem |
 | Datacenter | `CASUAL`, receitas `SIMPLE` | `HARDCORE`, receitas `REALISTIC` (cadeia de chips completa), clientes saem à 2.ª falha |
-| Energia | Create (+ New Age), Powah, Solar Flux | Mekanism + Generators, Extreme Reactors, Immersive Engineering |
+| Energia | Create (+ New Age), Powah (com painéis solares) | Mekanism + Generators, Extreme Reactors, Immersive Engineering |
 | Indústria | Create | Mekanism, Immersive Engineering, Modern Industrialization, Oritech |
 | Logística | Pipez | XNet |
-| Integração (KubeJS) | Racks com chapas de ferro do Create, controlador com um tubo eletrónico | Aço de qualquer mod nos racks e no controlador; circuitos do Mekanism no controlador e na Consola Cripto; núcleo de teletransporte no Gateway Cloud |
+| Integração (KubeJS) | Racks com chapas de ferro do Create, controlador com um tubo eletrónico | Nos dois sentidos: o datacenter precisa de aço e de circuitos do Mekanism, e os computadores dos outros mods precisam de chips do datacenter (ver [Integração](#integração-uptime-advanced)) |
 | Loja do DataCoin | Componentes, latão, aço energizado | Componentes, circuitos finais e polónio do Mekanism |
 | Economia | Contratos pagam o normal; mineração a dobrar (0,002 DC/s por hash) | Ciclo de contrato de 2 min e metade do pagamento; netherite a 64 DC |
 | Quests | 55, em 7 capítulos | 59, em 7 capítulos; as máquinas vêm antes da rede, porque as placas só saem delas |
@@ -41,6 +41,7 @@ Este script descarrega os mods do servidor para `test/<pack>` e arranca um servi
 
 - `QUESTS OK`: cada quest carregou com as tarefas, recompensas e dependências que o `quests.py` gerou. O Heracles descarta sem aviso uma tarefa que não consegue ler, por isso o teste compara as contagens.
 - `QUEST ITEMS OK`: todos os itens usados (tarefas, recompensas, ícones) existem no jogo. O Heracles troca um item desconhecido por ar ou por um mapa, também sem aviso.
+- No log do KubeJS: `11/11 recipe ties applied` e `3/3 recipe rewrites loaded` (Advanced), ou `2/2` (Uptime). Uma ligação de receitas que deixe de funcionar, por exemplo depois de um mod ser atualizado, aparece como aviso.
 
 ## Estrutura
 
@@ -48,6 +49,8 @@ Este script descarrega os mods do servidor para `test/<pack>` e arranca um servi
 - `packs/<pack>/overrides/`: configs (`config/datacenter-common.toml`) e scripts (`kubejs/`).
 - `packs/<pack>/lock.json`: versões fixadas dos mods.
 - `quests.py`: as quests dos dois packs (dados em Python). Gera `overrides/config/heracles/` e as traduções dos títulos em `overrides/kubejs/assets/uptime/lang/`. Não edites os JSON gerados: muda o `quests.py`.
+- `quests_en.py`: o inglês das descrições, linha a linha.
+- `art.py`: gera `art/<pack>/icon.png` (ícone 512×512, desenhado com as texturas do mod) e `art/<pack>/gallery/` (capturas do mod com o nome do pack), para a página do Modrinth.
 - `shared/`: ficheiros comuns aos dois packs.
 
 ## Quests
@@ -56,7 +59,28 @@ Capítulos: **Garagem → Startup → Fábrica de Chips → Hyperscaler → Ener
 
 - **Uptime:** a Fábrica de Chips é opcional, porque as receitas simples fazem os chips na mesa de crafting.
 - **Uptime Advanced:** com as receitas realistas, as placas de circuito só saem do Reator Químico e os CPUs do Testador de Chips. Por isso a Garagem começa nas máquinas e o primeiro servidor fica na Fábrica de Chips. O controlador também depende do Infusor Metalúrgico do Mekanism, por causa da receita do KubeJS.
-- Os títulos têm inglês e português. As descrições estão só em português, porque o Heracles não traduz descrições.
+- Os títulos e subtítulos têm inglês e português. O Heracles não traduz descrições, por isso cada uma tem o texto em português e, por baixo, um bloco **English** que se abre com um clique. As traduções estão em `quests_en.py`, e o build falha se faltar alguma.
+
+## Integração (Uptime Advanced)
+
+O datacenter fica por cima da indústria, e os computadores da indústria passam a usar silício do datacenter:
+
+| Item | Passa a precisar de | Em vez de |
+|---|---|---|
+| Rack, Controlador | aço (`#c:ingots/steel`) | ferro |
+| Controlador | circuito avançado do Mekanism | diamante |
+| Consola Cripto | circuito de elite do Mekanism | ouro |
+| Gateway Cloud | núcleo de teletransporte do Mekanism | pérola do End |
+| Computador avançado (CC: Tweaked) | CPU básico | redstone |
+| Portas de computador do reator e da turbina (Extreme Reactors) | chip controlador | bloco de ouro |
+| Digital Miner (Mekanism) | CPU Pro | circuitos básicos |
+| Drive QIO (Mekanism) | chips NAND | circuitos finais |
+| Drive Array QIO (Mekanism) | chips controladores | circuitos finais |
+| Nucleossintetizador antiprotónico (Mekanism) | CPU Extreme | circuitos finais |
+| Processing Unit (Modern Industrialization) | CPU Pro | ALU |
+| Advanced Computing Engine (Oritech) | wafers de silício do datacenter | wafers do Oritech |
+
+O Digital Miner e o Drive Array QIO (receitas `mek_data` do Mekanism) e o Advanced Computing Engine (Forja Atómica do Oritech) não se conseguem editar com o KubeJS, por isso são substituídos pela receita inteira, com o mesmo id.
 
 ## Equilíbrio
 
@@ -86,5 +110,5 @@ Os valores mudam-se em `packs/<pack>/overrides/config/datacenter-common.toml` (e
 
 ## A seguir
 
-- Mais integração com KubeJS (no Advanced: chips do datacenter nas máquinas de fim de jogo de outros mods).
+- Jogar os dois packs e afinar com a lista acima.
 - Publicar no Modrinth, depois de o Advanced Datacenter estar lá.

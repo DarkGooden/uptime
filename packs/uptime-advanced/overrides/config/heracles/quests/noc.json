@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.noc\", \"fallback\": \"Centro de Operações\"}",
     "description": [
-      "O **Ecrã NOC** mostra gráficos em direto, energia, temperatura e PUE."
+      "O **Ecrã NOC** mostra gráficos em direto, energia, temperatura e PUE.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **NOC Display** shows live graphs, power, temperature and PUE.",
+      "",
+      "</details>"
     ],
     "groups": {
       "4 · Hyperscaler": {

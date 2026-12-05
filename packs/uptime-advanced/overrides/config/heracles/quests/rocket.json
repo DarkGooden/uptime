@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.rocket\", \"fallback\": \"Descolagem\"}",
     "description": [
-      "Um foguetão de nível 1 chega à Lua."
+      "Um foguetão de nível 1 chega à Lua.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "A tier 1 rocket reaches the Moon.",
+      "",
+      "</details>"
     ],
     "groups": {
       "6 · Espaço": {

@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.tape\", \"fallback\": \"Armazenamento a Frio\"}",
     "description": [
-      "A **Biblioteca de Fitas** guarda imenso por pouco: ideal para o que quase não se usa."
+      "A **Biblioteca de Fitas** guarda imenso por pouco: ideal para o que quase não se usa.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **Tape Library** stores a lot for little: ideal for what you rarely touch.",
+      "",
+      "</details>"
     ],
     "groups": {
       "4 · Hyperscaler": {

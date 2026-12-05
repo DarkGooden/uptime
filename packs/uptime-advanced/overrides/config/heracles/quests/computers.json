@@ -10,7 +10,14 @@
     "title": "{\"translate\": \"quest.uptime.computers\", \"fallback\": \"Automatizar a Vigia\"}",
     "description": [
       "Com **CC: Tweaked** e **Advanced Peripherals** podes escrever programas em Lua",
-      "que vigiam os racks e dão alarmes."
+      "que vigiam os racks e dão alarmes.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "With **CC: Tweaked** and **Advanced Peripherals** you can write Lua programs",
+      "that watch the racks and raise alarms.",
+      "",
+      "</details>"
     ],
     "groups": {
       "4 · Hyperscaler": {

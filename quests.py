@@ -1,12 +1,15 @@
 """Generates the Heracles quest book of each pack into packs/<id>/overrides/config/heracles.
 
-Quests are plain data below: shared chapters (the datacenter progression) plus a power chapter per pack. Titles are
-translatable (kubejs/assets/uptime/lang, EN + PT, PT as fallback); Heracles has no translation for descriptions,
-so those are in Portuguese, the pack's main language.
+Quests are plain data below: shared chapters (the datacenter progression) plus a power chapter per pack. Titles and
+subtitles are translatable (kubejs/assets/uptime/lang, EN + PT, PT as fallback); Heracles has no translation for
+descriptions, so those are in Portuguese, the pack's main language, with the English (quests_en.py) in a collapsible
+block underneath.
 
 Usage: python quests.py   (build.py runs it too)
 """
 import json, os, shutil, sys
+
+from quests_en import EN
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 GRID = 36  # pixels between two quest slots
@@ -386,6 +389,16 @@ def reward_json(r):
         return {"type": "heracles:item", "item": {"id": r[1], "count": r[2]}}
     return {"type": "heracles:xp", "xptype": "LEVEL", "amount": r[1]}
 
+def english(line):
+    if not line:
+        return line
+    assert line in EN, f"quests_en.py has no English for: {line}"
+    return EN[line]
+
+def description(lines):
+    """Portuguese, then the English in a <details> block (blank lines around the markdown so it is still parsed)."""
+    return lines + ["", "<details><summary>English</summary>", ""] + [english(l) for l in lines] + ["", "</details>"]
+
 def write(pack_id):
     out = os.path.join(HERE, "packs", pack_id, "overrides", "config", "heracles")
     shutil.rmtree(out, ignore_errors=True)
@@ -403,10 +416,11 @@ def write(pack_id):
             en[key], pt[key] = qd["en"], qd["pt"]
             display = {"icon": {"type": "heracles:item", "item": {"id": qd["icon"], "count": 1}} if not qd["icon"].startswith("#")
                        else {"type": "heracles:item", "item": qd["icon"]},
-                       "title": text(key, qd["pt"]), "description": qd["desc"],
+                       "title": text(key, qd["pt"]), "description": description(qd["desc"]),
                        "groups": {group: {"position": [qd["pos"][0] * GRID, qd["pos"][1] * GRID]}}}
             if qd["sub"]:
-                display["subtitle"] = json.dumps({"text": qd["sub"]}, ensure_ascii=False)
+                en[key + ".sub"], pt[key + ".sub"] = english(qd["sub"]), qd["sub"]
+                display["subtitle"] = text(key + ".sub", qd["sub"])
             quest = {"display": display,
                      "settings": {"hidden": "LOCKED", "unlockNotification": True},
                      "dependencies": qd["deps"],

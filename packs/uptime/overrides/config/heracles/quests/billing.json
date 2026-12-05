@@ -10,7 +10,14 @@
     "title": "{\"translate\": \"quest.uptime.billing\", \"fallback\": \"Primeiros Clientes\"}",
     "description": [
       "A **Consola de Faturação** aceita contratos de alojamento. Os clientes pagam a cada ciclo",
-      "enquanto o SLA de uptime for cumprido. Falhas custam dinheiro."
+      "enquanto o SLA de uptime for cumprido. Falhas custam dinheiro.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **Billing Console** takes hosting contracts. Customers pay every cycle",
+      "as long as the uptime SLA is met. Outages cost money.",
+      "",
+      "</details>"
     ],
     "groups": {
       "2 · Startup": {

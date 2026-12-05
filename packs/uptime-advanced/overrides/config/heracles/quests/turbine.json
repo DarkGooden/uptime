@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.turbine\", \"fallback\": \"Turbina\"}",
     "description": [
-      "Uma **Turbina Industrial** transforma vapor em muito FE."
+      "Uma **Turbina Industrial** transforma vapor em muito FE.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "An **Industrial Turbine** turns steam into lots of FE.",
+      "",
+      "</details>"
     ],
     "groups": {
       "5 · Energia a Sério": {

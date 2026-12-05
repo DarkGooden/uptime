@@ -10,7 +10,14 @@
     "title": "{\"translate\": \"quest.uptime.cloud\", \"fallback\": \"Cabeça nas Nuvens\"}",
     "description": [
       "O **Cloud Gateway** deixa-te chegar à rede a partir de qualquer dimensão, com latência e custo em FE.",
-      "Monta um posto avançado lunar ligado ao datacenter da Terra."
+      "Monta um posto avançado lunar ligado ao datacenter da Terra.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **Cloud Gateway** reaches the network from any dimension, with latency and an FE cost.",
+      "Build a lunar outpost linked to the datacenter on Earth.",
+      "",
+      "</details>"
     ],
     "groups": {
       "6 · Espaço": {

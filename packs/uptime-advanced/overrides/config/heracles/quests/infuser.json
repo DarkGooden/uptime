@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.infuser\", \"fallback\": \"Mekanism\"}",
     "description": [
-      "O **Infusor Metalúrgico** abre o Mekanism e os circuitos de controlo."
+      "O **Infusor Metalúrgico** abre o Mekanism e os circuitos de controlo.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **Metallurgic Infuser** opens up Mekanism and its control circuits.",
+      "",
+      "</details>"
     ],
     "groups": {
       "5 · Energia a Sério": {

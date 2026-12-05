@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.euv\", \"fallback\": \"Ultravioleta Extremo\"}",
     "description": [
-      "A lente **EUV** abre os chips topo de gama."
+      "A lente **EUV** abre os chips topo de gama.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **EUV** lens unlocks the top-end chips.",
+      "",
+      "</details>"
     ],
     "groups": {
       "3 · Fábrica de Chips": {

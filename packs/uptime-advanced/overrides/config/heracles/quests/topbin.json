@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.topbin\", \"fallback\": \"Topo de Gama\"}",
     "description": [
-      "Um **CPU Extreme** ou uma **GPU Pro**: o melhor silício que sabes fazer."
+      "Um **CPU Extreme** ou uma **GPU Pro**: o melhor silício que sabes fazer.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "An **Extreme CPU** or a **Pro GPU**: the best silicon you can make.",
+      "",
+      "</details>"
     ],
     "groups": {
       "3 · Fábrica de Chips": {

@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.cube\", \"fallback\": \"Sem Interrupções\"}",
     "description": [
-      "Uma falha de energia é uma falha de SLA. Os cubos de energia seguram os picos."
+      "Uma falha de energia é uma falha de SLA. Os cubos de energia seguram os picos.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "A power outage is an SLA breach. Energy cubes absorb the spikes.",
+      "",
+      "</details>"
     ],
     "groups": {
       "5 · Energia a Sério": {

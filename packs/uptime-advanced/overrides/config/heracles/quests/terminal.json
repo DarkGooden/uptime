@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.terminal\", \"fallback\": \"Painel Único\"}",
     "description": [
-      "O **Terminal** mostra tudo o que está guardado nos discos da rede. Pesquisa, tira e põe."
+      "O **Terminal** mostra tudo o que está guardado nos discos da rede. Pesquisa, tira e põe.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **Terminal** shows everything stored on the network's disks. Search, take and insert.",
+      "",
+      "</details>"
     ],
     "groups": {
       "1 · Garagem": {

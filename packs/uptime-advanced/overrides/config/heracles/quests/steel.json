@@ -10,7 +10,14 @@
     "title": "{\"translate\": \"quest.uptime.steel\", \"fallback\": \"Aço\"}",
     "description": [
       "Aço entra nos racks e no controlador. O **Forno de Coque** e o **Alto-Forno** do",
-      "Immersive Engineering são o caminho mais curto."
+      "Immersive Engineering são o caminho mais curto.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "Steel goes into racks and the controller. The **Coke Oven** and **Blast Furnace** from",
+      "Immersive Engineering are the shortest path.",
+      "",
+      "</details>"
     ],
     "groups": {
       "5 · Energia a Sério": {

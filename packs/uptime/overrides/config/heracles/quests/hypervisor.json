@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.hypervisor\", \"fallback\": \"Virtualização\"}",
     "description": [
-      "O SO **Hipervisor** junta computação e armazenamento no mesmo servidor."
+      "O SO **Hipervisor** junta computação e armazenamento no mesmo servidor.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **Hypervisor** OS runs compute and storage on the same server.",
+      "",
+      "</details>"
     ],
     "groups": {
       "4 · Hyperscaler": {

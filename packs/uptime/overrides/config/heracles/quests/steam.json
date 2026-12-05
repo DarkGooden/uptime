@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.steam\", \"fallback\": \"A Todo o Vapor\"}",
     "description": [
-      "Motores a vapor dão muito mais força: caldeira, queimador de blaze e água."
+      "Motores a vapor dão muito mais força: caldeira, queimador de blaze e água.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "Steam engines give far more power: boiler, blaze burner and water.",
+      "",
+      "</details>"
     ],
     "groups": {
       "5 · Energia": {

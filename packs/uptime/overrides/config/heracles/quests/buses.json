@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.buses\", \"fallback\": \"Entrada e Saída\"}",
     "description": [
-      "Os **Buses** de importação e exportação ligam a rede a baús e máquinas."
+      "Os **Buses** de importação e exportação ligam a rede a baús e máquinas.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "Import and export **Buses** connect the network to chests and machines.",
+      "",
+      "</details>"
     ],
     "groups": {
       "2 · Startup": {

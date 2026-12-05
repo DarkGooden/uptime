@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.array\", \"fallback\": \"Redundância\"}",
     "description": [
-      "O **Storage Array** junta discos em RAID. Um disco que morre deixa de ser um desastre."
+      "O **Storage Array** junta discos em RAID. Um disco que morre deixa de ser um desastre.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "The **Storage Array** puts disks in RAID. A dead disk is no longer a disaster.",
+      "",
+      "</details>"
     ],
     "groups": {
       "2 · Startup": {

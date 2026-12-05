@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.coil\", \"fallback\": \"Rotação em FE\"}",
     "description": [
-      "O **Create: New Age** transforma rotação em FE para o datacenter."
+      "O **Create: New Age** transforma rotação em FE para o datacenter.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "**Create: New Age** turns rotation into FE for the datacenter.",
+      "",
+      "</details>"
     ],
     "groups": {
       "5 · Energia": {

@@ -10,7 +10,14 @@
     "title": "{\"translate\": \"quest.uptime.cooling\", \"fallback\": \"Mantém-no a Funcionar\"}",
     "description": [
       "Servidores aquecem. Sem ventilação o rack chega a **crítico** e desliga-se.",
-      "Põe ventoinhas e deixa espaço para o ar sair."
+      "Põe ventoinhas e deixa espaço para o ar sair.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "Servers get hot. Without airflow the rack reaches **critical** and shuts down.",
+      "Add fans and leave room for the air to get out.",
+      "",
+      "</details>"
     ],
     "groups": {
       "1 · Garagem": {

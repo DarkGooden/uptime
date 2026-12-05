@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.cleanroom\", \"fallback\": \"Sala Limpa\"}",
     "description": [
-      "Pó estraga chips. Fecha a litografia numa **sala limpa** com filtros HEPA."
+      "Pó estraga chips. Fecha a litografia numa **sala limpa** com filtros HEPA.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "Dust ruins chips. Enclose the lithography in a **clean room** with HEPA filters.",
+      "",
+      "</details>"
     ],
     "groups": {
       "3 · Fábrica de Chips": {

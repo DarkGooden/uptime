@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.solar\", \"fallback\": \"Energia Grátis\"}",
     "description": [
-      "Painéis solares não gastam nada, mas param à noite. Junta baterias."
+      "Painéis solares não gastam nada, mas param à noite. Junta baterias.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "Solar panels cost nothing to run, but stop at night. Add batteries.",
+      "",
+      "</details>"
     ],
     "groups": {
       "5 · Energia": {

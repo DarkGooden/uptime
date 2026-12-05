@@ -10,7 +10,14 @@
     "title": "{\"translate\": \"quest.uptime.power\", \"fallback\": \"Primeira Energia\"}",
     "description": [
       "Tudo gasta FE. O **Gerador a Combustão** queima carvão e chega para começar.",
-      "Liga-o às máquinas com **Cabo de Energia**."
+      "Liga-o às máquinas com **Cabo de Energia**.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "Everything uses FE. The **Combustion Generator** burns coal and is enough to start.",
+      "Hook it up to the machines with **Power Cable**.",
+      "",
+      "</details>"
     ],
     "groups": {
       "1 · Garagem": {

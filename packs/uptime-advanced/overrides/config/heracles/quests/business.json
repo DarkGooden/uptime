@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.business\", \"fallback\": \"Classe Executiva\"}",
     "description": [
-      "Um contrato **Business** paga mais e exige mais uptime."
+      "Um contrato **Business** paga mais e exige mais uptime.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "A **Business** contract pays more and demands more uptime.",
+      "",
+      "</details>"
     ],
     "groups": {
       "2 · Startup": {

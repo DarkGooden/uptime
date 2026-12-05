@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.cells\", \"fallback\": \"Sem Interrupções\"}",
     "description": [
-      "Uma falha de energia é uma falha de SLA. Guarda energia para as noites e os picos."
+      "Uma falha de energia é uma falha de SLA. Guarda energia para as noites e os picos.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "A power outage is an SLA breach. Store energy for the nights and the spikes.",
+      "",
+      "</details>"
     ],
     "groups": {
       "5 · Energia": {

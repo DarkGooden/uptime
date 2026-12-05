@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.fiber\", \"fallback\": \"Fibra\"}",
     "description": [
-      "A **Fibra** liga racks, terminais e buses ao controlador. Acende quando há dados a passar."
+      "A **Fibra** liga racks, terminais e buses ao controlador. Acende quando há dados a passar.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "**Fiber** links racks, terminals and buses to the controller. It lights up when data flows.",
+      "",
+      "</details>"
     ],
     "groups": {
       "1 · Garagem": {

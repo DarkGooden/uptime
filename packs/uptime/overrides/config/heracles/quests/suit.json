@@ -9,7 +9,13 @@
     },
     "title": "{\"translate\": \"quest.uptime.suit\", \"fallback\": \"Fato Espacial\"}",
     "description": [
-      "Lá fora não há ar. Fato espacial completo e oxigénio."
+      "Lá fora não há ar. Fato espacial completo e oxigénio.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "There's no air out there. A full space suit and oxygen.",
+      "",
+      "</details>"
     ],
     "groups": {
       "6 · Espaço": {

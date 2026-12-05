@@ -10,7 +10,14 @@
     "title": "{\"translate\": \"quest.uptime.chiller\", \"fallback\": \"Sangue Frio\"}",
     "description": [
       "Ventoinhas não chegam para muitos racks. **Chillers**, **tanques de imersão** ou uma",
-      "**torre de arrefecimento** levam o calor para fora."
+      "**torre de arrefecimento** levam o calor para fora.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "Fans aren't enough for many racks. **Chillers**, **immersion tanks** or a",
+      "**cooling tower** carry the heat away.",
+      "",
+      "</details>"
     ],
     "groups": {
       "4 · Hyperscaler": {
