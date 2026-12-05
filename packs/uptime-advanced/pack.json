@@ -1,0 +1,16 @@
+{
+ "name": "Uptime Advanced",
+ "version": "1.0.0",
+ "neoforge": "21.1.268",
+ "summary": "The hardcore datacenter pack: Mekanism, Immersive Engineering, Modern Industrialization, Oritech and reactors feed racks that burn, corrupt and lose customers when you slip. Five nines or bust.",
+ "mods": [
+  "jei", "jade", "kubejs", "rhino", "odyssey-quests", "patchouli",
+  "mekanism", "mekanism-generators", "immersiveengineering", "modern-industrialization", "oritech",
+  "extreme-reactors", "zerocore", "xnet",
+  "cc-tweaked", "advancedperipherals", "ad-astra",
+  "storagedrawers", "sophisticated-backpacks",
+  "appleskin", "mouse-tweaks", "fusion-connected-textures",
+  "sodium", "iris"
+ ],
+ "client_optional": ["iris", "sodium"]
+}
