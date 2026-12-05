@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ad_astra:tier_2_rocket",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.mars\", \"fallback\": \"Planeta Vermelho\"}",
+    "description": [
+      "Um foguetão de nível 2 chega a **Marte**."
+    ],
+    "groups": {
+      "6 · Espaço": {
+        "position": [
+          216,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "moon"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:changed_dimension",
+      "to": "ad_astra:mars"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 40
+    }
+  }
+}

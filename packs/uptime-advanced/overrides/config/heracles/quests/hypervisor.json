@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:os_hypervisor",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.hypervisor\", \"fallback\": \"Virtualização\"}",
+    "description": [
+      "O SO **Hipervisor** junta computação e armazenamento no mesmo servidor."
+    ],
+    "groups": {
+      "4 · Hyperscaler": {
+        "position": [
+          216,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "san"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:os_hypervisor",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "datacenter:motherboard_dual",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 20
+    }
+  }
+}

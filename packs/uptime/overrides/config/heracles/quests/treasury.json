@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:wallet",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.treasury\", \"fallback\": \"Tesouraria\"}",
+    "description": [
+      "Junta DataCoin a sério. O mercado sobe e desce: vende na altura certa."
+    ],
+    "groups": {
+      "7 · Fim de Jogo": {
+        "position": [
+          72,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "five_nines"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:datacoin",
+      "amount": 64,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 50
+    }
+  }
+}

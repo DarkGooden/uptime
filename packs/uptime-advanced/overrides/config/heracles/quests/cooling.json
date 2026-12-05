@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:cooling_fan",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.cooling\", \"fallback\": \"Mantém-no a Funcionar\"}",
+    "description": [
+      "Servidores aquecem. Sem ventilação o rack chega a **crítico** e queima peças.",
+      "Põe ventoinhas e deixa espaço para o ar sair."
+    ],
+    "groups": {
+      "1 · Garagem": {
+        "position": [
+          432,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "rack"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:cooling_fan",
+      "amount": 2,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    }
+  }
+}

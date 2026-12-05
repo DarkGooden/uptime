@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:combustion_generator",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.power\", \"fallback\": \"Primeira Energia\"}",
+    "description": [
+      "Tudo no datacenter gasta FE. O **Gerador a Combustão** queima carvão e chega para começar.",
+      "Liga-o com **Cabo de Energia**."
+    ],
+    "groups": {
+      "1 · Garagem": {
+        "position": [
+          72,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "welcome"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:combustion_generator",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "datacenter:power_cable",
+      "amount": 8,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:coal",
+        "count": 32
+      }
+    }
+  }
+}

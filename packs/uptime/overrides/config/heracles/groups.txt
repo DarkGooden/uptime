@@ -1,0 +1,7 @@
+1 · Garagem
+2 · Startup
+3 · Fábrica de Chips
+4 · Hyperscaler
+5 · Energia
+6 · Espaço
+7 · Fim de Jogo

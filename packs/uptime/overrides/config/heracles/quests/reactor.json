@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "powah:reactor_basic",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.reactor\", \"fallback\": \"Reator\"}",
+    "description": [
+      "O **Reator** do Powah aguenta um datacenter grande. Precisa de urânio e arrefecimento."
+    ],
+    "groups": {
+      "5 · Energia": {
+        "position": [
+          144,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "solar"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "powah:reactor_basic",
+      "amount": 36,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "powah:energy_cell_hardened",
+        "count": 1
+      }
+    }
+  }
+}

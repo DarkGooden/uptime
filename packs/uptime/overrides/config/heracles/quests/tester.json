@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:chip_tester",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.tester\", \"fallback\": \"Binning\"}",
+    "description": [
+      "O **Testador de Chips** separa os dies por qualidade. Os melhores dão CPUs Pro."
+    ],
+    "groups": {
+      "3 · Fábrica de Chips": {
+        "position": [
+          288,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "litho"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:chip_tester",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "datacenter:cpu_pro",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 20
+    }
+  }
+}

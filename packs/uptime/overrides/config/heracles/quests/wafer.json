@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:silicon_wafer",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.wafer\", \"fallback\": \"Wafers\"}",
+    "description": [
+      "O **Puxador de Cristal** faz o lingote de silício e a **Serra** corta-o em wafers."
+    ],
+    "groups": {
+      "3 · Fábrica de Chips": {
+        "position": [
+          144,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "silicon"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:crystal_puller_controller",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "datacenter:silicon_wafer",
+      "amount": 4,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:quartz_crucible",
+        "count": 1
+      }
+    }
+  }
+}

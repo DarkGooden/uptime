@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:lithography_controller",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.litho\", \"fallback\": \"Vida de Fábrica\"}",
+    "description": [
+      "A **Litografia** grava o desenho da máscara no wafer. Daqui sai o primeiro die."
+    ],
+    "groups": {
+      "3 · Fábrica de Chips": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "wafer"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:lithography_controller",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "datacenter:fab"
+      ]
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 20
+    }
+  }
+}

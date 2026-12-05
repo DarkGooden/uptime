@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "powah:solar_panel_basic",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.solar\", \"fallback\": \"Energia Grátis\"}",
+    "description": [
+      "Painéis solares não gastam nada, mas param à noite. Junta baterias."
+    ],
+    "groups": {
+      "5 · Energia": {
+        "position": [
+          72,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "furnator"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "powah:solar_panel_basic",
+      "amount": 4,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "datacenter:battery_bank",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 10
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:contract_burst",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.burst\", \"fallback\": \"Picos de Carga\"}",
+    "description": [
+      "Clientes **burst** têm picos de carga. Precisas de núcleos de sobra."
+    ],
+    "groups": {
+      "4 · Hyperscaler": {
+        "position": [
+          360,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "noc"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:contract_burst",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:datacoin",
+        "count": 4
+      }
+    }
+  }
+}

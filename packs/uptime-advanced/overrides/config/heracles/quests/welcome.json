@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:manual",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.welcome\", \"fallback\": \"Bem-vindo ao Uptime\"}",
+    "description": [
+      "Constróis um **datacenter a sério**: racks, servidores, energia, calor e clientes que pagam.",
+      "",
+      "O modo é **HARDCORE**: um rack quente corrompe dados e queima peças, e os clientes saem à 2.ª falha.",
+      "As receitas são **realistas**: placas, CPUs, RAM e discos só saem das máquinas.",
+      "",
+      "O Manual (item) e o JEI explicam cada bloco. Marca esta quest para começar."
+    ],
+    "groups": {
+      "1 · Garagem": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [],
+  "tasks": {
+    "t0": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:manual",
+        "count": 1
+      }
+    }
+  }
+}

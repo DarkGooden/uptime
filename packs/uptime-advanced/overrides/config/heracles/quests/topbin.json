@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:cpu_extreme",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.topbin\", \"fallback\": \"Topo de Gama\"}",
+    "description": [
+      "Um **CPU Extreme** ou uma **GPU Pro**: o melhor silício que sabes fazer."
+    ],
+    "groups": {
+      "3 · Fábrica de Chips": {
+        "position": [
+          432,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "euv"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "datacenter:top_bin"
+      ]
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:datacoin",
+        "count": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:processing_pattern",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.patterns\", \"fallback\": \"Ensinar as Máquinas\"}",
+    "description": [
+      "O **Pattern Provider** e os **Processing Patterns** deixam o autocrafting usar qualquer máquina,",
+      "também de outros mods, com fluidos à entrada e à saída."
+    ],
+    "groups": {
+      "2 · Startup": {
+        "position": [
+          216,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "jit"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:pattern_provider",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "datacenter:processing_pattern",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:processing_pattern",
+        "count": 4
+      }
+    }
+  }
+}

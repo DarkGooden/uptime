@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:chiller",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.chiller\", \"fallback\": \"Sangue Frio\"}",
+    "description": [
+      "Ventoinhas não chegam para muitos racks. **Chillers**, **tanques de imersão** ou uma",
+      "**torre de arrefecimento** levam o calor para fora."
+    ],
+    "groups": {
+      "4 · Hyperscaler": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "business"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "datacenter:keep_cool"
+      ]
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 20
+    }
+  }
+}

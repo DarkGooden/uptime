@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:billing_console",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.billing\", \"fallback\": \"Primeiros Clientes\"}",
+    "description": [
+      "A **Consola de Faturação** aceita contratos de alojamento. Os clientes pagam a cada ciclo",
+      "enquanto o SLA de uptime for cumprido. Falhas custam dinheiro."
+    ],
+    "groups": {
+      "2 · Startup": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "terminal"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:billing_console",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 10
+    }
+  }
+}

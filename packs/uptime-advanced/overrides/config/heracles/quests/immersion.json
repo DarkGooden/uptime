@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:immersion_tank",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.immersion\", \"fallback\": \"Mergulho\"}",
+    "description": [
+      "Servidores dentro de líquido dielétrico: o arrefecimento mais eficiente que há."
+    ],
+    "groups": {
+      "4 · Hyperscaler": {
+        "position": [
+          72,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "chiller"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:immersion_tank",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 20
+    }
+  }
+}

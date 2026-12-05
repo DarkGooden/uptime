@@ -418,7 +418,7 @@ sounds = true
 	#DataCoin mined per second for each hash of mining power (a basic GPU = 1 hash, a pro GPU = 4), before halvings.
 	# Default: 0.001
 	# Range: 0.0 ~ 1000.0
-	cryptoReward = 0.001
+	cryptoReward = 0.002
 	#DataCoin mined in the whole world between halvings of the mining reward (0 = never).
 	# Default: 1000
 	# Range: 0 ~ 100000000
@@ -444,7 +444,7 @@ sounds = true
 	# Range: 0.0 ~ 0.9
 	cryptoSpread = 0.05
 	#The Crypto Console's shop: "<item id>=<price in DataCoin>", up to 9 offers.
-	cryptoShop = ["datacenter:gpu_basic=8", "datacenter:gpu_pro=40", "datacenter:cpu_extreme=30", "datacenter:ram_64gb_ecc=16", "datacenter:nvme_drive=10", "create:brass_ingot=1", "powah:steel_energized=2", "minecraft:diamond=3", "minecraft:netherite_ingot=25"]
+	cryptoShop = ["datacenter:gpu_basic=8", "datacenter:gpu_pro=40", "datacenter:cpu_extreme=30", "datacenter:ram_64gb_ecc=16", "datacenter:nvme_drive=10", "create:brass_ingot=1", "powah:steel_energized=2", "minecraft:diamond=3", "minecraft:netherite_ingot=40"]
 	#Cloud rental: DataCoin one rental costs (0 = no cloud rental).
 	# Default: 5
 	# Range: 0 ~ 1000000

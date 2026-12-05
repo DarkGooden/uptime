@@ -330,7 +330,7 @@ sounds = true
 	#Length of a customer contract's billing cycle, in seconds (1200 = one Minecraft day).
 	# Default: 1200
 	# Range: 10 ~ 1000000
-	contractCycle = 1200
+	contractCycle = 2400
 	#Cycles below the SLA after which the customer cancels the contract.
 	# Default: 3
 	# Range: 1 ~ 1000
@@ -352,7 +352,7 @@ sounds = true
 	#Basic contract: currency items per cycle.
 	# Default: 2
 	# Range: 0 ~ 10000
-	contractBasicPay = 2
+	contractBasicPay = 1
 	#Business contract: CPU cores reserved.
 	# Default: 32
 	# Range: 0 ~ 100000
@@ -364,7 +364,7 @@ sounds = true
 	#Business contract: currency items per cycle.
 	# Default: 8
 	# Range: 0 ~ 10000
-	contractBusinessPay = 8
+	contractBusinessPay = 4
 	#Enterprise contract: CPU cores reserved.
 	# Default: 128
 	# Range: 0 ~ 100000
@@ -376,7 +376,7 @@ sounds = true
 	#Enterprise contract: currency items per cycle.
 	# Default: 32
 	# Range: 0 ~ 10000
-	contractEnterprisePay = 32
+	contractEnterprisePay = 16
 	#Storage contract: free storage (items; 1000 mB of a fluid = 1) the network must keep for the customer.
 	# Default: 262144
 	# Range: 0 ~ 1000000000
@@ -388,7 +388,7 @@ sounds = true
 	#Storage contract: currency items per cycle.
 	# Default: 8
 	# Range: 0 ~ 10000
-	contractStoragePay = 6
+	contractStoragePay = 3
 	#Burst contract: CPU cores reserved all the time.
 	# Default: 16
 	# Range: 0 ~ 100000
@@ -412,7 +412,7 @@ sounds = true
 	#Burst contract: currency items per cycle.
 	# Default: 12
 	# Range: 0 ~ 10000
-	contractBurstPay = 12
+	contractBurstPay = 6
 
 [crypto]
 	#DataCoin mined per second for each hash of mining power (a basic GPU = 1 hash, a pro GPU = 4), before halvings.
@@ -444,7 +444,7 @@ sounds = true
 	# Range: 0.0 ~ 0.9
 	cryptoSpread = 0.05
 	#The Crypto Console's shop: "<item id>=<price in DataCoin>", up to 9 offers.
-	cryptoShop = ["datacenter:gpu_basic=10", "datacenter:gpu_pro=50", "datacenter:cpu_extreme=40", "datacenter:ram_64gb_ecc=20", "datacenter:nvme_drive=12", "datacenter:euv_lens=150", "mekanism:ultimate_control_circuit=60", "mekanism:pellet_polonium=80", "minecraft:netherite_ingot=30"]
+	cryptoShop = ["datacenter:gpu_basic=10", "datacenter:gpu_pro=50", "datacenter:cpu_extreme=40", "datacenter:ram_64gb_ecc=20", "datacenter:nvme_drive=12", "datacenter:euv_lens=150", "mekanism:ultimate_control_circuit=60", "mekanism:pellet_polonium=80", "minecraft:netherite_ingot=64"]
 	#Cloud rental: DataCoin one rental costs (0 = no cloud rental).
 	# Default: 5
 	# Range: 0 ~ 1000000

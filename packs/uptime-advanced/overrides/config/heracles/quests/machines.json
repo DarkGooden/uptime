@@ -1,0 +1,66 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:crusher",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.machines\", \"fallback\": \"Oficina\"}",
+    "description": [
+      "Britadeira, Forno de Ligas, Prensa e Trefiladora: as máquinas base da produção.",
+      "Precisam de **Carcaças de Máquina** (ferro + estanho) e de energia."
+    ],
+    "groups": {
+      "1 · Garagem": {
+        "position": [
+          144,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "power"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:crusher",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "datacenter:alloy_furnace",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "datacenter:metal_press",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t3": {
+      "type": "heracles:item",
+      "item": "datacenter:wiremill",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:copper_plate",
+        "count": 16
+      }
+    }
+  }
+}

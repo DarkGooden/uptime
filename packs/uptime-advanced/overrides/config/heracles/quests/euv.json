@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:euv_lens",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.euv\", \"fallback\": \"Ultravioleta Extremo\"}",
+    "description": [
+      "A lente **EUV** abre os chips topo de gama."
+    ],
+    "groups": {
+      "3 · Fábrica de Chips": {
+        "position": [
+          360,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "tester",
+    "cleanroom"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "datacenter:euv"
+      ]
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 30
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:contract_enterprise",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.enterprise\", \"fallback\": \"Enterprise\"}",
+    "description": [
+      "O contrato mais exigente e o que paga melhor. Nada pode falhar."
+    ],
+    "groups": {
+      "4 · Hyperscaler": {
+        "position": [
+          432,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "burst",
+    "storage_contract"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:contract_enterprise",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:datacoin",
+        "count": 16
+      }
+    }
+  }
+}

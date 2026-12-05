@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "mekanismgenerators:gas_burning_generator",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.gas\", \"fallback\": \"Queimar\"}",
+    "description": [
+      "O **Gerador a Gás** com etileno é a primeira energia a sério."
+    ],
+    "groups": {
+      "5 · Energia a Sério": {
+        "position": [
+          72,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "infuser"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "mekanismgenerators:gas_burning_generator",
+      "amount": 2,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 20
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "immersiveengineering:coke_oven",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.steel\", \"fallback\": \"Aço\"}",
+    "description": [
+      "Aço entra nos racks e no controlador. O **Forno de Coque** e o **Alto-Forno** do",
+      "Immersive Engineering são o caminho mais curto."
+    ],
+    "groups": {
+      "5 · Energia a Sério": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "#c:ingots/steel",
+      "amount": 32,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "immersiveengineering:coke",
+        "count": 16
+      }
+    }
+  }
+}

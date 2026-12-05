@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "powah:energy_cell_hardened",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.cells\", \"fallback\": \"Sem Interrupções\"}",
+    "description": [
+      "Uma falha de energia é uma falha de SLA. Guarda energia para as noites e os picos."
+    ],
+    "groups": {
+      "5 · Energia": {
+        "position": [
+          216,
+          36
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "reactor",
+    "steam"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "powah:energy_cell_hardened",
+      "amount": 2,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 20
+    }
+  }
+}

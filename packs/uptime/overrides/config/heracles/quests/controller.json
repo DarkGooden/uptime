@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:controller",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.controller\", \"fallback\": \"O Controlador\"}",
+    "description": [
+      "O **Controlador** é o cérebro da rede: só pode haver um por rede.",
+      "Tudo o que ligares a ele com fibra passa a fazer parte do datacenter."
+    ],
+    "groups": {
+      "1 · Garagem": {
+        "position": [
+          144,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "power"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:controller",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    }
+  }
+}

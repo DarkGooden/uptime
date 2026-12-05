@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:noc_display",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.noc\", \"fallback\": \"Centro de Operações\"}",
+    "description": [
+      "O **Ecrã NOC** mostra gráficos em direto, energia, temperatura e PUE."
+    ],
+    "groups": {
+      "4 · Hyperscaler": {
+        "position": [
+          288,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "san"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:noc_display",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 20
+    }
+  }
+}

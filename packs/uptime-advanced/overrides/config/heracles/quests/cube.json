@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "mekanism:elite_energy_cube",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.cube\", \"fallback\": \"Sem Interrupções\"}",
+    "description": [
+      "Uma falha de energia é uma falha de SLA. Os cubos de energia seguram os picos."
+    ],
+    "groups": {
+      "5 · Energia a Sério": {
+        "position": [
+          288,
+          36
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "fission",
+    "turbine"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "mekanism:elite_energy_cube",
+      "amount": 2,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 20
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:fiber_cable",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.fiber\", \"fallback\": \"Fibra\"}",
+    "description": [
+      "A **Fibra** liga racks, terminais e buses ao controlador. Acende quando há dados a passar."
+    ],
+    "groups": {
+      "1 · Garagem": {
+        "position": [
+          144,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "controller"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:fiber_cable",
+      "amount": 16,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:fiber_cable",
+        "count": 16
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:server_rack",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.rack\", \"fallback\": \"Rack de Servidores\"}",
+    "description": [
+      "Um **Rack** leva até 8 servidores. Os servidores e as peças fazem-se no capítulo 3."
+    ],
+    "groups": {
+      "1 · Garagem": {
+        "position": [
+          360,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "controller"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:server_rack",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:noc_display",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.legend\", \"fallback\": \"Uptime\"}",
+    "description": [
+      "Todas as conquistas do datacenter. Parabéns: o teu datacenter é lenda."
+    ],
+    "groups": {
+      "7 · Fim de Jogo": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "hyperscale"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "datacenter:top_bin",
+        "datacenter:untethered",
+        "datacenter:recipe_book",
+        "datacenter:cold_storage",
+        "datacenter:keep_cool",
+        "datacenter:uptime"
+      ]
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:nether_star",
+        "count": 1
+      }
+    },
+    "r1": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 100
+    }
+  }
+}

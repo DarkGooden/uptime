@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ad_astra:nasa_workbench",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.workbench\", \"fallback\": \"Ciência de Foguetões\"}",
+    "description": [
+      "A **Bancada da NASA** do Ad Astra faz foguetões. Começa por juntar aço e combustível."
+    ],
+    "groups": {
+      "6 · Espaço": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "business"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "ad_astra:nasa_workbench",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "ad_astra:launch_pad",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ad_astra:steel_ingot",
+        "count": 8
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:stock_keeper",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.jit\", \"fallback\": \"Just in Time\"}",
+    "description": [
+      "O **Stock Keeper** mantém quantidades e o **Level Emitter** dá redstone quando há pouco."
+    ],
+    "groups": {
+      "2 · Startup": {
+        "position": [
+          144,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "buses"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "datacenter:just_in_time"
+      ]
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 10
+    }
+  }
+}

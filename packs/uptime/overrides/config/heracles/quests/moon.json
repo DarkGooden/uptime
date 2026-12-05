@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ad_astra:desh_ingot",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.moon\", \"fallback\": \"Um Pequeno Passo\"}",
+    "description": [
+      "Aterra na **Lua**."
+    ],
+    "groups": {
+      "6 · Espaço": {
+        "position": [
+          144,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "rocket",
+    "suit"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:changed_dimension",
+      "to": "ad_astra:moon"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 30
+    }
+  }
+}

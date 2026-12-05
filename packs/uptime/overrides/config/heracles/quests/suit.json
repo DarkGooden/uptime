@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ad_astra:space_suit",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.suit\", \"fallback\": \"Fato Espacial\"}",
+    "description": [
+      "Lá fora não há ar. Fato espacial completo e oxigénio."
+    ],
+    "groups": {
+      "6 · Espaço": {
+        "position": [
+          0,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "workbench"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "ad_astra:space_helmet",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "ad_astra:space_suit",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 10
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:cleanroom_casing",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.cleanroom\", \"fallback\": \"Sala Limpa\"}",
+    "description": [
+      "Pó estraga chips. Fecha a litografia numa **sala limpa** com filtros HEPA."
+    ],
+    "groups": {
+      "3 · Fábrica de Chips": {
+        "position": [
+          216,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "litho"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:cleanroom_casing",
+      "amount": 16,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "datacenter:hepa_filter",
+      "amount": 2,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:cleanroom_glass",
+        "count": 8
+      }
+    }
+  }
+}

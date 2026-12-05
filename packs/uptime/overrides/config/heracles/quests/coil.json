@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create_new_age:generator_coil",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.coil\", \"fallback\": \"Rotação em FE\"}",
+    "description": [
+      "O **Create: New Age** transforma rotação em FE para o datacenter."
+    ],
+    "groups": {
+      "5 · Energia": {
+        "position": [
+          72,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "wheel"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "create_new_age:generator_coil",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 10
+    }
+  }
+}

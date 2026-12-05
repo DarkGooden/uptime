@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:circuit_board",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.boards\", \"fallback\": \"Circuitos Impressos\"}",
+    "description": [
+      "O Reator Químico grava **placas de circuito**. Quase tudo no datacenter leva uma."
+    ],
+    "groups": {
+      "1 · Garagem": {
+        "position": [
+          288,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "assembly"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:circuit_board",
+      "amount": 8,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:copper_clad_board",
+        "count": 4
+      }
+    }
+  }
+}

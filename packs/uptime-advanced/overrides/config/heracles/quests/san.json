@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:san_console",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.san\", \"fallback\": \"SAN\"}",
+    "description": [
+      "A **Consola SAN** divide o armazenamento em LUNs e decide quem vê o quê."
+    ],
+    "groups": {
+      "4 · Hyperscaler": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "tape"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:san_console",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 20
+    }
+  }
+}

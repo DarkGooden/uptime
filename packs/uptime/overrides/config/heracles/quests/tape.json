@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:tape_library",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.tape\", \"fallback\": \"Armazenamento a Frio\"}",
+    "description": [
+      "A **Biblioteca de Fitas** guarda imenso por pouco: ideal para o que quase não se usa."
+    ],
+    "groups": {
+      "4 · Hyperscaler": {
+        "position": [
+          144,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "aisles"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:tape_library",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "datacenter:cold_storage"
+      ]
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:lto_tape",
+        "count": 2
+      }
+    }
+  }
+}

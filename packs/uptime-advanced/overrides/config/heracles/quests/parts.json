@@ -1,0 +1,64 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:cpu_basic",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.parts\", \"fallback\": \"Peças\"}",
+    "description": [
+      "CPU básico, 16 GB de RAM, o SO de armazenamento e um disco HDD. Saem da Montadora e do Testador de Chips.",
+      "O SO decide o que o servidor faz: **armazenamento**, **computação** ou **hipervisor**."
+    ],
+    "groups": {
+      "3 · Fábrica de Chips": {
+        "position": [
+          288,
+          144
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "server"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:cpu_basic",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "datacenter:ram_16gb",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "datacenter:os_storage",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t3": {
+      "type": "heracles:item",
+      "item": "datacenter:hdd_drive",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 10
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ad_astra:tier_1_rocket",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.rocket\", \"fallback\": \"Descolagem\"}",
+    "description": [
+      "Um foguetão de nível 1 chega à Lua."
+    ],
+    "groups": {
+      "6 · Espaço": {
+        "position": [
+          72,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "workbench"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "ad_astra:tier_1_rocket",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 20
+    }
+  }
+}

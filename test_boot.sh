@@ -6,9 +6,28 @@ set -uo pipefail
 cd "$(dirname "$0")"
 PACK=$1
 DIR=$(pwd)/test/$PACK
+rm -rf "$DIR/config/heracles"   # quests come only from the pack
 python build.py "$PACK" --download "$DIR" >/dev/null || exit 1
 rm -f "$DIR"/mods/advanced-datacenter-*.jar   # the dev environment loads the mod from source
 rm -rf "$DIR/world" "$DIR/logs"
+# Heracles drops a task or reward it cannot read without an error: log what it loaded, compared below with quests.py
+mkdir -p "$DIR/kubejs/server_scripts"
+{ printf 'const QUEST_ITEMS = %s\n' "$(python quests.py --items "$PACK" | tr -d '\r')"; cat <<'JS'
+ServerEvents.loaded(event => {
+  // Heracles turns an unknown reward item into air and an unknown icon into a map, silently
+  const ITEMS = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM
+  const RL = Java.loadClass('net.minecraft.resources.ResourceLocation')
+  QUEST_ITEMS.forEach(id => { if (!ITEMS.containsKey(RL.parse(id))) console.warn(`QUESTITEM missing ${id}`) })
+  const QH = Java.loadClass('earth.terrarium.heracles.common.handlers.quests.QuestHandler')
+  const it = QH.quests().entrySet().iterator()
+  while (it.hasNext()) {
+    let e = it.next()
+    let q = e.getValue()
+    console.info(`QUESTCHECK ${e.getKey()} tasks=${q.tasks().size()} rewards=${q.rewards().size()} deps=${q.dependencies().size()}`)
+  }
+})
+JS
+} > "$DIR/kubejs/server_scripts/zz_questcheck.js"
 echo "eula=true" > "$DIR/eula.txt"
 printf 'online-mode=false\nserver-port=25599\nlevel-name=world\nspawn-monsters=false\n' > "$DIR/server.properties"
 LOG=$DIR/boot.log
@@ -23,4 +42,13 @@ grep -oE "Done \([0-9.,]+s\)!" "$LOG" && echo "BOOT OK"
 powershell -NoProfile -Command "Get-CimInstance Win32_Process | Where-Object { (\$_.Name -match 'java') -and \$_.CommandLine -match 'datacenter' -and \$_.CommandLine -notmatch 'GradleDaemon' } | ForEach-Object { Stop-Process -Id \$_.ProcessId -Force }" || true
 sleep 3
 echo "--- errors"; grep -E "/ERROR\]|Exception|Missing or unsupported" "$LOG" | grep -v "No key layers" | cut -c1-260 | head -25
+echo "--- quests"
+grep -hoE "QUESTCHECK .*" "$DIR"/logs/kubejs/server.log 2>/dev/null | sed 's/^QUESTCHECK //' | sort > "$DIR/quests.loaded"
+python quests.py --expected "$PACK" | tr -d '\r' > "$DIR/quests.expected"
+if diff "$DIR/quests.expected" "$DIR/quests.loaded" > "$DIR/quests.diff"; then
+  echo "QUESTS OK: $(wc -l < "$DIR/quests.loaded") loaded as generated"
+else
+  echo "QUESTS DIFFER (expected < > loaded):"; head -20 "$DIR/quests.diff"
+fi
+grep -hoE "QUESTITEM .*" "$DIR"/logs/kubejs/server.log 2>/dev/null || echo "QUEST ITEMS OK: every item id exists"
 echo "--- kubejs"; grep -hE "ERROR|WARN|\[Uptime" "$DIR"/logs/kubejs/server.log 2>/dev/null | cut -c1-260 | head -20

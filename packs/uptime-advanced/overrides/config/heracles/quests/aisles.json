@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:containment_panel",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.aisles\", \"fallback\": \"Corredor Quente, Corredor Frio\"}",
+    "description": [
+      "Os **painéis de contenção** separam o ar quente do frio. Os racks ficam mais frescos."
+    ],
+    "groups": {
+      "4 · Hyperscaler": {
+        "position": [
+          72,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "chiller"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:containment_panel",
+      "amount": 8,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:containment_panel",
+        "count": 8
+      }
+    }
+  }
+}

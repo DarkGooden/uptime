@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:terminal",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.terminal\", \"fallback\": \"Painel Único\"}",
+    "description": [
+      "O **Terminal** mostra tudo o que está guardado nos discos da rede. Pesquisa, tira e põe."
+    ],
+    "groups": {
+      "1 · Garagem": {
+        "position": [
+          216,
+          144
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "fiber"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:terminal",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 5
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:cloud_gateway",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.cloud\", \"fallback\": \"Cabeça nas Nuvens\"}",
+    "description": [
+      "O **Cloud Gateway** deixa-te chegar à rede a partir de qualquer dimensão, com latência e custo em FE.",
+      "Monta um posto avançado lunar ligado ao datacenter da Terra."
+    ],
+    "groups": {
+      "6 · Espaço": {
+        "position": [
+          216,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "moon"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:cloud_gateway",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "datacenter:cloud_terminal",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:cloud_link_card",
+        "count": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:storage_array",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.array\", \"fallback\": \"Redundância\"}",
+    "description": [
+      "O **Storage Array** junta discos em RAID. Um disco que morre deixa de ser um desastre."
+    ],
+    "groups": {
+      "2 · Startup": {
+        "position": [
+          0,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "terminal"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:storage_array",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:hdd_drive",
+        "count": 2
+      }
+    }
+  }
+}

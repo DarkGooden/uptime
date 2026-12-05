@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:server_rack",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.hyperscale\", \"fallback\": \"Hyperscaler\"}",
+    "description": [
+      "Uma sala cheia de racks topo de gama."
+    ],
+    "groups": {
+      "7 · Fim de Jogo": {
+        "position": [
+          144,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "treasury"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:server_rack",
+      "amount": 16,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "datacenter:cpu_extreme",
+      "amount": 8,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 100
+    }
+  }
+}

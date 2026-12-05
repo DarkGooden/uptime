@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:server_1u",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.server\", \"fallback\": \"Bare Metal\"}",
+    "description": [
+      "Um servidor vazio não faz nada: precisa de **CPU**, **RAM**, **sistema operativo** e **discos**.",
+      "Mete as peças no servidor e o servidor no rack."
+    ],
+    "groups": {
+      "1 · Garagem": {
+        "position": [
+          288,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "rack"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:server_1u",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:hdd_drive",
+        "count": 1
+      }
+    }
+  }
+}

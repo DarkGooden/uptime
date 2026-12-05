@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:metallurgical_silicon",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.silicon\", \"fallback\": \"Silício\"}",
+    "description": [
+      "O **Forno de Arco** (multibloco) transforma quartzo em silício metalúrgico."
+    ],
+    "groups": {
+      "3 · Fábrica de Chips": {
+        "position": [
+          72,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "machines"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:arc_furnace_controller",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "datacenter:metallurgical_silicon",
+      "amount": 8,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:graphite_electrode",
+        "count": 2
+      }
+    }
+  }
+}

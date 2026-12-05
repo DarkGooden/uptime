@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "computercraft:computer_advanced",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.computers\", \"fallback\": \"Automatizar a Vigia\"}",
+    "description": [
+      "Com **CC: Tweaked** e **Advanced Peripherals** podes escrever programas em Lua",
+      "que vigiam os racks e dão alarmes."
+    ],
+    "groups": {
+      "4 · Hyperscaler": {
+        "position": [
+          288,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "noc"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "computercraft:computer_advanced",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "computercraft:monitor_advanced",
+      "amount": 4,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "computercraft:wired_modem",
+        "count": 4
+      }
+    }
+  }
+}

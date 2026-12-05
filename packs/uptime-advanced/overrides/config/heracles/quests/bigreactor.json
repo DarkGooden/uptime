@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "bigreactors:basic_reactorcontroller",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.bigreactor\", \"fallback\": \"Grande Reator\"}",
+    "description": [
+      "O **Extreme Reactors** constrói reatores de yellorium do tamanho que quiseres."
+    ],
+    "groups": {
+      "5 · Energia a Sério": {
+        "position": [
+          144,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "gas"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "bigreactors:basic_reactorcontroller",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "bigreactors:yellorium_ingot",
+      "amount": 16,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "bigreactors:yellorium_ingot",
+        "count": 8
+      }
+    }
+  }
+}

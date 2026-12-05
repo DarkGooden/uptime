@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:contract_enterprise",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.five_nines\", \"fallback\": \"Cinco Noves\"}",
+    "description": [
+      "99,999% de uptime: cinco minutos de falha por ano. Três contratos Enterprise ao mesmo tempo."
+    ],
+    "groups": {
+      "7 · Fim de Jogo": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "enterprise"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:contract_enterprise",
+      "amount": 3,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:datacoin",
+        "count": 32
+      }
+    }
+  }
+}

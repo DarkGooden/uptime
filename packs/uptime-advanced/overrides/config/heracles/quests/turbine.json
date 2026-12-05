@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "mekanismgenerators:turbine_casing",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.turbine\", \"fallback\": \"Turbina\"}",
+    "description": [
+      "Uma **Turbina Industrial** transforma vapor em muito FE."
+    ],
+    "groups": {
+      "5 · Energia a Sério": {
+        "position": [
+          216,
+          72
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "bigreactor"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "mekanismgenerators:turbine_casing",
+      "amount": 32,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "mekanismgenerators:turbine_rotor",
+      "amount": 4,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 30
+    }
+  }
+}

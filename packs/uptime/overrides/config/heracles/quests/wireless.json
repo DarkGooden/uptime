@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:wireless_terminal",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.wireless\", \"fallback\": \"Sem Fios\"}",
+    "description": [
+      "O **Terminal Sem Fios** leva a rede no bolso."
+    ],
+    "groups": {
+      "6 · Espaço": {
+        "position": [
+          288,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "cloud"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "datacenter:untethered"
+      ]
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:xp",
+      "xptype": "LEVEL",
+      "amount": 20
+    }
+  }
+}
