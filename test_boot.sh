@@ -1,10 +1,12 @@
 #!/usr/bin/env bash
 # Boots a dedicated server with a pack's mods (through the Advanced Datacenter dev environment in ../datacenter),
 # waits for "Done", runs a couple of commands, and prints errors and the KubeJS log.
-# Usage: JAVA_HOME=<jdk21> ./test_boot.sh <pack id>
+# Usage: JAVA_HOME=<jdk21> ./test_boot.sh <pack id> [--playtest]
+#   --playtest  also runs playtest.js: one simulated hour of play (DataCoin, contract pay, rack heat)
 set -uo pipefail
 cd "$(dirname "$0")"
 PACK=$1
+PLAYTEST=${2:-}
 DIR=$(pwd)/test/$PACK
 rm -rf "$DIR/config/heracles"   # quests come only from the pack
 python build.py "$PACK" --download "$DIR" >/dev/null || exit 1
@@ -28,6 +30,8 @@ ServerEvents.loaded(event => {
 })
 JS
 } > "$DIR/kubejs/server_scripts/zz_questcheck.js"
+rm -f "$DIR/kubejs/server_scripts/zz_playtest.js"
+[ "$PLAYTEST" = "--playtest" ] && cp playtest.js "$DIR/kubejs/server_scripts/zz_playtest.js"
 echo "eula=true" > "$DIR/eula.txt"
 printf 'online-mode=false\nserver-port=25599\nlevel-name=world\nspawn-monsters=false\n' > "$DIR/server.properties"
 LOG=$DIR/boot.log
@@ -39,6 +43,13 @@ until grep -qE "Done \([0-9.,]+s\)!" "$LOG" 2>/dev/null; do
   sleep 5
 done
 grep -oE "Done \([0-9.,]+s\)!" "$LOG" && echo "BOOT OK"
+if [ "$PLAYTEST" = "--playtest" ]; then
+  end=$((SECONDS + 900))
+  until grep -q "PLAYTEST_DONE" "$DIR/logs/kubejs/server.log" 2>/dev/null; do
+    if (( SECONDS > end )); then echo "PLAYTEST TIMEOUT"; break; fi
+    sleep 5
+  done
+fi
 powershell -NoProfile -Command "Get-CimInstance Win32_Process | Where-Object { (\$_.Name -match 'java') -and \$_.CommandLine -match 'datacenter' -and \$_.CommandLine -notmatch 'GradleDaemon' } | ForEach-Object { Stop-Process -Id \$_.ProcessId -Force }" || true
 sleep 3
 echo "--- errors"; grep -E "/ERROR\]|Exception|Missing or unsupported" "$LOG" | grep -v "No key layers" | cut -c1-260 | head -25
@@ -52,3 +63,6 @@ else
 fi
 grep -hoE "QUESTITEM .*" "$DIR"/logs/kubejs/server.log 2>/dev/null || echo "QUEST ITEMS OK: every item id exists"
 echo "--- kubejs"; grep -hE "ERROR|WARN|\[Uptime" "$DIR"/logs/kubejs/server.log 2>/dev/null | cut -c1-260 | head -20
+if [ "$PLAYTEST" = "--playtest" ]; then
+  echo "--- playtest"; grep -hoE "PLAYTEST .*" "$DIR"/logs/kubejs/server.log; grep -hE "Sprint completed" "$LOG" | sed 's/^.*\]: //'
+fi

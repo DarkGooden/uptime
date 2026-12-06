@@ -61,6 +61,10 @@ EN = {
         "as long as the uptime SLA is met. Outages cost money and customers.",
     "Um contrato **Básico** é o primeiro cliente. Mete-o na consola e mantém a rede ligada.":
         "A **Basic** contract is your first customer. Put it in the console and keep the network up.",
+    "O pagamento vai para os LUNs do autocrafting, e no Advanced tens de os mapear numa **Consola SAN**.":
+        "The pay goes to the autocrafting LUNs, and in Advanced you have to map them in a **SAN Console**.",
+    "Sem isso o cliente fica a dever: não se perde, paga tudo quando mapeares.":
+        "Until then the customer owes you: nothing is lost, they pay it all once you map them.",
     "O **Storage Array** junta discos em RAID. Um disco que morre deixa de ser um desastre.":
         "The **Storage Array** puts disks in RAID. A dead disk is no longer a disaster.",
     "Os **Buses** de importação e exportação ligam a rede a baús e máquinas.":

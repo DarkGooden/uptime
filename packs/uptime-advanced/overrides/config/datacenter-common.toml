@@ -55,7 +55,7 @@ sounds = true
 	#Degrees per tick removed by each adjacent cooling fan.
 	# Default: 0.05
 	# Range: 0.0 ~ 10.0
-	fanCooling = 0.05
+	fanCooling = 0.025
 	#Above this temperature the rack is throttled: no new items are written to it.
 	# Default: 70.0
 	# Range: 21.0 ~ 1000.0
@@ -330,7 +330,7 @@ sounds = true
 	#Length of a customer contract's billing cycle, in seconds (1200 = one Minecraft day).
 	# Default: 1200
 	# Range: 10 ~ 1000000
-	contractCycle = 2400
+	contractCycle = 1200
 	#Cycles below the SLA after which the customer cancels the contract.
 	# Default: 3
 	# Range: 1 ~ 1000
@@ -352,7 +352,7 @@ sounds = true
 	#Basic contract: currency items per cycle.
 	# Default: 2
 	# Range: 0 ~ 10000
-	contractBasicPay = 1
+	contractBasicPay = 4
 	#Business contract: CPU cores reserved.
 	# Default: 32
 	# Range: 0 ~ 100000
@@ -364,7 +364,7 @@ sounds = true
 	#Business contract: currency items per cycle.
 	# Default: 8
 	# Range: 0 ~ 10000
-	contractBusinessPay = 4
+	contractBusinessPay = 16
 	#Enterprise contract: CPU cores reserved.
 	# Default: 128
 	# Range: 0 ~ 100000
@@ -376,7 +376,7 @@ sounds = true
 	#Enterprise contract: currency items per cycle.
 	# Default: 32
 	# Range: 0 ~ 10000
-	contractEnterprisePay = 16
+	contractEnterprisePay = 64
 	#Storage contract: free storage (items; 1000 mB of a fluid = 1) the network must keep for the customer.
 	# Default: 262144
 	# Range: 0 ~ 1000000000
@@ -388,7 +388,7 @@ sounds = true
 	#Storage contract: currency items per cycle.
 	# Default: 8
 	# Range: 0 ~ 10000
-	contractStoragePay = 3
+	contractStoragePay = 12
 	#Burst contract: CPU cores reserved all the time.
 	# Default: 16
 	# Range: 0 ~ 100000
@@ -412,7 +412,7 @@ sounds = true
 	#Burst contract: currency items per cycle.
 	# Default: 12
 	# Range: 0 ~ 10000
-	contractBurstPay = 6
+	contractBurstPay = 24
 
 [crypto]
 	#DataCoin mined per second for each hash of mining power (a basic GPU = 1 hash, a pro GPU = 4), before halvings.

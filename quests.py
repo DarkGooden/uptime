@@ -156,8 +156,11 @@ def startup(hard):
            "enquanto o SLA de uptime for cumprido. Falhas custam dinheiro" + (" e clientes." if hard else ".")],
           [item("datacenter:billing_console")], [first], [xp(10)]),
         q("contract", (2, 0), "datacenter:contract_basic", "Signed", "Assinado",
-          ["Um contrato **Básico** é o primeiro cliente. Mete-o na consola e mantém a rede ligada."],
-          [item("datacenter:contract_basic")], ["billing"], [give("datacenter:datacoin", 4 // k)]),
+          ["Um contrato **Básico** é o primeiro cliente. Mete-o na consola e mantém a rede ligada."] +
+          (["", "O pagamento vai para os LUNs do autocrafting, e no Advanced tens de os mapear numa **Consola SAN**.",
+            "Sem isso o cliente fica a dever: não se perde, paga tudo quando mapeares."] if hard else []),
+          [item("datacenter:contract_basic")] + ([item("datacenter:san_console")] if hard else []), ["billing"],
+          [give("datacenter:datacoin", 4 // k)]),
         q("array", (0, 2), "datacenter:storage_array", "Redundancy", "Redundância",
           ["O **Storage Array** junta discos em RAID. Um disco que morre deixa de ser um desastre."],
           [item("datacenter:storage_array")], [first], [give("datacenter:hdd_drive", 2)]),

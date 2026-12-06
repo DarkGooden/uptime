@@ -11,7 +11,7 @@ Dois modpacks para **Minecraft 1.21.1 / NeoForge** construídos à volta do [Adv
 | Logística | Pipez | XNet |
 | Integração (KubeJS) | Racks com chapas de ferro do Create, controlador com um tubo eletrónico | Nos dois sentidos: o datacenter precisa de aço e de circuitos do Mekanism, e os computadores dos outros mods precisam de chips do datacenter (ver [Integração](#integração-uptime-advanced)) |
 | Loja do DataCoin | Componentes, latão, aço energizado | Componentes, circuitos finais e polónio do Mekanism |
-| Economia | Contratos pagam o normal; mineração a dobrar (0,002 DC/s por hash) | Ciclo de contrato de 2 min e metade do pagamento; netherite a 64 DC |
+| Economia | Contratos pagam o triplo; sem mapeamento SAN obrigatório | Contratos pagam o dobro; ventoinhas com metade do efeito (um rack cheio precisa de 5 ou de um chiller); netherite a 64 DC |
 | Quests | 55, em 7 capítulos | 59, em 7 capítulos; as máquinas vêm antes da rede, porque as placas só saem delas |
 | Em ambos | CC: Tweaked + Advanced Peripherals, Ad Astra, Storage Drawers, Sophisticated Backpacks, JEI, Jade, quests (Heracles), Sodium + Iris | |
 
@@ -41,6 +41,7 @@ Este script descarrega os mods do servidor para `test/<pack>` e arranca um servi
 
 - `QUESTS OK`: cada quest carregou com as tarefas, recompensas e dependências que o `quests.py` gerou. O Heracles descarta sem aviso uma tarefa que não consegue ler, por isso o teste compara as contagens.
 - `QUEST ITEMS OK`: todos os itens usados (tarefas, recompensas, ícones) existem no jogo. O Heracles troca um item desconhecido por ar ou por um mapa, também sem aviso.
+- Com `--playtest` (`./test_boot.sh <pack> --playtest`), corre também o `playtest.js`: monta pequenos datacenters com comandos, avança **uma hora de jogo** com `/tick sprint` (cerca de 20 s) e mostra o que renderam, com a configuração do pack. Ver [Equilíbrio](#equilíbrio).
 - No log do KubeJS: `11/11 recipe ties applied` e `3/3 recipe rewrites loaded` (Advanced), ou `2/2` (Uptime). Uma ligação de receitas que deixe de funcionar, por exemplo depois de um mod ser atualizado, aparece como aviso.
 
 ## Estrutura
@@ -49,6 +50,7 @@ Este script descarrega os mods do servidor para `test/<pack>` e arranca um servi
 - `packs/<pack>/overrides/`: configs (`config/datacenter-common.toml`) e scripts (`kubejs/`).
 - `packs/<pack>/lock.json`: versões fixadas dos mods.
 - `quests.py`: as quests dos dois packs (dados em Python). Gera `overrides/config/heracles/` e as traduções dos títulos em `overrides/kubejs/assets/uptime/lang/`. Não edites os JSON gerados: muda o `quests.py`.
+- `playtest.js`: o teste de jogo simulado (só para o `test_boot.sh --playtest`, não vai nos packs).
 - `quests_en.py`: o inglês das descrições, linha a linha.
 - `art.py`: gera `art/<pack>/icon.png` (ícone 512×512, desenhado com as texturas do mod) e `art/<pack>/gallery/` (capturas do mod com o nome do pack), para a página do Modrinth.
 - `shared/`: ficheiros comuns aos dois packs.
@@ -84,24 +86,31 @@ O Digital Miner e o Drive Array QIO (receitas `mek_data` do Mekanism) e o Advanc
 
 ## Equilíbrio
 
-Contas de base, com os valores do mod (1 DC ≈ 2 esmeraldas):
+Valores **medidos** com `./test_boot.sh <pack> --playtest`: uma hora de jogo simulada, com a configuração de cada pack (1 DC ≈ 2 esmeraldas).
 
-| | Rende | Notas |
+| Numa hora de jogo | Uptime | Uptime Advanced |
 |---|---|---|
-| GPU a minerar | 3,6 DC/h (Uptime: 7,2) | Custa 8 DC: paga-se em ~2 h (Uptime: ~1 h) |
-| GPU Pro | 14,4 DC/h (Uptime: 28,8) | 4 hashes |
-| Contrato Básico (8 núcleos) | 120 esmeraldas/h ≈ 57 DC/h (Advanced: 30 esm./h ≈ 14 DC/h) | Por defeito vale 16 GPUs: no Advanced o pagamento desce |
-| Contrato Enterprise (128 núcleos) | 1920 esm./h (Advanced: 480) | |
+| 1 GPU básica a minerar (custa 8–10 DC) | 3,6 DC | 3,6 DC |
+| 1 contrato Básico (8 núcleos, 1 servidor) | 18 esmeraldas ≈ 9 DC | 12 esmeraldas ≈ 6 DC |
+| Business / Enterprise (contas a partir do Básico) | ≈ 36 / 144 DC | ≈ 24 / 96 DC |
+| Rack cheio (8 CPUs Pro), sem ventoinhas | crítico em menos de 5 min, desliga-se e volta | crítico e fica crítico (dados corrompem) |
+| Rack cheio com 3 ventoinhas | à temperatura ambiente | crítico |
+| Rack cheio com 5 ventoinhas | à temperatura ambiente | à temperatura ambiente |
+| Contrato sem mapeamento SAN | paga (o mapeamento está desligado) | não paga: fica em dívida até mapeares |
 
-O Uptime fica generoso de propósito. No Advanced os contratos continuam a ser a melhor fonte de dinheiro, mas a loja deixa de dar netherite por 25 minutos de trabalho.
+O primeiro teste mostrou que as contas feitas à mão estavam erradas: o `contractCycle` é em **segundos** (1200 s = 20 min) e não em ticks. Com os valores anteriores, um contrato Básico rendia menos do que uma GPU, 20 vezes menos do que as contas diziam. A afinação atual:
+
+- Os contratos são a principal fonte de dinheiro: um Básico rende 2,5× uma GPU no Uptime e 1,7× no Advanced. A mineração fica como rendimento extra e não precisa de clientes.
+- **Uptime:** pagamentos ×3, mineração normal (0,001 DC/s por hash) e `requireMapping = false`. A Consola SAN só aparece no capítulo 4, e sem mapeamento o primeiro cliente não pagava.
+- **Advanced:** pagamentos ×2 e `fanCooling` a 0,025. As ventoinhas continuam a chegar para racks pequenos, mas um rack cheio precisa de 5 ou de arrefecimento a sério. O mapeamento SAN continua obrigatório, e a quest do primeiro contrato pede a Consola SAN e explica porquê.
 
 ### O que ver ao jogar
 
-Isto ainda não foi jogado: as contas acima são a primeira afinação. Ao testar, repara em:
+O teste simulado mede o rendimento e o calor, mas não diz se o ritmo é divertido. Ao jogar, repara em:
 
 1. **Garagem (Advanced):** quanto tempo demora do primeiro gerador ao primeiro servidor a funcionar? Se passar de 3–4 horas, baixar custos na Fábrica de Chips.
-2. **Primeiro contrato:** um rack com 8 núcleos aguenta o SLA de 95 % sem ventilação extra?
-3. **Calor:** quando é que os racks chegam a crítico? Os chillers chegam a tempo?
+2. **Calor (Advanced):** um rack cheio precisa de 5 ventoinhas. A quest dos chillers aparece antes de os racks encherem?
+3. **SAN (Advanced):** pedir a Consola SAN no primeiro contrato é pesado demais nessa altura?
 4. **Loja:** comprar CPUs Extreme salta a Fábrica de Chips cedo demais?
 5. **Espaço:** o Cloud Gateway na Lua compensa a latência e o custo em FE?
 6. **Recompensas das quests:** são úteis no momento em que se recebem?
