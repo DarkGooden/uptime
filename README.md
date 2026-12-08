@@ -19,7 +19,7 @@ A lista completa e as versões estão em `packs/<pack>/MODS.md`.
 
 ## Instalar (beta)
 
-Os dois packs estão em **beta**: o servidor arranca, as quests carregam e a economia foi medida num teste simulado, mas ainda ninguém os jogou de ponta a ponta. Descarrega o `.mrpack` do [último lançamento](https://github.com/DarkGooden/uptime/releases) e abre-o no **Modrinth App**, no **Prism Launcher** ou no **ATLauncher**. Problemas e opiniões sobre o ritmo vão para os [Issues](https://github.com/DarkGooden/uptime/issues).
+Os dois packs estão em **beta**: o servidor arranca, as quests carregam e a economia foi medida num teste simulado, mas ainda ninguém os jogou de ponta a ponta. Estão no Modrinth ([Uptime](https://modrinth.com/modpack/uptime-modpack), [Uptime Advanced](https://modrinth.com/modpack/uptime-advanced)) e em cada [lançamento](https://github.com/DarkGooden/uptime/releases) do GitHub, como `.mrpack`, que se abre no **Modrinth App**, no **Prism Launcher** ou no **ATLauncher**. Problemas e opiniões sobre o ritmo vão para os [Issues](https://github.com/DarkGooden/uptime/issues).
 
 ## Construir
 
@@ -33,7 +33,7 @@ python build.py --update      # atualiza os mods para as versões mais recentes
 
 O `build.py` usa as versões fixadas em `packs/<pack>/lock.json`, por isso cada build sai igual. Da primeira vez, com `--update` ou quando a lista de mods muda, vai buscar ao Modrinth a versão NeoForge 1.21.1 mais recente de cada mod e as dependências obrigatórias, e reescreve o `lock.json`. Também gera as quests (`quests.py`) e depois o `.mrpack`. Abre-o no **Modrinth App**, no **Prism Launcher** ou no **ATLauncher**.
 
-O Advanced Datacenter ainda não está no Modrinth, por isso o jar (`../datacenter/build/libs`) vai dentro do pack, em `overrides/mods`. Quando estiver publicado no Modrinth, basta pô-lo na lista `mods` do `pack.json`, porque o Modrinth não aceita packs com jars externos.
+O Advanced Datacenter vem de `../datacenter/build/libs`. Se esse jar exato estiver no [Modrinth](https://modrinth.com/mod/advanced-datacenter) (procurado pelo hash), o pack descarrega-o de lá, porque o Modrinth não aceita packs com jars externos; senão vai dentro do pack, em `overrides/mods`. Enquanto o projeto está em rascunho ou em revisão, o Modrinth só o mostra com `MODRINTH_TOKEN` definido.
 
 ## Testar
 
@@ -124,4 +124,4 @@ Os valores mudam-se em `packs/<pack>/overrides/config/datacenter-common.toml` (e
 ## A seguir
 
 - Jogar os dois packs e afinar com a lista acima.
-- Publicar no Modrinth, depois de o Advanced Datacenter estar lá.
+- Publicado no Modrinth (em revisão desde 2026-12-08): a cada versão nova, carregar o `.mrpack` em cada projeto.
