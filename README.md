@@ -17,6 +17,10 @@ Dois modpacks para **Minecraft 1.21.1 / NeoForge** construídos à volta do [Adv
 
 A lista completa e as versões estão em `packs/<pack>/MODS.md`.
 
+## Instalar (beta)
+
+Os dois packs estão em **beta**: o servidor arranca, as quests carregam e a economia foi medida num teste simulado, mas ainda ninguém os jogou de ponta a ponta. Descarrega o `.mrpack` do [último lançamento](https://github.com/DarkGooden/uptime/releases) e abre-o no **Modrinth App**, no **Prism Launcher** ou no **ATLauncher**. Problemas e opiniões sobre o ritmo vão para os [Issues](https://github.com/DarkGooden/uptime/issues).
+
 ## Construir
 
 Requer Python 3 com `requests`.
