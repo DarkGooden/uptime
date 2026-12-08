@@ -121,7 +121,17 @@ O teste simulado mede o rendimento e o calor, mas não diz se o ritmo é diverti
 
 Os valores mudam-se em `packs/<pack>/overrides/config/datacenter-common.toml` (explicados na [wiki do mod](https://github.com/DarkGooden/datacenter/blob/main/docs/wiki/Configuracao.md)) e as quests no `quests.py`.
 
+## Publicar uma versão
+
+1. Subir `version` nos dois `packs/<pack>/pack.json` (enquanto for beta: `1.0.0-beta.N`).
+2. `python build.py` e `./test_boot.sh <pack>` (e `--playtest` se a economia ou o calor mudaram).
+3. Commit, tag `vX.Y.Z` e release no GitHub com os dois `.mrpack` (marcada como *pre-release* enquanto for beta).
+4. **Modrinth:** versão nova em cada projeto ([uptime-modpack](https://modrinth.com/modpack/uptime-modpack), [uptime-advanced](https://modrinth.com/modpack/uptime-advanced)) com o `.mrpack`, Minecraft 1.21.1, NeoForge, tipo *beta* e ambiente "cliente e servidor". As imagens da página estão em `art/` (`python art.py` refá-las).
+
+Se o Advanced Datacenter tiver uma versão nova, lança-a primeiro no Modrinth: o `build.py` só a vai buscar lá depois de o jar estar publicado.
+
 ## A seguir
 
-- Jogar os dois packs e afinar com a lista acima.
-- Publicado no Modrinth (em revisão desde 2026-12-08): a cada versão nova, carregar o `.mrpack` em cada projeto.
+- Publicados no Modrinth como beta em 2026-12-08, à espera da revisão.
+- Jogar os dois packs e afinar com a lista acima; ler os Issues dos jogadores da beta.
+- CurseForge: precisa de um formato de pack diferente (`manifest.json`) e de todos os mods lá; fica para depois.
