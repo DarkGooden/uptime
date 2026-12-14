@@ -10,10 +10,14 @@
     "title": "{\"translate\": \"quest.uptime.coil\", \"fallback\": \"Rotação em FE\"}",
     "description": [
       "O **Create: New Age** transforma rotação em FE para o datacenter.",
+      "A **bobina** só gera com **ímanes** encostados (mais fortes, mais FE) e **escovas de carbono** a recolher.",
+      "Uma roda de água dá pouco: junta várias rodas ou passa ao vapor.",
       "",
       "<details><summary>English</summary>",
       "",
       "**Create: New Age** turns rotation into FE for the datacenter.",
+      "The **coil** only generates with **magnets** touching it (stronger ones give more FE) and **carbon brushes** collecting.",
+      "One water wheel gives little: add more wheels or move on to steam.",
       "",
       "</details>"
     ],
@@ -38,6 +42,18 @@
       "type": "heracles:item",
       "item": "create_new_age:generator_coil",
       "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t1": {
+      "type": "heracles:item",
+      "item": "create_new_age:carbon_brushes",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t2": {
+      "type": "heracles:item",
+      "item": "create_new_age:redstone_magnet",
+      "amount": 4,
       "collection": "AUTOMATIC"
     }
   },

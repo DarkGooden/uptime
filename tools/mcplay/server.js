@@ -188,7 +188,9 @@ const TOOLS = [
 const INSTRUCTIONS = `Playtest an Uptime modpack as a real survival player would, through the bot tool (the /dcbot player): gather, craft,
 build and progress with what the bot has. Do not give items, use creative or edit blocks with cmd unless the user asks for that; use cmd to
 inspect, and wait to let time pass. Use "recipes" to look up how things are made, as a player would in JEI. Note what is confusing,
-impossible, too slow or broken (with the JSON that showed it) and report it. The pack's quests are in ../uptime/quests.py.`
+impossible, too slow or broken (with the JSON that showed it) and report it. The pack's quests are in ../uptime/quests.py.
+Mobs never spawn naturally around the bot (it is not a real player). When a player would meet a mob (squid in water, spiders and
+endermen at night, slimes in swamps), you may /summon one such mob near the bot, then hunt it with the bot, and list each summon in the report.`
 
 async function callTool(name, a) {
   switch (name) {

@@ -49,11 +49,13 @@ def server_quests(hard, pos, deps):
            "Mete as peças no servidor e o servidor no rack."],
           [item("datacenter:server_1u")], deps, [give("datacenter:hdd_drive")]),
         q("parts", (x, y + 2), "datacenter:cpu_basic", "Parts", "Peças",
-          ["CPU básico, 16 GB de RAM, o SO de armazenamento e um disco HDD." +
+          ["CPU básico, 16 GB de RAM, os SO de armazenamento e de computação e um disco HDD." +
            (" Saem da Montadora e do Testador de Chips." if hard else ""),
-           "O SO decide o que o servidor faz: **armazenamento**, **computação** ou **hipervisor**."],
+           "O SO decide o que o servidor faz: **armazenamento**, **computação** ou **hipervisor**.",
+           "O SO de armazenamento guarda os itens mas **não dá núcleos**: o terminal e o autocrafting",
+           "precisam de pelo menos um servidor com o **SO de computação**."],
           [item("datacenter:cpu_basic"), item("datacenter:ram_16gb"), item("datacenter:os_storage"),
-           item("datacenter:hdd_drive")], ["server"], [xp(10)]),
+           item("datacenter:os_compute"), item("datacenter:hdd_drive")], ["server"], [xp(10)]),
     ]
 
 
@@ -90,10 +92,12 @@ def garage(hard):
           [item("datacenter:server_rack")], ["controller"], [xp(5)]),
         *server_quests(False, (8, 0), ["rack"]),
         q("terminal", (6, 2), "datacenter:terminal", "Single Pane of Glass", "Painel Único",
-          ["O **Terminal** mostra tudo o que está guardado nos discos da rede. Pesquisa, tira e põe."],
+          ["O **Terminal** mostra tudo o que está guardado nos discos da rede. Pesquisa, tira e põe.",
+           "Só funciona com núcleos de computação na rede (um servidor com o SO de computação)."],
           [item("datacenter:terminal")], ["parts", "fiber"], [give("datacenter:ssd_drive")]),
         q("cooling", (10, 0), "datacenter:cooling_fan", "Keep It Running", "Mantém-no a Funcionar",
           ["Servidores aquecem. Sem ventilação o rack chega a **crítico** e desliga-se.",
+           "Cada carga estabiliza numa temperatura: mais CPUs aquecem mais, cada ventoinha baixa-a.",
            "Põe ventoinhas e deixa espaço para o ar sair."],
           [item("datacenter:cooling_fan", 2)], ["server"], [xp(5)]),
     ])
@@ -139,13 +143,15 @@ def garage_hard():
            "Faz-se com vidro, linha e **cobre** (ou cristais de prismarine, que rendem o dobro)."],
           [item("datacenter:fiber_cable", 16)], ["controller"], [give("datacenter:fiber_cable", 16)]),
         q("terminal", (6, 4), "datacenter:terminal", "Single Pane of Glass", "Painel Único",
-          ["O **Terminal** mostra tudo o que está guardado nos discos da rede. Pesquisa, tira e põe."],
+          ["O **Terminal** mostra tudo o que está guardado nos discos da rede. Pesquisa, tira e põe.",
+           "Só funciona com núcleos de computação na rede (um servidor com o SO de computação)."],
           [item("datacenter:terminal")], ["fiber"], [xp(5)]),
         q("rack", (10, 2), "datacenter:server_rack", "Server Rack", "Rack de Servidores",
           ["Um **Rack** leva até 8 servidores. Os servidores e as peças fazem-se no capítulo 3."],
           [item("datacenter:server_rack")], ["controller"], [xp(5)]),
         q("cooling", (12, 2), "datacenter:cooling_fan", "Keep It Running", "Mantém-no a Funcionar",
           ["Servidores aquecem. Sem ventilação o rack chega a **crítico** e queima peças.",
+           "Cada carga estabiliza numa temperatura: mais CPUs aquecem mais, cada ventoinha baixa-a.",
            "Põe ventoinhas e deixa espaço para o ar sair."],
           [item("datacenter:cooling_fan", 2)], ["rack"], [xp(5)]),
     ])
@@ -157,10 +163,13 @@ def startup(hard):
     return ("2 · Startup", "datacenter:billing_console", [
         q("billing", (0, 0), "datacenter:billing_console", "First Customers", "Primeiros Clientes",
           ["A **Consola de Faturação** aceita contratos de alojamento. Os clientes pagam a cada ciclo",
-           "enquanto o SLA de uptime for cumprido. Falhas custam dinheiro" + (" e clientes." if hard else ".")],
+           "enquanto o SLA de uptime for cumprido. Falhas custam dinheiro" + (" e clientes." if hard else "."),
+           "Pagam em **esmeraldas**: procura minério de esmeralda nas **montanhas**."],
           [item("datacenter:billing_console")], [first], [xp(10)]),
         q("contract", (2, 0), "datacenter:contract_basic", "Signed", "Assinado",
-          ["Um contrato **Básico** é o primeiro cliente. Mete-o na consola e mantém a rede ligada."] +
+          ["Um contrato **Básico** é o primeiro cliente. Mete-o na consola e mantém a rede ligada.",
+           "Leva papel, uma pena e um **saco de tinta** (lulas, em rios e oceanos).",
+           "Um ciclo falhado é uma falha; um ciclo limpo apaga uma falha antiga."] +
           (["", "O pagamento vai para os LUNs do autocrafting, e no Advanced tens de os mapear numa **Consola SAN**.",
             "Sem isso o cliente fica a dever: não se perde, paga tudo quando mapeares."] if hard else []),
           [item("datacenter:contract_basic")] + ([item("datacenter:san_console")] if hard else []), ["billing"],
@@ -180,7 +189,8 @@ def startup(hard):
           [item("datacenter:pattern_provider"), item("datacenter:processing_pattern")], ["jit"],
           [give("datacenter:processing_pattern", 4)]),
         q("crypto", (4, 0), "datacenter:crypto_console", "Proof of Work", "Prova de Trabalho",
-          ["Com GPUs a **Consola Cripto** mina **DataCoin**. Há halvings: quanto mais cedo, melhor."],
+          ["Com GPUs a **Consola Cripto** mina **DataCoin**. Há halvings: quanto mais cedo, melhor.",
+           "A quota de GPU começa a **0 %**: sobe-a na consola para começar a minerar."],
           [item("datacenter:crypto_console"), item("datacenter:gpu_basic")], ["contract"], [xp(10)]),
         q("coin", (6, 0), "datacenter:datacoin", "First Coin", "Primeira Moeda",
           ["Mina a primeira DataCoin. Fica como item ou como saldo da rede."],
@@ -188,6 +198,11 @@ def startup(hard):
         q("business", (8, 0), "datacenter:contract_business", "Business Class", "Classe Executiva",
           ["Um contrato **Business** paga mais e exige mais uptime."],
           [item("datacenter:contract_business")], ["coin"], [give("datacenter:datacoin", 8 // k)]),
+        q("ups", (0, 4), "datacenter:battery_bank", "No Break", "Sem Interrupções",
+          ["Uma falha de energia é uma falha de SLA. Quando o carvão acaba, o gerador pára e os clientes notam.",
+           "O **Banco de Baterias** guarda 2 M FE e alimenta a rede quando os geradores não chegam:",
+           "com um datacenter pequeno, dá mais de 10 minutos de autonomia."],
+          [item("datacenter:battery_bank")], ["billing"], [give("minecraft:coal", 32)]),
     ])
 
 
@@ -271,8 +286,11 @@ def power_casual():
           ["O **Create** dá força mecânica. Uma roda de água é o início."],
           [item("create:water_wheel"), item("create:andesite_alloy", 16)], [], [give("create:cogwheel", 16)]),
         q("coil", (2, 0), "create_new_age:generator_coil", "Rotation to FE", "Rotação em FE",
-          ["O **Create: New Age** transforma rotação em FE para o datacenter."],
-          [item("create_new_age:generator_coil")], ["wheel"], [xp(10)]),
+          ["O **Create: New Age** transforma rotação em FE para o datacenter.",
+           "A **bobina** só gera com **ímanes** encostados (mais fortes, mais FE) e **escovas de carbono** a recolher.",
+           "Uma roda de água dá pouco: junta várias rodas ou passa ao vapor."],
+          [item("create_new_age:generator_coil"), item("create_new_age:carbon_brushes"),
+           item("create_new_age:redstone_magnet", 4)], ["wheel"], [xp(10)]),
         q("steam", (4, 0), "create:steam_engine", "Full Steam", "A Todo o Vapor",
           ["Motores a vapor dão muito mais força: caldeira, queimador de blaze e água."],
           [item("create:steam_engine", 2), item("create:blaze_burner")], ["coil"], [xp(20)]),
@@ -331,7 +349,8 @@ def power_hard():
 def space(hard):
     return ("6 · Espaço", "ad_astra:tier_1_rocket", [
         q("workbench", (0, 0), "ad_astra:nasa_workbench", "Rocket Science", "Ciência de Foguetões",
-          ["A **Bancada da NASA** do Ad Astra faz foguetões. Começa por juntar aço e combustível."],
+          ["A **Bancada da NASA** do Ad Astra faz foguetões. Começa por juntar aço e combustível.",
+           "O foguetão não se faz na mesa de crafting: monta-se na bancada (vê no JEI)."],
           [item("ad_astra:nasa_workbench"), item("ad_astra:launch_pad")], ["business"], [give("ad_astra:steel_ingot", 8)]),
         q("suit", (0, 2), "ad_astra:space_suit", "Suit Up", "Fato Espacial",
           ["Lá fora não há ar. Fato espacial completo e oxigénio."],

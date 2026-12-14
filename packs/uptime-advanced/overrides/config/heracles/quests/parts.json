@@ -9,13 +9,17 @@
     },
     "title": "{\"translate\": \"quest.uptime.parts\", \"fallback\": \"Peças\"}",
     "description": [
-      "CPU básico, 16 GB de RAM, o SO de armazenamento e um disco HDD. Saem da Montadora e do Testador de Chips.",
+      "CPU básico, 16 GB de RAM, os SO de armazenamento e de computação e um disco HDD. Saem da Montadora e do Testador de Chips.",
       "O SO decide o que o servidor faz: **armazenamento**, **computação** ou **hipervisor**.",
+      "O SO de armazenamento guarda os itens mas **não dá núcleos**: o terminal e o autocrafting",
+      "precisam de pelo menos um servidor com o **SO de computação**.",
       "",
       "<details><summary>English</summary>",
       "",
-      "A basic CPU, 16 GB of RAM, the storage OS and an HDD. They come out of the Assembler and the Chip Tester.",
+      "A basic CPU, 16 GB of RAM, the storage and compute OS and an HDD. They come out of the Assembler and the Chip Tester.",
       "The OS decides what the server does: **storage**, **compute** or **hypervisor**.",
+      "The storage OS keeps the items but **gives no cores**: the terminal and autocrafting",
+      "need at least one server with the **compute OS**.",
       "",
       "</details>"
     ],
@@ -55,6 +59,12 @@
       "collection": "AUTOMATIC"
     },
     "t3": {
+      "type": "heracles:item",
+      "item": "datacenter:os_compute",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "t4": {
       "type": "heracles:item",
       "item": "datacenter:hdd_drive",
       "amount": 1,

@@ -10,6 +10,8 @@
     "title": "{\"translate\": \"quest.uptime.contract\", \"fallback\": \"Assinado\"}",
     "description": [
       "Um contrato **Básico** é o primeiro cliente. Mete-o na consola e mantém a rede ligada.",
+      "Leva papel, uma pena e um **saco de tinta** (lulas, em rios e oceanos).",
+      "Um ciclo falhado é uma falha; um ciclo limpo apaga uma falha antiga.",
       "",
       "O pagamento vai para os LUNs do autocrafting, e no Advanced tens de os mapear numa **Consola SAN**.",
       "Sem isso o cliente fica a dever: não se perde, paga tudo quando mapeares.",
@@ -17,6 +19,8 @@
       "<details><summary>English</summary>",
       "",
       "A **Basic** contract is your first customer. Put it in the console and keep the network up.",
+      "It takes paper, a feather and an **ink sac** (squid, in rivers and oceans).",
+      "A failed cycle is a breach; a clean cycle wipes an old breach.",
       "",
       "The pay goes to the autocrafting LUNs, and in Advanced you have to map them in a **SAN Console**.",
       "Until then the customer owes you: nothing is lost, they pay it all once you map them.",

@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "datacenter:battery_bank",
+        "count": 1
+      }
+    },
+    "title": "{\"translate\": \"quest.uptime.ups\", \"fallback\": \"Sem Interrupções\"}",
+    "description": [
+      "Uma falha de energia é uma falha de SLA. Quando o carvão acaba, o gerador pára e os clientes notam.",
+      "O **Banco de Baterias** guarda 2 M FE e alimenta a rede quando os geradores não chegam:",
+      "com um datacenter pequeno, dá mais de 10 minutos de autonomia.",
+      "",
+      "<details><summary>English</summary>",
+      "",
+      "A power outage is an SLA breach. When the coal runs out the generator stops and customers notice.",
+      "The **Battery Bank** stores 2 M FE and feeds the network when the generators fall short:",
+      "a small datacenter gets over 10 minutes of runtime.",
+      "",
+      "</details>"
+    ],
+    "groups": {
+      "2 · Startup": {
+        "position": [
+          0,
+          144
+        ]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [
+    "billing"
+  ],
+  "tasks": {
+    "t0": {
+      "type": "heracles:item",
+      "item": "datacenter:battery_bank",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "r0": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:coal",
+        "count": 32
+      }
+    }
+  }
+}

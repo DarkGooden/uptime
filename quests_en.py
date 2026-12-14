@@ -187,4 +187,37 @@ EN = {
         "A room full of top-end racks and antimatter to spare.",
     "Todas as conquistas do datacenter. Parabéns: o teu datacenter é lenda.":
         "Every datacenter advancement. Congratulations: your datacenter is a legend.",
+    # playtest 2
+    'CPU básico, 16 GB de RAM, os SO de armazenamento e de computação e um disco HDD.':
+        'A basic CPU, 16 GB of RAM, the storage and compute OS and an HDD.',
+    'CPU básico, 16 GB de RAM, os SO de armazenamento e de computação e um disco HDD. Saem da Montadora e do Testador de Chips.':
+        'A basic CPU, 16 GB of RAM, the storage and compute OS and an HDD. They come out of the Assembler and the Chip Tester.',
+    'O SO de armazenamento guarda os itens mas **não dá núcleos**: o terminal e o autocrafting':
+        'The storage OS keeps the items but **gives no cores**: the terminal and autocrafting',
+    'precisam de pelo menos um servidor com o **SO de computação**.':
+        'need at least one server with the **compute OS**.',
+    'Só funciona com núcleos de computação na rede (um servidor com o SO de computação).':
+        'It only works with compute cores on the network (a server with the compute OS).',
+    'Cada carga estabiliza numa temperatura: mais CPUs aquecem mais, cada ventoinha baixa-a.':
+        'Each load settles at its own temperature: more CPUs run hotter, each fan brings it down.',
+    'Pagam em **esmeraldas**: procura minério de esmeralda nas **montanhas**.':
+        'They pay in **emeralds**: look for emerald ore in the **mountains**.',
+    'Leva papel, uma pena e um **saco de tinta** (lulas, em rios e oceanos).':
+        'It takes paper, a feather and an **ink sac** (squid, in rivers and oceans).',
+    'Um ciclo falhado é uma falha; um ciclo limpo apaga uma falha antiga.':
+        'A failed cycle is a breach; a clean cycle wipes an old breach.',
+    'A quota de GPU começa a **0 %**: sobe-a na consola para começar a minerar.':
+        'The GPU share starts at **0 %**: raise it on the console to start mining.',
+    'Uma falha de energia é uma falha de SLA. Quando o carvão acaba, o gerador pára e os clientes notam.':
+        'A power outage is an SLA breach. When the coal runs out the generator stops and customers notice.',
+    'O **Banco de Baterias** guarda 2 M FE e alimenta a rede quando os geradores não chegam:':
+        'The **Battery Bank** stores 2 M FE and feeds the network when the generators fall short:',
+    'com um datacenter pequeno, dá mais de 10 minutos de autonomia.':
+        'a small datacenter gets over 10 minutes of runtime.',
+    'A **bobina** só gera com **ímanes** encostados (mais fortes, mais FE) e **escovas de carbono** a recolher.':
+        'The **coil** only generates with **magnets** touching it (stronger ones give more FE) and **carbon brushes** collecting.',
+    'Uma roda de água dá pouco: junta várias rodas ou passa ao vapor.':
+        'One water wheel gives little: add more wheels or move on to steam.',
+    'O foguetão não se faz na mesa de crafting: monta-se na bancada (vê no JEI).':
+        'The rocket is not made on a crafting table: it is assembled on the workbench (see JEI).',
 }

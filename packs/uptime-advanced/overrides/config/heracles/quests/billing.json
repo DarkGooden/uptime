@@ -11,11 +11,13 @@
     "description": [
       "A **Consola de Faturação** aceita contratos de alojamento. Os clientes pagam a cada ciclo",
       "enquanto o SLA de uptime for cumprido. Falhas custam dinheiro e clientes.",
+      "Pagam em **esmeraldas**: procura minério de esmeralda nas **montanhas**.",
       "",
       "<details><summary>English</summary>",
       "",
       "The **Billing Console** takes hosting contracts. Customers pay every cycle",
       "as long as the uptime SLA is met. Outages cost money and customers.",
+      "They pay in **emeralds**: look for emerald ore in the **mountains**.",
       "",
       "</details>"
     ],

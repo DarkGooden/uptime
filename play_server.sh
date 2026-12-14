@@ -31,6 +31,6 @@ else:
 open(p, "w", encoding="utf-8").write(s)
 PY
 echo "eula=true" > "$DIR/eula.txt"
-printf 'online-mode=false\nserver-port=25598\nlevel-name=world\nspawn-monsters=false\nenable-rcon=true\nrcon.port=%s\nrcon.password=%s\nbroadcast-rcon-to-ops=false\n' \
+printf 'online-mode=false\nserver-port=25598\nlevel-name=world\nspawn-monsters=true\nenable-rcon=true\nrcon.port=%s\nrcon.password=%s\nbroadcast-rcon-to-ops=false\n' \
   "$PORT" "$PASS" > "$DIR/server.properties"
 cd ../datacenter && exec ./gradlew runServer -PserverDir="$DIR" > "$DIR/boot.log" 2>&1

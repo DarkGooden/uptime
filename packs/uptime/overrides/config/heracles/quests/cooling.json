@@ -10,11 +10,13 @@
     "title": "{\"translate\": \"quest.uptime.cooling\", \"fallback\": \"Mantém-no a Funcionar\"}",
     "description": [
       "Servidores aquecem. Sem ventilação o rack chega a **crítico** e desliga-se.",
+      "Cada carga estabiliza numa temperatura: mais CPUs aquecem mais, cada ventoinha baixa-a.",
       "Põe ventoinhas e deixa espaço para o ar sair.",
       "",
       "<details><summary>English</summary>",
       "",
       "Servers get hot. Without airflow the rack reaches **critical** and shuts down.",
+      "Each load settles at its own temperature: more CPUs run hotter, each fan brings it down.",
       "Add fans and leave room for the air to get out.",
       "",
       "</details>"

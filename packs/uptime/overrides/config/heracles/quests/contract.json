@@ -10,10 +10,14 @@
     "title": "{\"translate\": \"quest.uptime.contract\", \"fallback\": \"Assinado\"}",
     "description": [
       "Um contrato **Básico** é o primeiro cliente. Mete-o na consola e mantém a rede ligada.",
+      "Leva papel, uma pena e um **saco de tinta** (lulas, em rios e oceanos).",
+      "Um ciclo falhado é uma falha; um ciclo limpo apaga uma falha antiga.",
       "",
       "<details><summary>English</summary>",
       "",
       "A **Basic** contract is your first customer. Put it in the console and keep the network up.",
+      "It takes paper, a feather and an **ink sac** (squid, in rivers and oceans).",
+      "A failed cycle is a breach; a clean cycle wipes an old breach.",
       "",
       "</details>"
     ],
