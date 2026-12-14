@@ -160,13 +160,16 @@ Actions (coordinates are absolute "x y z"; items are ids like minecraft:oak_log 
  goto x y z (teleports to the nearest standable spot; distance is counted) | surface x z | portal (go through the portal it stands in)
  scan [radius 1-24] [filter] (block ids around, with nearest position; no filter hides stone/dirt/water...)
  block x y z (state, block entity data, whether it is in reach)
- break x y z (uses its best tool, picks up drops; reach ~4.5 blocks) | place x y z item [north|south|east|west|up|down]
+ break x y z (uses its best tool, picks up drops; reach ~4.5 blocks) | place x y z item [north|south|east|west|up|down] (looking that way: clicks the face of the block on that side if there is one, which is what buses, hoppers... attach to)
  use x y z [item] (right-click; opens the block's menu, else uses the item: a bucket on water, flint and steel...)
  useitem item [offhand item] (right-click in the air and hold until done: eat, Create sandpaper with the item to polish in the off hand)
  menu ("bag" = menu slot of each of its items) | click slot [button] [pickup|quick_move|swap|throw|pickup_all] | button id (a rack's server ⚙ = 0-7) | close
  craft item [count] (crafting-table recipes from its inventory; 3x3 needs a crafting table within reach)
  recipes item (every recipe that makes it: crafting, smelting, the mod's machines...)
- insert x y z item [count] [side] | extract x y z [item] [count] [side] | contents x y z [side] | drop item count`
+ insert x y z item [count] [side] | extract x y z [item] [count] [side] | contents x y z [side] | drop item count
+ take item [count] | store item (in an open terminal; menu shows its "stored" grid and the warning a player would read)
+ mobs [radius] [filter] (living mobs around) | attack filter (walks to the nearest such mob, hits it with its best weapon until it dies, picks up drops) | useon filter [item] (right-click a mob: shears on a sheep...)
+ san action x y z slot value [text] (in an open SAN console, its screen's clicks: 0 put device x y z slot on LUN value (-1 none), 1 toggle host kind slot at x y z on LUN value, 2 rename LUN value to text; the menu lists luns, devices, hosts)`
 
 const TOOLS = [
   { name: 'start', description: 'Start the playtest server of an Uptime pack (takes 1-5 minutes). The world is kept between runs unless fresh.',
