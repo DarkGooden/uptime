@@ -153,15 +153,17 @@ function readLog({ pattern, lines }) {
 
 // ---- MCP
 
-const BOT_HELP = `One /dcbot action of the survival test player ClaudeBot. Answers are one line of JSON; "msgs" are messages blocks showed the player.
+const BOT_HELP = `/dcbot actions of the survival test player ClaudeBot: one per line (several lines run in order and stop at the first that fails).
+Answers are one line of JSON each; "msgs" are messages blocks showed the player, "warning" what a player would notice (full inventory...).
 Actions (coordinates are absolute "x y z"; items are ids like minecraft:oak_log or datacenter:server_rack):
- spawn [x y z] | reset (empty inventory, at world spawn) | status | inv
- goto x y z (teleports to the nearest standable spot; distance is counted) | surface x z
+ spawn [x y z] | reset (empty inventory, at world spawn) | status | inv | pickup (items at its feet)
+ goto x y z (teleports to the nearest standable spot; distance is counted) | surface x z | portal (go through the portal it stands in)
  scan [radius 1-24] [filter] (block ids around, with nearest position; no filter hides stone/dirt/water...)
  block x y z (state, block entity data, whether it is in reach)
- break x y z (uses its best tool, picks up drops; reach ~4.5 blocks) | place x y z item [look north|south|east|west|up|down]
- use x y z [item] (right-click; opens the block's menu if it has one)
- menu | click slot [button] [pickup|quick_move|swap|throw|pickup_all] | button id | close
+ break x y z (uses its best tool, picks up drops; reach ~4.5 blocks) | place x y z item [north|south|east|west|up|down]
+ use x y z [item] (right-click; opens the block's menu, else uses the item: a bucket on water, flint and steel...)
+ useitem item [offhand item] (right-click in the air and hold until done: eat, Create sandpaper with the item to polish in the off hand)
+ menu ("bag" = menu slot of each of its items) | click slot [button] [pickup|quick_move|swap|throw|pickup_all] | button id (a rack's server ⚙ = 0-7) | close
  craft item [count] (crafting-table recipes from its inventory; 3x3 needs a crafting table within reach)
  recipes item (every recipe that makes it: crafting, smelting, the mod's machines...)
  insert x y z item [count] [side] | extract x y z [item] [count] [side] | contents x y z [side] | drop item count`
@@ -189,7 +191,15 @@ async function callTool(name, a) {
   switch (name) {
     case 'start': return start(a || {})
     case 'stop': return stop()
-    case 'bot': return run('dcbot ' + String(a.action).replace(/^\/?dcbot\s+/, ''))
+    case 'bot': {
+      const out = []
+      for (const line of String(a.action).split('\n').map(l => l.trim()).filter(Boolean)) {
+        const r = await run('dcbot ' + line.replace(/^\/?dcbot\s+/, ''))
+        out.push(r)
+        if (!r.startsWith('{') || r.includes('"ok":false')) break
+      }
+      return out.join('\n')
+    }
     case 'cmd': return run(String(a.command))
     case 'wait': { const s = Math.max(1, Math.min(300, Number(a.seconds) || 1)); await sleep(s * 1000); return `Waited ${s}s.` }
     case 'log': return readLog(a || {})
