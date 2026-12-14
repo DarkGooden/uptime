@@ -48,6 +48,20 @@ Este script descarrega os mods do servidor para `test/<pack>` e arranca um servi
 - Com `--playtest` (`./test_boot.sh <pack> --playtest`), corre também o `playtest.js`: monta pequenos datacenters com comandos, avança **uma hora de jogo** com `/tick sprint` (cerca de 20 s) e mostra o que renderam, com a configuração do pack. Ver [Equilíbrio](#equilíbrio).
 - No log do KubeJS: `11/11 recipe ties applied` e `3/3 recipe rewrites loaded` (Advanced), ou `2/2` (Uptime). Uma ligação de receitas que deixe de funcionar, por exemplo depois de um mod ser atualizado, aparece como aviso.
 
+### Jogar com o Claude (MCP `mcplay`)
+
+O `tools/mcplay/server.js` é um servidor MCP sem dependências. Põe o Claude a jogar um pack como jogador de sobrevivência, sem cliente nem screenshots, e cada ação custa uma linha de JSON. O `.mcp.json` deste repositório já o regista no Claude Code: depois de abrir uma sessão aqui, aprova o servidor `mcplay`.
+
+Ferramentas:
+- `start {pack, fresh}`: corre `play_server.sh`, um servidor do pack com RCON (porta 25575) e `[dev] botCommands = true`. O mundo fica de uma vez para a outra; `fresh` começa um novo.
+- `bot {action}`: uma ação do bot `/dcbot` do Advanced Datacenter, como `break 10 64 -3`, `craft minecraft:furnace` ou `recipes datacenter:server_rack`. Ver a [wiki do mod](https://github.com/DarkGooden/datacenter/wiki/Desenvolvimento#bot-de-teste-dcbot).
+- `cmd {command}`: um comando de consola, para inspecionar.
+- `wait {seconds}`: deixa o jogo correr.
+- `log {pattern}`: mostra o log do servidor.
+- `stop`: para o servidor e guarda o mundo e o bot.
+
+Por exemplo: *"joga o Uptime desde o início até teres o primeiro rack a funcionar e diz-me onde ficaste preso"*.
+
 ## Estrutura
 
 - `packs/<pack>/pack.json`: nome, versão, NeoForge e lista de mods (slugs do Modrinth).
