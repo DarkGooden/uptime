@@ -34,7 +34,31 @@ const UPTIME_REWRITES = {
     results: [{ count: 1, id: 'oritech:advanced_computing_engine' }], time: 5 },
 }
 
+// Early-game recipes without far-away materials (playtest 2026-12-14: prismarine needs guardians, dried kelp an ocean,
+// quartz the Nether). Advanced Datacenter has them from 0.8.1; until the pack ships that version they are added here,
+// and skipped when the mod already has them (the filter finds the mod's own recipe).
+// [id, output, count, pattern, key, filter that finds the mod's version]
+const UPTIME_EARLY = [
+  ['uptime:fiber_cable_copper', 'datacenter:fiber_cable', 4, ['GGG', 'CSC', 'GGG'],
+    { G: 'minecraft:glass_pane', C: '#c:ingots/copper', S: 'minecraft:string' }, { id: 'datacenter:fiber_cable_copper' }],
+  ['uptime:power_cable_wool', 'datacenter:power_cable', 12, ['KKK', 'CCC', 'KKK'],
+    { K: '#minecraft:wool', C: '#c:ingots/copper' }, { id: 'datacenter:power_cable', input: 'minecraft:white_wool' }],
+]
+
+function addEarly(event, tag) {
+  let added = 0
+  UPTIME_EARLY.forEach(r => {
+    let has = 0
+    event.forEachRecipe(r[5], x => { has++ })
+    if (has > 0) return
+    event.shaped(Item.of(r[1], r[2]), r[3], r[4]).id(r[0])
+    added++
+  })
+  console.info(`[${tag}] ${added}/${UPTIME_EARLY.length} early recipes added (the rest come with the mod)`)
+}
+
 ServerEvents.recipes(event => {
+  addEarly(event, 'Uptime Advanced')
   UPTIME_TIES.forEach(t => event.replaceInput({ output: t[0] }, t[1], t[2]))
   Object.keys(UPTIME_REWRITES).forEach(id => {
     event.remove({ id: id })

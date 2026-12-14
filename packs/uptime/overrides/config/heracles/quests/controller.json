@@ -11,11 +11,15 @@
     "description": [
       "O **Controlador** é o cérebro da rede: só pode haver um por rede.",
       "Tudo o que ligares a ele com fibra passa a fazer parte do datacenter.",
+      "Leva placas de circuito (quartzo do Nether ou, com metade do rendimento, **cobre**) e um **Electron Tube** do Create:",
+      "rose quartz polida com lixa e uma iron sheet.",
       "",
       "<details><summary>English</summary>",
       "",
       "The **Controller** is the network's brain: one per network.",
       "Everything you connect to it with fiber becomes part of the datacenter.",
+      "It takes circuit boards (Nether quartz or, at half the yield, **copper**) and a Create **Electron Tube**:",
+      "rose quartz polished with sandpaper, and an iron sheet.",
       "",
       "</details>"
     ],

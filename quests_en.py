@@ -19,6 +19,12 @@ EN = {
     "Tudo gasta FE. O **Gerador a Combustão** queima carvão e chega para começar.":
         "Everything uses FE. The **Combustion Generator** burns coal and is enough to start.",
     "Liga-o com **Cabo de Energia**.": "Hook it up with **Power Cable**.",
+    "O cabo leva cobre e alga seca ou **lã**.": "The cable takes copper and dried kelp or **wool**.",
+    "Faz-se com vidro, linha e **cobre** (ou cristais de prismarine, que rendem o dobro).":
+        "It is made of glass, string and **copper** (or prismarine crystals, which make twice as much).",
+    "Leva placas de circuito (quartzo do Nether ou, com metade do rendimento, **cobre**) e um **Electron Tube** do Create:":
+        "It takes circuit boards (Nether quartz or, at half the yield, **copper**) and a Create **Electron Tube**:",
+    "rose quartz polida com lixa e uma iron sheet.": "rose quartz polished with sandpaper, and an iron sheet.",
     "Liga-o às máquinas com **Cabo de Energia**.": "Hook it up to the machines with **Power Cable**.",
     "O **Controlador** é o cérebro da rede: só pode haver um por rede.":
         "The **Controller** is the network's brain: one per network.",

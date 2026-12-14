@@ -11,11 +11,13 @@
     "description": [
       "Tudo gasta FE. O **Gerador a Combustão** queima carvão e chega para começar.",
       "Liga-o às máquinas com **Cabo de Energia**.",
+      "O cabo leva cobre e alga seca ou **lã**.",
       "",
       "<details><summary>English</summary>",
       "",
       "Everything uses FE. The **Combustion Generator** burns coal and is enough to start.",
       "Hook it up to the machines with **Power Cable**.",
+      "The cable takes copper and dried kelp or **wool**.",
       "",
       "</details>"
     ],
