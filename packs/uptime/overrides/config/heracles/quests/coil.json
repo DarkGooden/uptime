@@ -11,13 +11,13 @@
     "description": [
       "O **Create: New Age** transforma rotação em FE para o datacenter.",
       "Põe os **ímanes** num anel à volta da bobina, a **2 blocos do eixo** (encostados não geram); as **escovas de carbono** recolhem o FE.",
-      "Uma roda de água dá pouco: junta várias rodas ou passa ao vapor.",
+      "Uma roda de água dá ~16 FE/t: são precisas **~5 rodas** por gerador a carvão. Junta várias ou passa ao vapor.",
       "",
       "<details><summary>English</summary>",
       "",
       "**Create: New Age** turns rotation into FE for the datacenter.",
       "Put the **magnets** in a ring around the coil, **2 blocks from its axis** (touching it they generate nothing); the **carbon brushes** collect the FE.",
-      "One water wheel gives little: add more wheels or move on to steam.",
+      "One water wheel gives ~16 FE/t: it takes **~5 wheels** per coal generator. Add more or move on to steam.",
       "",
       "</details>"
     ],

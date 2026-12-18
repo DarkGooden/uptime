@@ -202,7 +202,8 @@ def startup(hard):
           ["Uma falha de energia é uma falha de SLA. Quando o carvão acaba, o gerador pára e os clientes notam.",
            "O **Banco de Baterias** guarda 2 M FE e alimenta a rede quando os geradores não chegam:",
            "com um datacenter pequeno, dá mais de 10 minutos de autonomia.",
-           "Liga-o ao **controlador** com um **cabo de energia**: através dos geradores não chega."],
+           "Liga-o ao **controlador** com um **cabo de energia**: através dos geradores não chega.",
+           "Sem energia, o terminal não abre: guarda algum combustível fora da rede para um apagão."],
           [item("datacenter:battery_bank")], ["billing"], [give("minecraft:coal", 32)]),
     ])
 
@@ -243,7 +244,8 @@ def hyperscaler(hard):
     return ("4 · Hyperscaler", "datacenter:noc_display", [
         q("chiller", (0, 0), "datacenter:chiller", "Cold Blooded", "Sangue Frio",
           ["Ventoinhas não chegam para muitos racks. **Chillers**, **tanques de imersão** ou uma",
-           "**torre de arrefecimento** levam o calor para fora."],
+           "**torre de arrefecimento** levam o calor para fora.",
+           "O chiller gasta água: uma **fonte de água encostada** enche-o sozinha (2 baldes nas pontas de um buraco 3×1 fazem uma fonte infinita)."],
           [adv("datacenter:keep_cool")], ["business"], [xp(20)]),
         q("aisles", (2, 0), "datacenter:containment_panel", "Hot Aisle, Cold Aisle", "Corredor Quente, Corredor Frio",
           ["Os **painéis de contenção** separam o ar quente do frio. Os racks ficam mais frescos."],
@@ -289,7 +291,7 @@ def power_casual():
         q("coil", (2, 0), "create_new_age:generator_coil", "Rotation to FE", "Rotação em FE",
           ["O **Create: New Age** transforma rotação em FE para o datacenter.",
            "Põe os **ímanes** num anel à volta da bobina, a **2 blocos do eixo** (encostados não geram); as **escovas de carbono** recolhem o FE.",
-           "Uma roda de água dá pouco: junta várias rodas ou passa ao vapor."],
+           "Uma roda de água dá ~16 FE/t: são precisas **~5 rodas** por gerador a carvão. Junta várias ou passa ao vapor."],
           [item("create_new_age:generator_coil"), item("create_new_age:carbon_brushes"),
            item("create_new_age:redstone_magnet", 4)], ["wheel"], [xp(10)]),
         q("steam", (4, 0), "create:steam_engine", "Full Steam", "A Todo o Vapor",

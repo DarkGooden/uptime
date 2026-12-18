@@ -218,8 +218,12 @@ EN = {
         'Connect it to the **controller** with a **power cable**: it does not reach it through the generators.',
     'Põe os **ímanes** num anel à volta da bobina, a **2 blocos do eixo** (encostados não geram); as **escovas de carbono** recolhem o FE.':
         'Put the **magnets** in a ring around the coil, **2 blocks from its axis** (touching it they generate nothing); the **carbon brushes** collect the FE.',
-    'Uma roda de água dá pouco: junta várias rodas ou passa ao vapor.':
-        'One water wheel gives little: add more wheels or move on to steam.',
+    'Uma roda de água dá ~16 FE/t: são precisas **~5 rodas** por gerador a carvão. Junta várias ou passa ao vapor.':
+        'One water wheel gives ~16 FE/t: it takes **~5 wheels** per coal generator. Add more or move on to steam.',
+    'O chiller gasta água: uma **fonte de água encostada** enche-o sozinha (2 baldes nas pontas de um buraco 3×1 fazem uma fonte infinita).':
+        'The chiller uses water: a **water source next to it** fills it by itself (2 buckets at the ends of a 3×1 hole make an infinite source).',
+    'Sem energia, o terminal não abre: guarda algum combustível fora da rede para um apagão.':
+        'Without power the terminal does not open: keep some fuel outside the network for an outage.',
     'O foguetão não se faz na mesa de crafting: monta-se na bancada (vê no JEI).':
         'The rocket is not made on a crafting table: it is assembled on the workbench (see JEI).',
 }
