@@ -20,13 +20,19 @@ PACKS = {
                "gallery": [("front_day", "shot_front_day.png", "Build a real server hall"),
                            ("hot_aisle", "shot_hot_aisle.png", "Hot aisles and in-row cooling"),
                            ("noc", "shot_noc.png", "Watch it live on the NOC wall"),
-                           ("array", "shot_array.png", "RAID arrays and tape libraries")]},
+                           ("coin", "shot_array.png", "Mine DataCoin and play the market"),
+                           ("server", "gui_server.png", "Build every server part by part"),
+                           ("contracts", "gui_billing.png", "Customers pay as long as you keep the SLA"),
+                           ("night", "shot_close_night.png", "A hall that glows at night")]},
     "uptime-advanced": {"title": "UPTIME", "sub": "ADVANCED", "accent": (255, 106, 48), "leds": (255, 120, 40),
                         "bg": ((40, 14, 8), (10, 4, 4)),
                         "gallery": [("front_night", "shot_front_night.png", "Five nines or bust"),
                                     ("production", "shot_production.png", "Make every chip yourself"),
                                     ("multiblocks", "shot_multiblocks.png", "Arc furnace and lithography cleanroom"),
-                                    ("containment", "shot_containment.png", "Contain the heat or lose the customer")]},
+                                    ("containment", "shot_containment.png", "Contain the heat or lose the customer"),
+                                    ("hot_aisle", "shot_hot_aisle.png", "Hot aisle, cold aisle: facing matters"),
+                                    ("san", "gui_san.png", "Carve your storage into a SAN"),
+                                    ("server", "gui_server.png", "Overclock, ECC and hypervisors")]},
 }
 
 
