@@ -143,8 +143,11 @@ def build(pack_id, download=None, update=False):
     index = {"formatVersion": 1, "game": "minecraft", "versionId": meta["version"], "name": meta["name"],
              "summary": meta["summary"], "files": files,
              "dependencies": {"minecraft": MC, "neoforge": meta["neoforge"]}}
-    os.makedirs(os.path.join(HERE, "dist"), exist_ok=True)
-    out = os.path.join(HERE, "dist", f"{meta['name'].replace(' ', '-')}-{meta['version']}.mrpack")
+    # a test build (--download, from test_boot.sh and the server scripts) must not replace the release file in dist/:
+    # without MODRINTH_TOKEN or DATACENTER_URL it puts the mod jar in the pack, which Modrinth does not accept
+    out_dir = download if download else os.path.join(HERE, "dist")
+    os.makedirs(out_dir, exist_ok=True)
+    out = os.path.join(out_dir, f"{meta['name'].replace(' ', '-')}-{meta['version']}.mrpack")
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("modrinth.index.json", json.dumps(index, indent=1))
         for base in (os.path.join(HERE, "shared"), os.path.join(pack_dir, "overrides")):
