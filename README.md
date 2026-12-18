@@ -62,6 +62,10 @@ Ferramentas:
 
 Por exemplo: *"joga o Uptime desde o início até teres o primeiro rack a funcionar e diz-me onde ficaste preso"*.
 
+### Jogar com amigos
+
+`./host_server.sh <pack> [--fresh]` corre um servidor normal do pack em `test/<pack>-host`: contas reais (`online-mode`), whitelist ligada da primeira vez (muda-se no `server.properties`) e porta 25565 só em `127.0.0.1`. Para entrarem de fora sem mostrar o IP de casa, usa um túnel como o [playit.gg](https://playit.gg) (túnel "Minecraft Java" para `127.0.0.1:25565`); os amigos instalam o `.mrpack` da release e entram pelo endereço do túnel.
+
 ## Estrutura
 
 - `packs/<pack>/pack.json`: nome, versão, NeoForge e lista de mods (slugs do Modrinth).
@@ -71,7 +75,7 @@ Por exemplo: *"joga o Uptime desde o início até teres o primeiro rack a funcio
 - `playtest.js`: o teste de jogo simulado (só para o `test_boot.sh --playtest`, não vai nos packs).
 - `quests_en.py`: o inglês das descrições, linha a linha.
 - `art.py`: gera `art/<pack>/icon.png` (ícone 512×512, desenhado com as texturas do mod) e `art/<pack>/gallery/` (capturas do mod com o nome do pack), para a página do Modrinth.
-- `shared/`: ficheiros comuns aos dois packs.
+- `shared/`: ficheiros comuns aos dois packs. Inclui `kubejs/client_scripts/heracles_client_fix.js`: o Heracles 2.0.3 no NeoForge não prepara o cliente para as quests de um servidor dedicado, e sem este script o jogador é desligado ao entrar ("Failed to decode packet ... heracles/sync_quests").
 
 ## Quests
 

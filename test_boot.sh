@@ -43,6 +43,10 @@ until grep -qE "Done \([0-9.,]+s\)!" "$LOG" 2>/dev/null; do
   sleep 5
 done
 grep -oE "Done \([0-9.,]+s\)!" "$LOG" && echo "BOOT OK"
+# the quest check runs on ServerEvents.loaded and its log can land a moment after "Done": wait for it before stopping
+end=$((SECONDS + 60))
+until grep -q "QUESTCHECK" "$DIR/logs/kubejs/server.log" 2>/dev/null || (( SECONDS > end )); do sleep 2; done
+sleep 2
 if [ "$PLAYTEST" = "--playtest" ]; then
   end=$((SECONDS + 900))
   until grep -q "PLAYTEST_DONE" "$DIR/logs/kubejs/server.log" 2>/dev/null; do
