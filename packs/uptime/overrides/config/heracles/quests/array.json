@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
     "title": "{\"translate\": \"quest.uptime.array\", \"fallback\": \"Redundância\"}",
     "description": [
       "O **Storage Array** junta discos em RAID. Um disco que morre deixa de ser um desastre.",
@@ -20,14 +21,14 @@
     "groups": {
       "2 · Startup": {
         "position": [
-          0,
-          72
+          -324,
+          -100
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

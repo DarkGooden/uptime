@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
     "title": "{\"translate\": \"quest.uptime.treasury\", \"fallback\": \"Tesouraria\"}",
     "description": [
       "Junta DataCoin a sério. O mercado sobe e desce: vende na altura certa.",
@@ -20,14 +21,14 @@
     "groups": {
       "7 · Fim de Jogo": {
         "position": [
-          72,
-          0
+          -212,
+          -100
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

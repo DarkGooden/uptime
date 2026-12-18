@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
     "title": "{\"translate\": \"quest.uptime.business\", \"fallback\": \"Classe Executiva\"}",
     "description": [
       "Um contrato **Business** paga mais e exige mais uptime.",
@@ -20,14 +21,14 @@
     "groups": {
       "2 · Startup": {
         "position": [
-          288,
-          0
+          -100,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

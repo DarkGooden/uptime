@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
     "title": "{\"translate\": \"quest.uptime.ups\", \"fallback\": \"Sem Interrupções\"}",
     "description": [
       "Uma falha de energia é uma falha de SLA. Quando o carvão acaba, o gerador pára e os clientes notam.",
@@ -30,14 +31,14 @@
     "groups": {
       "2 · Startup": {
         "position": [
-          0,
-          144
+          -268,
+          -180
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

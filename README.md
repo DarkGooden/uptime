@@ -74,10 +74,14 @@ Por exemplo: *"joga o Uptime desde o início até teres o primeiro rack a funcio
 - `quests.py`: as quests dos dois packs (dados em Python). Gera `overrides/config/heracles/` e as traduções dos títulos em `overrides/kubejs/assets/uptime/lang/`. Não edites os JSON gerados: muda o `quests.py`.
 - `playtest.js`: o teste de jogo simulado (só para o `test_boot.sh --playtest`, não vai nos packs).
 - `quests_en.py`: o inglês das descrições, linha a linha.
+- `questbook.py`: o aspeto do livro de quests. Pinta as texturas do Heracles com as cores dos ecrãs do mod (painéis ardósia escuros, destaque azul, o mapa como chão técnico de datacenter) e escreve-as, com o `theme.json` das cores do texto, em `shared/kubejs/assets/heracles/`. Corre outra vez depois de atualizar o Heracles.
+- `preview_quests.sh <pack> [quest ...]`: tira capturas do livro de quests sem jogar (um cliente do pack, com algumas quests feitas para se verem todos os estados) em `test/<pack>-client/screenshots/`. Serve para ver mudanças ao tema ou à arrumação.
 - `art.py`: gera `art/<pack>/icon.png` (ícone 512×512, desenhado com as texturas do mod) e `art/<pack>/gallery/` (capturas do mod com o nome do pack), para a página do Modrinth.
 - `shared/`: ficheiros comuns aos dois packs. Inclui `kubejs/client_scripts/heracles_client_fix.js`: o Heracles 2.0.3 no NeoForge não prepara o cliente para as quests de um servidor dedicado, e sem este script o jogador é desligado ao entrar ("Failed to decode packet ... heracles/sync_quests").
 
 ## Quests
+
+A arrumação de cada capítulo é automática (`layout()` no `quests.py`), a partir das dependências: uma coluna por passo, o caminho mais comprido numa linha a direito ao centro, os ramos que alimentam esse caminho por cima e os outros por baixo. A moldura diz o tipo de quest: **hexágono** para o início e o fim do capítulo, **engrenagem** para uma máquina multibloco, **quadrado** para o caminho principal e **círculo** para os ramos. O capítulo inteiro vê-se desde o início, com as quests por abrir a cinzento.
 
 Capítulos: **Garagem → Startup → Fábrica de Chips → Hyperscaler → Energia → Espaço → Fim de Jogo**. Os capítulos abrem por ordem: o primeiro servidor abre a Startup, o contrato Business abre o Hyperscaler e o Espaço, e o contrato Enterprise abre o Fim de Jogo. A Energia está aberta desde o início, porque é precisa logo.
 

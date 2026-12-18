@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
     "title": "{\"translate\": \"quest.uptime.topbin\", \"fallback\": \"Topo de Gama\"}",
     "description": [
       "Um **CPU Extreme** ou uma **GPU Pro**: o melhor silício que sabes fazer.",
@@ -20,14 +21,14 @@
     "groups": {
       "3 · Fábrica de Chips": {
         "position": [
-          432,
-          0
+          -100,
+          -100
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

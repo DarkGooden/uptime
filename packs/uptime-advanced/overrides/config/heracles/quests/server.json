@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
     "title": "{\"translate\": \"quest.uptime.server\", \"fallback\": \"Bare Metal\"}",
     "description": [
       "Um servidor vazio não faz nada: precisa de **CPU**, **RAM**, **sistema operativo** e **discos**.",
@@ -22,14 +23,14 @@
     "groups": {
       "3 · Fábrica de Chips": {
         "position": [
-          288,
-          72
+          -156,
+          -100
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

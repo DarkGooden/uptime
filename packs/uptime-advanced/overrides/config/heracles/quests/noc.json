@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
     "title": "{\"translate\": \"quest.uptime.noc\", \"fallback\": \"Centro de Operações\"}",
     "description": [
       "O **Ecrã NOC** mostra gráficos em direto, energia, temperatura e PUE.",
@@ -20,14 +21,14 @@
     "groups": {
       "4 · Hyperscaler": {
         "position": [
-          288,
-          0
+          -212,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

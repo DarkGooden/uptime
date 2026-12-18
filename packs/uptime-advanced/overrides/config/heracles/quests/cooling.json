@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
     "title": "{\"translate\": \"quest.uptime.cooling\", \"fallback\": \"Mantém-no a Funcionar\"}",
     "description": [
       "Servidores aquecem. Sem ventilação o rack chega a **crítico** e queima peças.",
@@ -24,14 +25,14 @@
     "groups": {
       "1 · Garagem": {
         "position": [
-          432,
-          72
+          -100,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
     "title": "{\"translate\": \"quest.uptime.parts\", \"fallback\": \"Peças\"}",
     "description": [
       "CPU básico, 16 GB de RAM, os SO de armazenamento e de computação e um disco HDD. Saem da Montadora e do Testador de Chips.",
@@ -26,14 +27,14 @@
     "groups": {
       "3 · Fábrica de Chips": {
         "position": [
-          288,
-          144
+          -100,
+          -100
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

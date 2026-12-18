@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
     "title": "{\"translate\": \"quest.uptime.machines\", \"fallback\": \"Oficina\"}",
     "description": [
       "Britadeira, Forno de Ligas, Prensa e Trefiladora: as máquinas base da produção.",
@@ -22,15 +23,15 @@
     "groups": {
       "3 · Fábrica de Chips": {
         "position": [
-          0,
-          0
+          -436,
+          -100
         ]
       }
     },
     "subtitle": "{\"translate\": \"quest.uptime.machines.sub\", \"fallback\": \"Opcional no Uptime: as receitas simples também fazem chips\"}"
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [],

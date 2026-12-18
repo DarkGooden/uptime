@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
     "title": "{\"translate\": \"quest.uptime.machines\", \"fallback\": \"Oficina\"}",
     "description": [
       "Britadeira, Forno de Ligas, Prensa e Trefiladora: as máquinas base da produção.",
@@ -22,14 +23,14 @@
     "groups": {
       "1 · Garagem": {
         "position": [
-          144,
-          0
+          -380,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

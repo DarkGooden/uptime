@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
     "title": "{\"translate\": \"quest.uptime.wheel\", \"fallback\": \"Rodar\"}",
     "description": [
       "O **Create** dá força mecânica. Uma roda de água é o início.",
@@ -20,14 +21,14 @@
     "groups": {
       "5 · Energia": {
         "position": [
-          0,
-          0
+          -268,
+          -100
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [],

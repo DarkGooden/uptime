@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
     "title": "{\"translate\": \"quest.uptime.turbine\", \"fallback\": \"Turbina\"}",
     "description": [
       "Uma **Turbina Industrial** transforma vapor em muito FE.",
@@ -20,14 +21,14 @@
     "groups": {
       "5 · Energia a Sério": {
         "position": [
-          216,
-          72
+          -212,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

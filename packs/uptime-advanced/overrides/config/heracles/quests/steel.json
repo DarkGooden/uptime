@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
     "title": "{\"translate\": \"quest.uptime.steel\", \"fallback\": \"Aço\"}",
     "description": [
       "Aço entra nos racks e no controlador. O **Forno de Coque** e o **Alto-Forno** do",
@@ -22,14 +23,14 @@
     "groups": {
       "5 · Energia a Sério": {
         "position": [
-          0,
-          0
+          -436,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [],

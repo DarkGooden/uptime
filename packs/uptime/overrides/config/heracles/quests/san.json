@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
     "title": "{\"translate\": \"quest.uptime.san\", \"fallback\": \"SAN\"}",
     "description": [
       "A **Consola SAN** divide o armazenamento em LUNs e decide quem vê o quê.",
@@ -20,14 +21,14 @@
     "groups": {
       "4 · Hyperscaler": {
         "position": [
-          216,
-          0
+          -268,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

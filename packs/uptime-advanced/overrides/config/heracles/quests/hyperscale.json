@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
     "title": "{\"translate\": \"quest.uptime.hyperscale\", \"fallback\": \"Hyperscaler\"}",
     "description": [
       "Uma sala cheia de racks topo de gama e antimatéria a sobrar.",
@@ -20,14 +21,14 @@
     "groups": {
       "7 · Fim de Jogo": {
         "position": [
-          144,
-          0
+          -156,
+          -100
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
     "title": "{\"translate\": \"quest.uptime.suit\", \"fallback\": \"Fato Espacial\"}",
     "description": [
       "Lá fora não há ar. Fato espacial completo e oxigénio.",
@@ -20,14 +21,14 @@
     "groups": {
       "6 · Espaço": {
         "position": [
-          0,
-          72
+          -268,
+          -180
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

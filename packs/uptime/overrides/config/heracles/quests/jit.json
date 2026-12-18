@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
     "title": "{\"translate\": \"quest.uptime.jit\", \"fallback\": \"Just in Time\"}",
     "description": [
       "O **Stock Keeper** mantém quantidades e o **Level Emitter** dá redstone quando há pouco.",
@@ -20,14 +21,14 @@
     "groups": {
       "2 · Startup": {
         "position": [
-          144,
-          72
+          -212,
+          -100
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

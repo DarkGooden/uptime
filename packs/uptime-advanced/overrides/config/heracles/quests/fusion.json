@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
     "title": "{\"translate\": \"quest.uptime.fusion\", \"fallback\": \"Fusão\"}",
     "description": [
       "O **Reator de Fusão**: a energia de uma estrela para o teu datacenter.",
@@ -20,14 +21,14 @@
     "groups": {
       "5 · Energia a Sério": {
         "position": [
-          360,
-          36
+          -100,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

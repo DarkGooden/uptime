@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
     "title": "{\"translate\": \"quest.uptime.power\", \"fallback\": \"Primeira Energia\"}",
     "description": [
       "Tudo gasta FE. O **Gerador a Combustão** queima carvão e chega para começar.",
@@ -24,14 +25,14 @@
     "groups": {
       "1 · Garagem": {
         "position": [
-          72,
-          0
+          -436,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

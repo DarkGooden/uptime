@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
     "title": "{\"translate\": \"quest.uptime.welcome\", \"fallback\": \"Bem-vindo ao Uptime\"}",
     "description": [
       "Constróis um **datacenter a sério**: racks, servidores, energia, calor e clientes que pagam.",
@@ -28,14 +29,14 @@
     "groups": {
       "1 · Garagem": {
         "position": [
-          0,
-          0
+          -436,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [],

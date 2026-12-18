@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/gears.png",
     "title": "{\"translate\": \"quest.uptime.litho\", \"fallback\": \"Vida de Fábrica\"}",
     "description": [
       "A **Litografia** grava o desenho da máscara no wafer. Daqui sai o primeiro die.",
@@ -20,14 +21,14 @@
     "groups": {
       "3 · Fábrica de Chips": {
         "position": [
-          216,
-          0
+          -268,
+          -100
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

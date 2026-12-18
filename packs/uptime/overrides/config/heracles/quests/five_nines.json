@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
     "title": "{\"translate\": \"quest.uptime.five_nines\", \"fallback\": \"Cinco Noves\"}",
     "description": [
       "99,999% de uptime: cinco minutos de falha por ano. Três contratos Enterprise ao mesmo tempo.",
@@ -20,14 +21,14 @@
     "groups": {
       "7 · Fim de Jogo": {
         "position": [
-          0,
-          0
+          -268,
+          -100
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

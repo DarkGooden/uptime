@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
     "title": "{\"translate\": \"quest.uptime.patterns\", \"fallback\": \"Ensinar as Máquinas\"}",
     "description": [
       "O **Pattern Provider** e os **Processing Patterns** deixam o autocrafting usar qualquer máquina,",
@@ -22,14 +23,14 @@
     "groups": {
       "2 · Startup": {
         "position": [
-          216,
-          72
+          -156,
+          -100
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

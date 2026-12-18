@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
     "title": "{\"translate\": \"quest.uptime.hypervisor\", \"fallback\": \"Virtualização\"}",
     "description": [
       "O SO **Hipervisor** junta computação e armazenamento no mesmo servidor.",
@@ -20,14 +21,14 @@
     "groups": {
       "4 · Hyperscaler": {
         "position": [
-          216,
-          72
+          -212,
+          -180
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
     "title": "{\"translate\": \"quest.uptime.wireless\", \"fallback\": \"Sem Fios\"}",
     "description": [
       "O **Terminal Sem Fios** leva a rede no bolso.",
@@ -20,14 +21,14 @@
     "groups": {
       "6 · Espaço": {
         "position": [
-          288,
-          0
+          -100,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

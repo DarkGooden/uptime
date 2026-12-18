@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
     "title": "{\"translate\": \"quest.uptime.mars\", \"fallback\": \"Planeta Vermelho\"}",
     "description": [
       "Um foguetão de nível 2 chega a **Marte**.",
@@ -20,14 +21,14 @@
     "groups": {
       "6 · Espaço": {
         "position": [
-          216,
-          72
+          -156,
+          -100
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

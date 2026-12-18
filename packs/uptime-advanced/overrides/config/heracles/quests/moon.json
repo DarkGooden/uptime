@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
     "title": "{\"translate\": \"quest.uptime.moon\", \"fallback\": \"Um Pequeno Passo\"}",
     "description": [
       "Aterra na **Lua**.",
@@ -20,14 +21,14 @@
     "groups": {
       "6 · Espaço": {
         "position": [
-          144,
-          0
+          -212,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

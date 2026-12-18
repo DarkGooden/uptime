@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
     "title": "{\"translate\": \"quest.uptime.cells\", \"fallback\": \"Sem Interrupções\"}",
     "description": [
       "Uma falha de energia é uma falha de SLA. Guarda energia para as noites e os picos.",
@@ -20,14 +21,14 @@
     "groups": {
       "5 · Energia": {
         "position": [
-          216,
-          36
+          -100,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

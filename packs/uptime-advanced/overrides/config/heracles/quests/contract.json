@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
     "title": "{\"translate\": \"quest.uptime.contract\", \"fallback\": \"Assinado\"}",
     "description": [
       "Um contrato **Básico** é o primeiro cliente. Mete-o na consola e mantém a rede ligada.",
@@ -30,14 +31,14 @@
     "groups": {
       "2 · Startup": {
         "position": [
-          72,
-          0
+          -268,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

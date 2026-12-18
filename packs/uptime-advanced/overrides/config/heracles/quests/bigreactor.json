@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
     "title": "{\"translate\": \"quest.uptime.bigreactor\", \"fallback\": \"Grande Reator\"}",
     "description": [
       "O **Extreme Reactors** constrói reatores de yellorium do tamanho que quiseres.",
@@ -20,14 +21,14 @@
     "groups": {
       "5 · Energia a Sério": {
         "position": [
-          144,
-          72
+          -268,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

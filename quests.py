@@ -12,7 +12,11 @@ import json, os, shutil, sys
 from quests_en import EN
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-GRID = 36  # pixels between two quest slots
+# Layout (see layout()): one column per step of the chapter, the longest chain in a straight line through the middle
+X_STEP, Y_STEP = 56, 40  # pixels between two columns, two rows
+
+# Quest frames (Heracles' own shapes, recoloured by questbook.py): what kind of step a quest is, at a glance
+SHAPE = {"milestone": "hexagons", "machine": "gears", "main": "rounded_squares", "side": "circles"}
 
 # ---- helpers -----------------------------------------------------------------------------------------------------
 
@@ -429,6 +433,68 @@ def description(lines):
     """Portuguese, then the English in a <details> block (blank lines around the markdown so it is still parsed)."""
     return lines + ["", "<details><summary>English</summary>", ""] + [english(l) for l in lines] + ["", "</details>"]
 
+def layout(quests):
+    """Positions and kinds for one chapter, from the dependencies alone (the hand-set pos only breaks ties).
+
+    Column = 1 + the deepest dependency inside the chapter. The longest chain runs straight along y = 0; every other
+    quest takes the free row nearest the average of its parents, so branches fan out above and below the main line.
+    Kinds: the chain's first and last quests are milestones, a quest that asks for a multiblock controller is a machine,
+    the rest of the chain is main and anything off it is side."""
+    ids = [qd["id"] for qd in quests]
+    deps = {qd["id"]: [d for d in qd["deps"] if d in ids] for qd in quests}
+    col = {}
+    def column(i):
+        if i not in col:
+            col[i] = 1 + max((column(d) for d in deps[i]), default=-1)
+        return col[i]
+    for i in ids:
+        column(i)
+    # longest chain (ties: the one ending at the quest listed last, the chapter's goal)
+    best = {}
+    def chain(i):
+        if i not in best:
+            best[i] = max(([*chain(d), i] for d in deps[i]), key=len, default=[i])
+        return best[i]
+    main = max((chain(i) for i in ids), key=lambda c: (len(c), ids.index(c[-1])))
+    order = {qd["id"]: (qd["pos"][1], qd["pos"][0]) for qd in quests}
+    y = {}
+    for c in range(max(col.values()) + 1):
+        layer = sorted((i for i in ids if col[i] == c), key=lambda i: order[i])
+        taken = set()
+        for i in layer:
+            if i in main:
+                y[i] = 0
+                taken.add(0)
+        for i in layer:
+            if i in main:
+                continue
+            want = sum(y[d] for d in deps[i]) / len(deps[i]) if deps[i] else 0
+            # a branch that feeds the main line goes above it, any other branch on the emptier side (below on a tie),
+            # so lines into the main line and lines out of it do not cross
+            if any(i in deps[o] for o in main):
+                up = True
+            else:
+                placed = [v for v in y.values() if v]
+                up = sum(v < 0 for v in placed) < sum(v > 0 for v in placed)
+            slot = min((r for r in range(-8, 9) if r not in taken and (r != 0 or 0 not in taken and not deps[i])),
+                       key=lambda r: (abs(r * Y_STEP - want), (r > 0) if up else (r < 0)))
+            y[i] = slot * Y_STEP
+            taken.add(slot)
+    kinds = {}
+    for qd in quests:
+        i = qd["id"]
+        if i in (main[0], main[-1]):
+            kinds[i] = "milestone"
+        elif any(t.get("item", "").endswith("_controller") for t in qd["tasks"]):
+            kinds[i] = "machine"
+        else:
+            kinds[i] = "main" if i in main else "side"
+    # Heracles 2.0.3 opens a chapter scrolled by (max - min) / 2 + 100 on each axis (its OffsetBounds.center has the sign
+    # wrong; it should be -(max + min) / 2), so the chapter's far corner sits at (0, 0) and the middle lands in the middle
+    w, top, bottom = max(col.values()) * X_STEP, min(y.values()), max(y.values())
+    return {i: (col[i] * X_STEP - w - 100, y[i] - bottom - 100) for i in ids}, kinds
+
+
 def write(pack_id):
     out = os.path.join(HERE, "packs", pack_id, "overrides", "config", "heracles")
     shutil.rmtree(out, ignore_errors=True)
@@ -439,6 +505,7 @@ def write(pack_id):
         # (which only adds and overwrites files) never leaves a stale copy with the same id behind
         folder = os.path.join(out, "quests")
         os.makedirs(folder, exist_ok=True)
+        pos, kinds = layout(quests)
         for qd in quests:
             assert qd["id"] not in seen, qd["id"]
             seen.add(qd["id"])
@@ -446,13 +513,15 @@ def write(pack_id):
             en[key], pt[key] = qd["en"], qd["pt"]
             display = {"icon": {"type": "heracles:item", "item": {"id": qd["icon"], "count": 1}} if not qd["icon"].startswith("#")
                        else {"type": "heracles:item", "item": qd["icon"]},
+                       "icon_background": f"heracles:textures/gui/quest_backgrounds/{SHAPE[kinds[qd['id']]]}.png",
                        "title": text(key, qd["pt"]), "description": description(qd["desc"]),
-                       "groups": {group: {"position": [qd["pos"][0] * GRID, qd["pos"][1] * GRID]}}}
+                       "groups": {group: {"position": list(pos[qd["id"]])}}}
             if qd["sub"]:
                 en[key + ".sub"], pt[key + ".sub"] = english(qd["sub"]), qd["sub"]
                 display["subtitle"] = text(key + ".sub", qd["sub"])
             quest = {"display": display,
-                     "settings": {"hidden": "LOCKED", "unlockNotification": True},
+                     # the whole chapter shows from the start, locked quests greyed out, so you see where it leads
+                     "settings": {"hidden": "DEPENDENCIES_VISIBLE", "unlockNotification": True},
                      "dependencies": qd["deps"],
                      "tasks": {f"t{i}": t for i, t in enumerate(qd["tasks"])},
                      "rewards": {f"r{i}": reward_json(r) for i, r in enumerate(qd["rewards"])}}

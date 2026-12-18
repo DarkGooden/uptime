@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
     "title": "{\"translate\": \"quest.uptime.infuser\", \"fallback\": \"Mekanism\"}",
     "description": [
       "O **Infusor Metalúrgico** abre o Mekanism e os circuitos de controlo.",
@@ -20,14 +21,14 @@
     "groups": {
       "5 · Energia a Sério": {
         "position": [
-          72,
-          0
+          -380,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

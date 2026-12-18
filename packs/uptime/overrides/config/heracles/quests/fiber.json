@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
     "title": "{\"translate\": \"quest.uptime.fiber\", \"fallback\": \"Fibra\"}",
     "description": [
       "A **Fibra** liga racks, terminais e buses ao controlador. Acende quando há dados a passar.",
@@ -22,14 +23,14 @@
     "groups": {
       "1 · Garagem": {
         "position": [
-          144,
-          72
+          -268,
+          -180
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

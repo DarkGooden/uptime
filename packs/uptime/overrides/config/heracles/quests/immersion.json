@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
     "title": "{\"translate\": \"quest.uptime.immersion\", \"fallback\": \"Mergulho\"}",
     "description": [
       "Servidores dentro de líquido dielétrico: o arrefecimento mais eficiente que há.",
@@ -20,14 +21,14 @@
     "groups": {
       "4 · Hyperscaler": {
         "position": [
-          72,
-          72
+          -380,
+          -100
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

@@ -14,6 +14,7 @@ Usage:
   python build.py uptime               # build one pack
   python build.py --update            # pick the newest versions again and rewrite packs/<id>/lock.json
   python build.py uptime --download D  # also download the server-side jars into D/mods (for a boot test)
+  python build.py uptime --download D --client  # the client-side jars instead (for preview_quests.sh)
 """
 import hashlib, json, os, shutil, sys, time, zipfile
 import requests
@@ -101,7 +102,7 @@ def datacenter_on_modrinth(jar):
     return next(f for f in r.json()["files"] if f["hashes"]["sha1"] == sha1)
 
 
-def build(pack_id, download=None, update=False):
+def build(pack_id, download=None, update=False, client=False):
     pack_dir = os.path.join(HERE, "packs", pack_id)
     meta = json.load(open(os.path.join(pack_dir, "pack.json"), encoding="utf-8"))
     if pack_id in quests.PACKS:
@@ -125,7 +126,7 @@ def build(pack_id, download=None, update=False):
         files.append({"path": f"mods/{f['filename']}", "hashes": {"sha1": f["hashes"]["sha1"], "sha512": f["hashes"]["sha512"]},
                       "env": env, "downloads": [f["url"]], "fileSize": f["size"]})
         lines.append(f"| {project['title']} | {version['version_number']} | {env['client']} / {env['server']} |")
-        if download and env["server"] != "unsupported":
+        if download and env["client" if client else "server"] != "unsupported":
             os.makedirs(os.path.join(download, "mods"), exist_ok=True)
             target = os.path.join(download, "mods", f["filename"])
             wanted.add(f["filename"])
@@ -177,10 +178,13 @@ if __name__ == "__main__":
     up = "--update" in args
     if up:
         args.remove("--update")
+    cl = "--client" in args
+    if cl:
+        args.remove("--client")
     dl = None
     if "--download" in args:
         i = args.index("--download")
         dl = args[i + 1]
         del args[i:i + 2]
     for pid in args or sorted(os.listdir(os.path.join(HERE, "packs"))):
-        build(pid, dl, up)
+        build(pid, dl, up, cl)

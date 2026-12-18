@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
     "title": "{\"translate\": \"quest.uptime.legend\", \"fallback\": \"Uptime\"}",
     "description": [
       "Todas as conquistas do datacenter. Parabéns: o teu datacenter é lenda.",
@@ -20,14 +21,14 @@
     "groups": {
       "7 · Fim de Jogo": {
         "position": [
-          216,
-          0
+          -100,
+          -100
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

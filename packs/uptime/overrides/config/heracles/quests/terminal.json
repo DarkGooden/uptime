@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
     "title": "{\"translate\": \"quest.uptime.terminal\", \"fallback\": \"Painel Único\"}",
     "description": [
       "O **Terminal** mostra tudo o que está guardado nos discos da rede. Pesquisa, tira e põe.",
@@ -22,14 +23,14 @@
     "groups": {
       "1 · Garagem": {
         "position": [
-          216,
-          72
+          -100,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

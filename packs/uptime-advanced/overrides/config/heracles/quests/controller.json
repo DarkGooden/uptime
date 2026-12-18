@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/rounded_squares.png",
     "title": "{\"translate\": \"quest.uptime.controller\", \"fallback\": \"O Controlador\"}",
     "description": [
       "O **Controlador** é o cérebro da rede: só pode haver um por rede.",
@@ -22,14 +23,14 @@
     "groups": {
       "1 · Garagem": {
         "position": [
-          288,
-          72
+          -212,
+          -140
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [

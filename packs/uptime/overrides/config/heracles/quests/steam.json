@@ -7,6 +7,7 @@
         "count": 1
       }
     },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/circles.png",
     "title": "{\"translate\": \"quest.uptime.steam\", \"fallback\": \"A Todo o Vapor\"}",
     "description": [
       "Motores a vapor dão muito mais força: caldeira, queimador de blaze e água.",
@@ -20,14 +21,14 @@
     "groups": {
       "5 · Energia": {
         "position": [
-          144,
-          0
+          -156,
+          -100
         ]
       }
     }
   },
   "settings": {
-    "hidden": "LOCKED",
+    "hidden": "DEPENDENCIES_VISIBLE",
     "unlockNotification": true
   },
   "dependencies": [
