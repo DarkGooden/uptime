@@ -142,7 +142,7 @@ Os valores mudam-se em `packs/<pack>/overrides/config/datacenter-common.toml` (e
 3. Commit, tag `vX.Y.Z` e release no GitHub com os dois `.mrpack` (marcada como *pre-release* enquanto for beta).
 4. **Modrinth:** versão nova em cada projeto ([uptime-modpack](https://modrinth.com/modpack/uptime-modpack), [uptime-advanced](https://modrinth.com/modpack/uptime-advanced)) com o `.mrpack`, Minecraft 1.21.1, NeoForge, tipo *beta* e ambiente "cliente e servidor". As imagens da página estão em `art/` (`python art.py` refá-las).
 
-Se o Advanced Datacenter tiver uma versão nova, lança-a primeiro no Modrinth: o `build.py` só a vai buscar lá depois de o jar estar publicado.
+Se o Advanced Datacenter tiver uma versão nova, lança-a primeiro no Modrinth: o `build.py` só a vai buscar lá depois de o jar estar publicado. Enquanto o mod estiver em revisão, a API só o encontra com `MODRINTH_TOKEN`; sem token, passa o link do jar no CDN (botão de download da versão): `DATACENTER_URL=https://cdn.modrinth.com/data/K1IMLVYd/versions/<id>/advanced-datacenter-<versão>.jar python build.py` (o `build.py` confirma que é o mesmo jar).
 
 ## A seguir
 
