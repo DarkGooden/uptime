@@ -84,6 +84,11 @@ sounds = true
 	# Default: 0.25
 	# Range: 0.0 ~ 10.0
 	containmentBonus = 0.25
+	#Degrees above ambient (20 C) at which passive and fan cooling reach their listed rate; below it they
+	#remove proportionally less. A rack settles at ambient + coolingReference * heat / cooling.
+	# Default: 50.0
+	# Range: 1.0 ~ 1000.0
+	coolingReference = 50.0
 
 [compute]
 	#Items per tick the network can move for each CPU core of its booted servers.
@@ -266,6 +271,18 @@ sounds = true
 	# Default: 32
 	# Range: 1 ~ 256
 	pueRadius = 32
+	#Fraction of a consumer's buffer (the controller's) that battery banks keep filled: generators fill consumers up to it, then charge the banks, then fill the rest; banks discharge only up to it.
+	# Default: 0.1
+	# Range: 0.01 ~ 1.0
+	gridReserve = 0.1
+	#An idle chiller starts when a rack or array in range is this many degrees above ambient.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	chillerStart = 1.0
+	#A running chiller stops when every rack and array in range is within this many degrees of ambient.
+	# Default: 0.1
+	# Range: 0.0 ~ 100.0
+	chillerStop = 0.1
 
 [machines]
 	#FE buffer of a single-block machine (multiblock controllers hold 8x this).
@@ -413,6 +430,8 @@ sounds = true
 	# Default: 12
 	# Range: 0 ~ 10000
 	contractBurstPay = 36
+	#A cycle that meets the SLA wipes one earlier breach, so a single outage does not doom the contract.
+	contractForgive = true
 
 [crypto]
 	#DataCoin mined per second for each hash of mining power (a basic GPU = 1 hash, a pro GPU = 4), before halvings.

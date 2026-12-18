@@ -13,6 +13,7 @@
       "O **Banco de Baterias** guarda 2 M FE e alimenta a rede quando os geradores não chegam:",
       "com um datacenter pequeno, dá mais de 10 minutos de autonomia.",
       "Liga-o ao **controlador** com um **cabo de energia**: através dos geradores não chega.",
+      "Só carrega com o que sobra: precisa de mais geração do que a base gasta (um gerador a mais).",
       "Sem energia, o terminal não abre: guarda algum combustível fora da rede para um apagão.",
       "",
       "<details><summary>English</summary>",
@@ -21,6 +22,7 @@
       "The **Battery Bank** stores 2 M FE and feeds the network when the generators fall short:",
       "a small datacenter gets over 10 minutes of runtime.",
       "Connect it to the **controller** with a **power cable**: it does not reach it through the generators.",
+      "It only charges with the surplus: it needs more generation than the base uses (one more generator).",
       "Without power the terminal does not open: keep some fuel outside the network for an outage.",
       "",
       "</details>"

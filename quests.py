@@ -203,6 +203,7 @@ def startup(hard):
            "O **Banco de Baterias** guarda 2 M FE e alimenta a rede quando os geradores não chegam:",
            "com um datacenter pequeno, dá mais de 10 minutos de autonomia.",
            "Liga-o ao **controlador** com um **cabo de energia**: através dos geradores não chega.",
+           "Só carrega com o que sobra: precisa de mais geração do que a base gasta (um gerador a mais).",
            "Sem energia, o terminal não abre: guarda algum combustível fora da rede para um apagão."],
           [item("datacenter:battery_bank")], ["billing"], [give("minecraft:coal", 32)]),
     ])

@@ -222,6 +222,8 @@ EN = {
         'One water wheel gives ~16 FE/t: it takes **~5 wheels** per coal generator. Add more or move on to steam.',
     'O chiller gasta água: uma **fonte de água encostada** enche-o sozinha (2 baldes nas pontas de um buraco 3×1 fazem uma fonte infinita).':
         'The chiller uses water: a **water source next to it** fills it by itself (2 buckets at the ends of a 3×1 hole make an infinite source).',
+    'Só carrega com o que sobra: precisa de mais geração do que a base gasta (um gerador a mais).':
+        'It only charges with the surplus: it needs more generation than the base uses (one more generator).',
     'Sem energia, o terminal não abre: guarda algum combustível fora da rede para um apagão.':
         'Without power the terminal does not open: keep some fuel outside the network for an outage.',
     'O foguetão não se faz na mesa de crafting: monta-se na bancada (vê no JEI).':
