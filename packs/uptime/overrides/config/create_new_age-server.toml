@@ -2,7 +2,7 @@
 #Default value is supposed to be compatible with default configuration of Create: Crafts and Additions
 # Default: 0.029296875
 # Range: 0.0 ~ 1.7976931348623157E308
-suToEnergy = 0.05859375
+suToEnergy = 0.25
 #How many coils can the carbon brushes collect energy from
 # Default: 8
 # Range: > 0

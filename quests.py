@@ -201,7 +201,8 @@ def startup(hard):
         q("ups", (0, 4), "datacenter:battery_bank", "No Break", "Sem Interrupções",
           ["Uma falha de energia é uma falha de SLA. Quando o carvão acaba, o gerador pára e os clientes notam.",
            "O **Banco de Baterias** guarda 2 M FE e alimenta a rede quando os geradores não chegam:",
-           "com um datacenter pequeno, dá mais de 10 minutos de autonomia."],
+           "com um datacenter pequeno, dá mais de 10 minutos de autonomia.",
+           "Liga-o ao **controlador** com um **cabo de energia**: através dos geradores não chega."],
           [item("datacenter:battery_bank")], ["billing"], [give("minecraft:coal", 32)]),
     ])
 
@@ -287,7 +288,7 @@ def power_casual():
           [item("create:water_wheel"), item("create:andesite_alloy", 16)], [], [give("create:cogwheel", 16)]),
         q("coil", (2, 0), "create_new_age:generator_coil", "Rotation to FE", "Rotação em FE",
           ["O **Create: New Age** transforma rotação em FE para o datacenter.",
-           "A **bobina** só gera com **ímanes** encostados (mais fortes, mais FE) e **escovas de carbono** a recolher.",
+           "Põe os **ímanes** num anel à volta da bobina, a **2 blocos do eixo** (encostados não geram); as **escovas de carbono** recolhem o FE.",
            "Uma roda de água dá pouco: junta várias rodas ou passa ao vapor."],
           [item("create_new_age:generator_coil"), item("create_new_age:carbon_brushes"),
            item("create_new_age:redstone_magnet", 4)], ["wheel"], [xp(10)]),

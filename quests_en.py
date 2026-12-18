@@ -214,8 +214,10 @@ EN = {
         'The **Battery Bank** stores 2 M FE and feeds the network when the generators fall short:',
     'com um datacenter pequeno, dá mais de 10 minutos de autonomia.':
         'a small datacenter gets over 10 minutes of runtime.',
-    'A **bobina** só gera com **ímanes** encostados (mais fortes, mais FE) e **escovas de carbono** a recolher.':
-        'The **coil** only generates with **magnets** touching it (stronger ones give more FE) and **carbon brushes** collecting.',
+    'Liga-o ao **controlador** com um **cabo de energia**: através dos geradores não chega.':
+        'Connect it to the **controller** with a **power cable**: it does not reach it through the generators.',
+    'Põe os **ímanes** num anel à volta da bobina, a **2 blocos do eixo** (encostados não geram); as **escovas de carbono** recolhem o FE.':
+        'Put the **magnets** in a ring around the coil, **2 blocks from its axis** (touching it they generate nothing); the **carbon brushes** collect the FE.',
     'Uma roda de água dá pouco: junta várias rodas ou passa ao vapor.':
         'One water wheel gives little: add more wheels or move on to steam.',
     'O foguetão não se faz na mesa de crafting: monta-se na bancada (vê no JEI).':
