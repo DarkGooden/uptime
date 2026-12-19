@@ -81,7 +81,7 @@ Por exemplo: *"joga o Uptime desde o início até teres o primeiro rack a funcio
 - `playtest.js`: o teste de jogo simulado (só para o `test_boot.sh --playtest`, não vai nos packs).
 - `quests_en.py`: o inglês das descrições mais antigas, linha a linha (as novas têm o inglês ao lado do português).
 - `questbook.py`: o aspeto do livro de quests. Pega no tema do FTB Quests, troca as cores pelas dos ecrãs do mod (painéis ardósia escuros, destaque azul, verde para o que está feito) e desenha o fundo do mapa como chão técnico de datacenter, em `shared/kubejs/assets/`. Corre outra vez depois de atualizar o FTB Quests.
-- `preview_quests.sh <pack> [quest ...]`: tira capturas do livro de quests sem jogar (um cliente do pack, com algumas quests feitas para se verem todos os estados) em `test/<pack>-client/screenshots/`. Serve para ver mudanças ao tema ou à arrumação. `LANG_CODE=en_us` mostra o livro em inglês.
+- `preview_quests.sh <pack> [quest ...]`: tira capturas do livro de quests sem jogar (um cliente do pack, com algumas quests feitas para se verem todos os estados) em `test/<pack>-client/screenshots/`. Serve para ver mudanças ao tema ou à arrumação. As capturas saem em inglês; `LANG_CODE=pt_pt` mostra o livro em português.
 - `art.py`: gera `art/<pack>/icon.png` (ícone 512×512, desenhado com as texturas do mod) e `art/<pack>/gallery/` (capturas do mod com o nome do pack), para a página da CurseForge.
 - `shared/`: ficheiros comuns aos dois packs (o tema do livro de quests).
 

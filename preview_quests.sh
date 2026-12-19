@@ -19,7 +19,7 @@ cp -r "test/$PACK/world" "$DIR/saves/Preview"
 rm -rf "$DIR/saves/Preview/ftbquests"   # progress from the server's run
 cp -r "packs/$PACK/overrides/config/ftbquests" "$DIR/config/ftbquests"
 rm -f "$DIR/saves/Preview/session.lock"
-printf 'version:3955\npauseOnLostFocus:false\nonboardAccessibility:false\ntutorialStep:none\nguiScale:2\nnarrator:0\nsoundCategory_master:0.0\nmaxFps:60\nrenderDistance:6\nlang:'"${LANG_CODE:-pt_pt}"'\n' > "$DIR/options.txt"
+printf 'version:3955\npauseOnLostFocus:false\nonboardAccessibility:false\ntutorialStep:none\nguiScale:2\nnarrator:0\nsoundCategory_master:0.0\nmaxFps:60\nrenderDistance:6\nlang:'"${LANG_CODE:-en_us}"'\n' > "$DIR/options.txt"
 
 # chapters to show, and the first third of each chapter done, so locked, open, claimable and done all show (hex ids)
 read -r CHAPTERS DONE OPEN < <(python -c "
