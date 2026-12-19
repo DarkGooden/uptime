@@ -7,7 +7,6 @@ const UPTIME_TIES = [
   ['datacenter:server_rack', 'minecraft:iron_ingot', '#c:ingots/steel'],
   ['datacenter:controller', 'minecraft:iron_ingot', '#c:ingots/steel'],
   ['datacenter:controller', 'minecraft:diamond', 'mekanism:advanced_control_circuit'],
-  ['datacenter:crypto_console', 'minecraft:gold_ingot', 'mekanism:elite_control_circuit'],
   ['datacenter:cloud_gateway', 'minecraft:ender_pearl', 'mekanism:teleportation_core'],
   // the industry's computers need datacenter chips
   ['computercraft:computer_advanced', '#c:dusts/redstone', 'datacenter:cpu_basic'],

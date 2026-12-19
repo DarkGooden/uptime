@@ -4,13 +4,39 @@
  "neoforge": "21.1.268",
  "summary": "A relaxed tech pack around a real datacenter: Create, solar and Powah power, racks, customers and DataCoin. Build something beautiful that never goes down.",
  "mods": [
-  "jei", "jade", "kubejs", "rhino", "odyssey-quests", "patchouli",
-  "create", "create-new-age", "powah", "pipez",
-  "cc-tweaked", "advancedperipherals", "ad-astra",
-  "storagedrawers", "sophisticated-backpacks", "waystones",
-  "chipped", "rechiseled", "macaws-doors", "macaws-windows", "macaws-lights-and-lamps",
-  "appleskin", "mouse-tweaks", "fusion-connected-textures",
-  "sodium", "iris", "distanthorizons"
+  "jei",
+  "jade",
+  "kubejs",
+  "rhino",
+  "ftb-quests-forge",
+  "ftb-xmod-compat",
+  "patchouli",
+  "create",
+  "create-new-age",
+  "powah-rearchitected",
+  "pipez",
+  "ad-astra",
+  "storage-drawers",
+  "sophisticated-backpacks",
+  "waystones",
+  "chipped",
+  "rechiseled",
+  "macaws-doors",
+  "macaws-windows",
+  "macaws-lights-and-lamps",
+  "appleskin",
+  "mouse-tweaks",
+  "fusion-connected-textures",
+  "sodium",
+  "irisshaders",
+  "distant-horizons"
  ],
- "client_optional": ["iris", "distanthorizons", "sodium"]
+ "client_only": [
+  "athena",
+  "fusion-connected-textures",
+  "irisshaders",
+  "mouse-tweaks",
+  "sodium"
+ ],
+ "author": "ZetrixPT"
 }

@@ -1,0 +1,149 @@
+{
+	id: "601319E0389E245D"
+	group: "34B43C3F58073AE5"
+	order_index: 16
+	filename: "er_reactor"
+	icon: {
+		id: "bigreactors:basic_reactorcontroller"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0EEC9EC21753C37F"
+			x: -1.75d
+			y: 0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "bigreactors:yellorium_ingot"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "5E3D60A8E00A9852"
+					type: "item"
+					item: {
+						id: "bigreactors:yellorium_ingot"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "7FED9710B46520B9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "36653DB7FD7E33DB"
+			x: -1.75d
+			y: -0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "bigreactors:graphite_ingot"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "2E589FC23230BFEF"
+					type: "item"
+					item: {
+						id: "bigreactors:graphite_ingot"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "4898053EB6DAFD99"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "76A12B2B23211A4F"
+			x: 0.0d
+			y: 0.75d
+			shape: "gear"
+			size: 1.25d
+			icon: {
+				id: "bigreactors:basic_reactorcontroller"
+				count: 1
+			}
+			dependencies: [
+				"0EEC9EC21753C37F"
+				"36653DB7FD7E33DB"
+			]
+			tasks: [
+				{
+					id: "25A1875FEB6BDB38"
+					type: "item"
+					item: {
+						id: "bigreactors:basic_reactorcontroller"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "28AF22296816A867"
+					type: "item"
+					item: {
+						id: "bigreactors:yellorium_ingot"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "4B1E80F5586530A0"
+					type: "item"
+					item: {
+						id: "bigreactors:yellorium_ingot"
+						count: 8
+					}
+				}
+			]
+		}
+		{
+			id: "3BF452486856976A"
+			x: 1.75d
+			y: 0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "bigreactors:basic_reactorpowertapfe_active"
+				count: 1
+			}
+			dependencies: [
+				"76A12B2B23211A4F"
+			]
+			tasks: [
+				{
+					id: "044334DBE6A37430"
+					type: "item"
+					item: {
+						id: "bigreactors:basic_reactorpowertapfe_active"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "64FAD3E16AD2C344"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+	]
+}

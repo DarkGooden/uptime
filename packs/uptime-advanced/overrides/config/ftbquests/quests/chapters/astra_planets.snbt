@@ -1,0 +1,167 @@
+{
+	id: "6DA11BF59729D7A8"
+	group: "64A4C84C41F65FB9"
+	order_index: 22
+	filename: "astra_planets"
+	icon: {
+		id: "ad_astra:desh_ingot"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1770E41554DFD071"
+			x: -2.625d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "ad_astra:desh_ingot"
+				count: 1
+			}
+			dependencies: [
+				"1D6FD8F6A0632604"
+				"17AE0484C4A14A1D"
+			]
+			tasks: [
+				{
+					id: "1345AABBA800B313"
+					type: "dimension"
+					dimension: "ad_astra:moon"
+				}
+			]
+			rewards: [
+				{
+					id: "74E091B498D46704"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+		}
+		{
+			id: "547D07D2750247FB"
+			x: -0.875d
+			y: 0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "ad_astra:oxygen_distributor"
+				count: 1
+			}
+			dependencies: [
+				"1770E41554DFD071"
+			]
+			tasks: [
+				{
+					id: "39B1D6EC304B658B"
+					type: "item"
+					item: {
+						id: "ad_astra:oxygen_distributor"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "76FC0E988FE77984"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "4CE17CDFCDD65E98"
+			x: -0.875d
+			y: -0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "ad_astra:desh_ingot"
+				count: 1
+			}
+			dependencies: [
+				"1770E41554DFD071"
+			]
+			tasks: [
+				{
+					id: "52DE5F9FA31AF1F7"
+					type: "item"
+					item: {
+						id: "ad_astra:desh_ingot"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "32BC1EA9AB69270B"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "37F903956C71876F"
+			x: 0.875d
+			y: -0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "ad_astra:tier_2_rocket"
+				count: 1
+			}
+			dependencies: [
+				"4CE17CDFCDD65E98"
+			]
+			tasks: [
+				{
+					id: "51F2C9802993E5A8"
+					type: "dimension"
+					dimension: "ad_astra:mars"
+				}
+			]
+			rewards: [
+				{
+					id: "162EE40D939AB0E9"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+			]
+		}
+		{
+			id: "48C80D9FAB135A32"
+			x: 2.625d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "ad_astra:ostrum_ingot"
+				count: 1
+			}
+			dependencies: [
+				"37F903956C71876F"
+			]
+			tasks: [
+				{
+					id: "1FB0A174B8A7A958"
+					type: "item"
+					item: {
+						id: "ad_astra:ostrum_ingot"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "5811210D6283690E"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+		}
+	]
+}

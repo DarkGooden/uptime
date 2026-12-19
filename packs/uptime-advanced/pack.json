@@ -4,13 +4,38 @@
  "neoforge": "21.1.268",
  "summary": "The hardcore datacenter pack: Mekanism, Immersive Engineering, Modern Industrialization, Oritech and reactors feed racks that burn, corrupt and lose customers when you slip. Five nines or bust.",
  "mods": [
-  "jei", "jade", "kubejs", "rhino", "odyssey-quests", "patchouli",
-  "mekanism", "mekanism-generators", "immersiveengineering", "modern-industrialization", "oritech",
-  "extreme-reactors", "zerocore", "xnet",
-  "cc-tweaked", "advancedperipherals", "ad-astra",
-  "storagedrawers", "sophisticated-backpacks",
-  "appleskin", "mouse-tweaks", "fusion-connected-textures",
-  "sodium", "iris"
+  "jei",
+  "jade",
+  "kubejs",
+  "rhino",
+  "ftb-quests-forge",
+  "ftb-xmod-compat",
+  "patchouli",
+  "mekanism",
+  "mekanism-generators",
+  "immersive-engineering",
+  "modern-industrialization",
+  "oritech",
+  "extreme-reactors",
+  "zerocore",
+  "xnet",
+  "cc-tweaked",
+  "advanced-peripherals",
+  "ad-astra",
+  "storage-drawers",
+  "sophisticated-backpacks",
+  "appleskin",
+  "mouse-tweaks",
+  "fusion-connected-textures",
+  "sodium",
+  "irisshaders"
  ],
- "client_optional": ["iris", "sodium"]
+ "client_only": [
+  "athena",
+  "fusion-connected-textures",
+  "irisshaders",
+  "mouse-tweaks",
+  "sodium"
+ ],
+ "author": "ZetrixPT"
 }

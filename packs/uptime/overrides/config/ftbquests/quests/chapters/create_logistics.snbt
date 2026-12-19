@@ -1,0 +1,176 @@
+{
+	id: "64B471C3069018BB"
+	group: "5BB0CD8EDA51BEA8"
+	order_index: 9
+	filename: "create_logistics"
+	icon: {
+		id: "create:belt_connector"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "44D13D28293ADB9A"
+			x: -1.75d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "create:belt_connector"
+				count: 1
+			}
+			dependencies: [
+				"32C6C2480F5C8B56"
+			]
+			tasks: [
+				{
+					id: "3BA19D20C88DFA73"
+					type: "item"
+					item: {
+						id: "create:belt_connector"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1E32D3620DBF916B"
+					type: "item"
+					item: {
+						id: "create:belt_connector"
+						count: 4
+					}
+				}
+			]
+		}
+		{
+			id: "78257D65C424CD45"
+			x: 0.0d
+			y: -0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "create:andesite_funnel"
+				count: 1
+			}
+			dependencies: [
+				"44D13D28293ADB9A"
+			]
+			tasks: [
+				{
+					id: "7D0144492572AE92"
+					type: "item"
+					item: {
+						id: "create:andesite_funnel"
+						count: 1
+					}
+					count: 4L
+				}
+				{
+					id: "7511180CF1D2F554"
+					type: "item"
+					item: {
+						id: "create:depot"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5F346F6053EBC7AA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "0A27A49AE4307EAF"
+			x: 1.75d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "create:brass_tunnel"
+				count: 1
+			}
+			dependencies: [
+				"78257D65C424CD45"
+				"542F4F6916343D21"
+			]
+			tasks: [
+				{
+					id: "42D068408D6723AE"
+					type: "item"
+					item: {
+						id: "create:brass_tunnel"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "3C6F8354EF48AEAA"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "5B177F2400CD6242"
+			x: -1.75d
+			y: 0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "create:mechanical_pump"
+				count: 1
+			}
+			dependencies: [
+				"32C6C2480F5C8B56"
+			]
+			tasks: [
+				{
+					id: "446D6C1C2AE69242"
+					type: "item"
+					item: {
+						id: "create:mechanical_pump"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "478E59C001213ECA"
+					type: "item"
+					item: {
+						id: "create:fluid_pipe"
+						count: 1
+					}
+					count: 8L
+				}
+				{
+					id: "688A67D72C4DEDFB"
+					type: "item"
+					item: {
+						id: "create:fluid_tank"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1CE0C4DC3BA0FD15"
+					type: "item"
+					item: {
+						id: "create:fluid_pipe"
+						count: 8
+					}
+				}
+			]
+		}
+	]
+}

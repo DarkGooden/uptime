@@ -1,0 +1,227 @@
+{
+	id: "422EB1D3BE521CEA"
+	group: "5AE310D5B2FB2E69"
+	order_index: 11
+	filename: "mek_power"
+	icon: {
+		id: "mekanismgenerators:fission_reactor_casing"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "55A5E41557C74430"
+			x: -2.625d
+			y: 1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "mekanismgenerators:heat_generator"
+				count: 1
+			}
+			dependencies: [
+				"4353B5470EE8F298"
+			]
+			tasks: [
+				{
+					id: "57BFE046D4A3D040"
+					type: "item"
+					item: {
+						id: "mekanismgenerators:heat_generator"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0CAB1D36088E7941"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "554BD3F25D9EA7DE"
+			x: -2.625d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "mekanismgenerators:gas_burning_generator"
+				count: 1
+			}
+			dependencies: [
+				"0A5D69BF6A274334"
+			]
+			tasks: [
+				{
+					id: "0E7DAED29A3E5718"
+					type: "item"
+					item: {
+						id: "mekanismgenerators:gas_burning_generator"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "132C2D300A297CCA"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "5668810059F4FC31"
+			x: -0.875d
+			y: -1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "mekanismgenerators:turbine_casing"
+				count: 1
+			}
+			dependencies: [
+				"554BD3F25D9EA7DE"
+				"76A12B2B23211A4F"
+			]
+			tasks: [
+				{
+					id: "12A47E4B1725E458"
+					type: "item"
+					item: {
+						id: "mekanismgenerators:turbine_casing"
+						count: 1
+					}
+					count: 32L
+				}
+				{
+					id: "089E23D13B19CD84"
+					type: "item"
+					item: {
+						id: "mekanismgenerators:turbine_rotor"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "4E1ED74C6B74EF07"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+		}
+		{
+			id: "6B1A6A16BD40D79D"
+			x: -0.875d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "mekanismgenerators:fission_reactor_casing"
+				count: 1
+			}
+			dependencies: [
+				"554BD3F25D9EA7DE"
+				"62F3011C8E378DE3"
+			]
+			tasks: [
+				{
+					id: "2DB72164E99FF90F"
+					type: "item"
+					item: {
+						id: "mekanismgenerators:fission_reactor_casing"
+						count: 1
+					}
+					count: 32L
+				}
+				{
+					id: "4D57FCAAFCCA589F"
+					type: "item"
+					item: {
+						id: "mekanismgenerators:fission_fuel_assembly"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "5BB5C1C4F5B53BA3"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+		}
+		{
+			id: "1646CF4AE55D4F29"
+			x: 0.875d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "mekanism:elite_energy_cube"
+				count: 1
+			}
+			dependencies: [
+				"6B1A6A16BD40D79D"
+				"5668810059F4FC31"
+			]
+			tasks: [
+				{
+					id: "181AD97009DBDA72"
+					type: "item"
+					item: {
+						id: "mekanism:elite_energy_cube"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "652920D1005F77FF"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "48665BE18BC63169"
+			x: 2.625d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "mekanismgenerators:fusion_reactor_controller"
+				count: 1
+			}
+			dependencies: [
+				"1646CF4AE55D4F29"
+			]
+			tasks: [
+				{
+					id: "4CDDDB9761B5BB39"
+					type: "item"
+					item: {
+						id: "mekanismgenerators:fusion_reactor_controller"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0E8C3F580B8DC71A"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+			]
+		}
+	]
+}

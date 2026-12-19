@@ -1,0 +1,362 @@
+{
+	id: "11C6A8973DA3F763"
+	group: "1A8CF473CCF07CB1"
+	order_index: 3
+	filename: "hyperscaler"
+	icon: {
+		id: "datacenter:noc_display"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2598E55B2732FCD2"
+			x: -5.25d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:chiller"
+				count: 1
+			}
+			dependencies: [
+				"2B45DB342DAE7A2C"
+			]
+			tasks: [
+				{
+					id: "3C2908FA70E1B91E"
+					type: "advancement"
+					advancement: "datacenter:keep_cool"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2B2784FEA508D22C"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "24BAE056E0CC7305"
+			x: -3.5d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "datacenter:containment_panel"
+				count: 1
+			}
+			dependencies: [
+				"2598E55B2732FCD2"
+			]
+			tasks: [
+				{
+					id: "05F2007AF14D9BF8"
+					type: "item"
+					item: {
+						id: "datacenter:containment_panel"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "20B47219BA4C17E7"
+					type: "item"
+					item: {
+						id: "datacenter:containment_panel"
+						count: 8
+					}
+				}
+			]
+		}
+		{
+			id: "2D6C29C1693050D0"
+			x: -3.5d
+			y: 1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:immersion_tank"
+				count: 1
+			}
+			dependencies: [
+				"2598E55B2732FCD2"
+			]
+			tasks: [
+				{
+					id: "3551503E5682BA06"
+					type: "item"
+					item: {
+						id: "datacenter:immersion_tank"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1DFEF577AD3B6780"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "59C8BBA6AC5D4AA5"
+			x: -1.75d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "datacenter:tape_library"
+				count: 1
+			}
+			dependencies: [
+				"24BAE056E0CC7305"
+			]
+			tasks: [
+				{
+					id: "1627406AF6F5246C"
+					type: "item"
+					item: {
+						id: "datacenter:tape_library"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "15828214F4DBE1E2"
+					type: "advancement"
+					advancement: "datacenter:cold_storage"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "262C5EBB07BC0D86"
+					type: "item"
+					item: {
+						id: "datacenter:lto_tape"
+						count: 2
+					}
+				}
+			]
+		}
+		{
+			id: "587F9642A042C09C"
+			x: 0.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "datacenter:san_console"
+				count: 1
+			}
+			dependencies: [
+				"59C8BBA6AC5D4AA5"
+			]
+			tasks: [
+				{
+					id: "736316617481F87B"
+					type: "item"
+					item: {
+						id: "datacenter:san_console"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0FF8C5EE26D13671"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "36D14FC551A7A7F7"
+			x: 1.75d
+			y: -1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:os_hypervisor"
+				count: 1
+			}
+			dependencies: [
+				"587F9642A042C09C"
+			]
+			tasks: [
+				{
+					id: "51B9EB294C6481F5"
+					type: "item"
+					item: {
+						id: "datacenter:os_hypervisor"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "0F805702A2EBF28F"
+					type: "item"
+					item: {
+						id: "datacenter:motherboard_dual"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "17E6809836F6F702"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "087F92DA7E45C52C"
+			x: 1.75d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "datacenter:noc_display"
+				count: 1
+			}
+			dependencies: [
+				"587F9642A042C09C"
+			]
+			tasks: [
+				{
+					id: "28EA1AD6666D9085"
+					type: "item"
+					item: {
+						id: "datacenter:noc_display"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "33AF56348B2CBF3B"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "07AE772E6608DAFB"
+			x: 3.5d
+			y: -1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:contract_storage"
+				count: 1
+			}
+			dependencies: [
+				"087F92DA7E45C52C"
+			]
+			tasks: [
+				{
+					id: "721CC01336F6B78B"
+					type: "item"
+					item: {
+						id: "datacenter:contract_storage"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "12B881044A097393"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 8
+					}
+				}
+			]
+		}
+		{
+			id: "7497F9D66C03773F"
+			x: 3.5d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "datacenter:contract_burst"
+				count: 1
+			}
+			dependencies: [
+				"087F92DA7E45C52C"
+			]
+			tasks: [
+				{
+					id: "1C4C5F8A4B23B0E0"
+					type: "item"
+					item: {
+						id: "datacenter:contract_burst"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7454C0F1B5BEC9F0"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 8
+					}
+				}
+			]
+		}
+		{
+			id: "3B150625926B541A"
+			x: 5.25d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:contract_enterprise"
+				count: 1
+			}
+			dependencies: [
+				"7497F9D66C03773F"
+				"07AE772E6608DAFB"
+			]
+			tasks: [
+				{
+					id: "779BB7A683CBBCC4"
+					type: "item"
+					item: {
+						id: "datacenter:contract_enterprise"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "6C3585369623F61F"
+					type: "item"
+					item: {
+						id: "minecraft:emerald_block"
+						count: 2
+					}
+				}
+			]
+		}
+	]
+}

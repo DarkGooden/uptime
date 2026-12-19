@@ -1,0 +1,143 @@
+{
+	id: "046E6776C99E7FBA"
+	group: "5AE310D5B2FB2E69"
+	order_index: 10
+	filename: "mek_ore"
+	icon: {
+		id: "mekanism:purification_chamber"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5FCF7BD62B558955"
+			x: -1.75d
+			y: 0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "mekanism:enrichment_chamber"
+				count: 1
+			}
+			dependencies: [
+				"42675C9BB372D117"
+			]
+			tasks: [
+				{
+					id: "6CE4D962E8D6A0F7"
+					type: "item"
+					item: {
+						id: "mekanism:enrichment_chamber"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "75E4B72F037AC90B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "52D0913013F6E8CB"
+			x: 0.0d
+			y: 0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "mekanism:purification_chamber"
+				count: 1
+			}
+			dependencies: [
+				"5FCF7BD62B558955"
+				"0A5D69BF6A274334"
+			]
+			tasks: [
+				{
+					id: "46B6C46CBAE8AD27"
+					type: "item"
+					item: {
+						id: "mekanism:purification_chamber"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "12F3F4BF34BA648F"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "0A5D69BF6A274334"
+			x: -1.75d
+			y: -0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "mekanism:electrolytic_separator"
+				count: 1
+			}
+			dependencies: [
+				"62F3011C8E378DE3"
+			]
+			tasks: [
+				{
+					id: "4F559EA731E80632"
+					type: "item"
+					item: {
+						id: "mekanism:electrolytic_separator"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "640EA9DBDB8414BC"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "57B7F95FCA1AD274"
+			x: 1.75d
+			y: 0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "mekanism:chemical_injection_chamber"
+				count: 1
+			}
+			dependencies: [
+				"52D0913013F6E8CB"
+			]
+			tasks: [
+				{
+					id: "0D437988C2A131D2"
+					type: "item"
+					item: {
+						id: "mekanism:chemical_injection_chamber"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "46F40B9BB3E59396"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+		}
+	]
+}

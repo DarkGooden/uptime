@@ -1,0 +1,140 @@
+{
+	id: "066BE92B27F6108C"
+	group: "2723BDF75E6A1A59"
+	order_index: 20
+	filename: "xnet"
+	icon: {
+		id: "xnet:controller"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5C32FE97CA1B09B7"
+			x: -1.75d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "xnet:controller"
+				count: 1
+			}
+			dependencies: [
+				"1A0FD1C3DE6EC7A3"
+			]
+			tasks: [
+				{
+					id: "1125264DE4913ECB"
+					type: "item"
+					item: {
+						id: "xnet:controller"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "6CDA912685B4C299"
+					type: "item"
+					item: {
+						id: "xnet:connector_red"
+						count: 1
+					}
+					count: 4L
+				}
+				{
+					id: "1B46189D6AF98128"
+					type: "item"
+					item: {
+						id: "xnet:netcable_red"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "57584582DF86271C"
+					type: "item"
+					item: {
+						id: "xnet:netcable_red"
+						count: 16
+					}
+				}
+			]
+		}
+		{
+			id: "3B8E8C3403E28A23"
+			x: 0.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "xnet:advanced_connector_red"
+				count: 1
+			}
+			dependencies: [
+				"5C32FE97CA1B09B7"
+			]
+			tasks: [
+				{
+					id: "4C9FFBCD6FBACF64"
+					type: "item"
+					item: {
+						id: "xnet:advanced_connector_red"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "1F278ECB976C7750"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "7C4084C5701AE631"
+			x: 1.75d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "xnet:router"
+				count: 1
+			}
+			dependencies: [
+				"3B8E8C3403E28A23"
+			]
+			tasks: [
+				{
+					id: "3311551C684FDBE1"
+					type: "item"
+					item: {
+						id: "xnet:router"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "33EB0B030FB23243"
+					type: "item"
+					item: {
+						id: "xnet:wireless_router"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "31092046E42453BF"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+	]
+}

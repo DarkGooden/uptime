@@ -1,0 +1,196 @@
+{
+	id: "06881F78801D48BA"
+	group: "5AE310D5B2FB2E69"
+	order_index: 12
+	filename: "mek_datacenter"
+	icon: {
+		id: "mekanism:qio_drive_array"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1DD3714E879D8DF3"
+			x: -2.625d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "mekanism:teleportation_core"
+				count: 1
+			}
+			dependencies: [
+				"62F3011C8E378DE3"
+			]
+			tasks: [
+				{
+					id: "7E01798848E31A7E"
+					type: "item"
+					item: {
+						id: "mekanism:teleportation_core"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "20E96E4FC18D3159"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "0D8A7976AD643754"
+			x: -0.875d
+			y: -0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "mekanism:qio_drive_base"
+				count: 1
+			}
+			dependencies: [
+				"1DD3714E879D8DF3"
+				"5ADBB87C7C1B6E90"
+			]
+			tasks: [
+				{
+					id: "4FD2707C77367803"
+					type: "item"
+					item: {
+						id: "mekanism:qio_drive_base"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "13D29D30CB689B5D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "20A13DCE691C55BC"
+			x: 0.875d
+			y: -0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "mekanism:qio_drive_array"
+				count: 1
+			}
+			dependencies: [
+				"0D8A7976AD643754"
+				"79269E3B3C5F4B0A"
+			]
+			tasks: [
+				{
+					id: "0153F2456332CBB7"
+					type: "item"
+					item: {
+						id: "mekanism:qio_drive_array"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "181B050C2B9BCC80"
+					type: "item"
+					item: {
+						id: "mekanism:qio_dashboard"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "48EB00F04E0642A5"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+		}
+		{
+			id: "7CA0F9633746FC74"
+			x: -0.875d
+			y: 0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "mekanism:digital_miner"
+				count: 1
+			}
+			dependencies: [
+				"1DD3714E879D8DF3"
+				"79269E3B3C5F4B0A"
+			]
+			tasks: [
+				{
+					id: "5FFEE84423964053"
+					type: "item"
+					item: {
+						id: "mekanism:digital_miner"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "270E88F18398AB5A"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+		}
+		{
+			id: "0A74DA0F44903D46"
+			x: 2.625d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "mekanism:pellet_antimatter"
+				count: 1
+			}
+			dependencies: [
+				"20A13DCE691C55BC"
+				"4F1F1C6B8EDA7B02"
+			]
+			tasks: [
+				{
+					id: "7CFB69EA460401E5"
+					type: "item"
+					item: {
+						id: "mekanism:antiprotonic_nucleosynthesizer"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "4AA534B035136A2A"
+					type: "item"
+					item: {
+						id: "mekanism:pellet_antimatter"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4D6DF3EFD3ECF1E5"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+			]
+		}
+	]
+}

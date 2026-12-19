@@ -1,0 +1,230 @@
+{
+	id: "210A42643ACFA5F2"
+	group: "1BA372C42AA7442D"
+	order_index: 12
+	filename: "powah_power"
+	icon: {
+		id: "powah:reactor_basic"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5F6018EDDA34D1DB"
+			x: -2.625d
+			y: 0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "powah:magmator_starter"
+				count: 1
+			}
+			dependencies: [
+				"53014D7DE37B5236"
+			]
+			tasks: [
+				{
+					id: "1F269CA063D1F8A8"
+					type: "item"
+					item: {
+						id: "powah:magmator_starter"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "27651CB695F0586D"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "736CF14294A402C1"
+			x: -2.625d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "powah:solar_panel_basic"
+				count: 1
+			}
+			dependencies: [
+				"5752333354EF5504"
+				"2CA00B5183186403"
+			]
+			tasks: [
+				{
+					id: "43E9313EE3750F2D"
+					type: "item"
+					item: {
+						id: "powah:solar_panel_basic"
+						count: 1
+					}
+					count: 4L
+				}
+				{
+					id: "7C0A76366CA96025"
+					type: "item"
+					item: {
+						id: "datacenter:battery_bank"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0EC3E2843DAD79D6"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "7029D50056F1B829"
+			x: -0.875d
+			y: 0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "powah:thermo_generator_starter"
+				count: 1
+			}
+			dependencies: [
+				"5F6018EDDA34D1DB"
+			]
+			tasks: [
+				{
+					id: "1CBB0477522F2076"
+					type: "item"
+					item: {
+						id: "powah:thermo_generator_starter"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0495C11DD4EBA03A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "24E76213A198AD5A"
+			x: -0.875d
+			y: -0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "powah:reactor_basic"
+				count: 1
+			}
+			dependencies: [
+				"736CF14294A402C1"
+				"083968CE52C8247B"
+			]
+			tasks: [
+				{
+					id: "25345AFBAE85BC40"
+					type: "item"
+					item: {
+						id: "powah:reactor_basic"
+						count: 1
+					}
+					count: 36L
+				}
+			]
+			rewards: [
+				{
+					id: "6D4D954B5476CEBC"
+					type: "item"
+					item: {
+						id: "powah:energy_cell_hardened"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2024CFE5DB0F3CBD"
+			x: 0.875d
+			y: -0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "powah:energy_cell_hardened"
+				count: 1
+			}
+			dependencies: [
+				"24E76213A198AD5A"
+				"6356AC3BF0D25DC2"
+			]
+			tasks: [
+				{
+					id: "3670656F41F554A3"
+					type: "item"
+					item: {
+						id: "powah:energy_cell_hardened"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "44A57010895BD83E"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "0FABB962E26C17C7"
+			x: 2.625d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "powah:ender_cell_starter"
+				count: 1
+			}
+			dependencies: [
+				"2024CFE5DB0F3CBD"
+			]
+			tasks: [
+				{
+					id: "351A009013687C98"
+					type: "item"
+					item: {
+						id: "powah:ender_cell_starter"
+						count: 1
+					}
+					count: 2L
+				}
+				{
+					id: "7F54DFF252A4FFAC"
+					type: "item"
+					item: {
+						id: "powah:player_transmitter_starter"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1C1DC9A5F032E2B6"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+	]
+}

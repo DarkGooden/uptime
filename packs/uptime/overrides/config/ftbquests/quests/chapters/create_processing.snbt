@@ -1,0 +1,184 @@
+{
+	id: "70294D325F656F7F"
+	group: "5BB0CD8EDA51BEA8"
+	order_index: 8
+	filename: "create_processing"
+	icon: {
+		id: "create:crushing_wheel"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5101210367294D7B"
+			x: -1.75d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "create:millstone"
+				count: 1
+			}
+			dependencies: [
+				"32C6C2480F5C8B56"
+			]
+			tasks: [
+				{
+					id: "45407764A1554462"
+					type: "item"
+					item: {
+						id: "create:millstone"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "03AE29099E247797"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "111A9B7B343CA457"
+			x: 0.0d
+			y: -0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "create:crushing_wheel"
+				count: 1
+			}
+			dependencies: [
+				"5101210367294D7B"
+			]
+			tasks: [
+				{
+					id: "7F913A5C15985074"
+					type: "item"
+					item: {
+						id: "create:crushing_wheel"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "5E217063526670BB"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "35DB3DB9B82613B7"
+			x: -1.75d
+			y: 0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "create:encased_fan"
+				count: 1
+			}
+			dependencies: [
+				"32C6C2480F5C8B56"
+			]
+			tasks: [
+				{
+					id: "55200A39537F540E"
+					type: "item"
+					item: {
+						id: "create:encased_fan"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2211A3829327056B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "184F33C51139525D"
+			x: 1.75d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "create:deployer"
+				count: 1
+			}
+			dependencies: [
+				"111A9B7B343CA457"
+				"149221361E259C6B"
+			]
+			tasks: [
+				{
+					id: "0C71A4227E405D7F"
+					type: "item"
+					item: {
+						id: "create:deployer"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "043772AFB2101108"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "24D24FE7865354E5"
+			x: 0.0d
+			y: 0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "create:mechanical_drill"
+				count: 1
+			}
+			dependencies: [
+				"35DB3DB9B82613B7"
+			]
+			tasks: [
+				{
+					id: "67BC283286498ADE"
+					type: "item"
+					item: {
+						id: "create:mechanical_drill"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "46D7D9F39FB00992"
+					type: "item"
+					item: {
+						id: "create:mechanical_saw"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "00630C7306DCF46C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+	]
+}

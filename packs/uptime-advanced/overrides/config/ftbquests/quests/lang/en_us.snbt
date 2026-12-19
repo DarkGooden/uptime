@@ -1,0 +1,654 @@
+{
+	chapter.007E8A83DF34AC3E.chapter_subtitle: [
+		"Osmium, the infuser and circuits."
+	]
+	chapter.007E8A83DF34AC3E.title: "1 · Getting Started"
+	chapter.046E6776C99E7FBA.chapter_subtitle: [
+		"More ingots per ore."
+	]
+	chapter.046E6776C99E7FBA.title: "2 · Ore Processing"
+	chapter.057E394F7CAB95FC.chapter_subtitle: [
+		"From the coke oven to the racks' steel."
+	]
+	chapter.057E394F7CAB95FC.title: "1 · Steel"
+	chapter.066BE92B27F6108C.chapter_subtitle: [
+		"Items, fluids and energy in one cable."
+	]
+	chapter.066BE92B27F6108C.title: "3 · XNet"
+	chapter.06881F78801D48BA.chapter_subtitle: [
+		"Mekanism running on datacenter silicon."
+	]
+	chapter.06881F78801D48BA.title: "4 · Datacenter"
+	chapter.09EA1A16294D0BFB.title: "3 · Chip Fab"
+	chapter.0A89726661716E38.chapter_subtitle: [
+		"Steam and turbines."
+	]
+	chapter.0A89726661716E38.title: "2 · Turbine"
+	chapter.11C6A8973DA3F763.title: "4 · Hyperscaler"
+	chapter.186E1AB5AFD7175A.title: "5 · Cloud"
+	chapter.1D0FB33861381EA3.chapter_subtitle: [
+		"Lua programs watching the datacenter."
+	]
+	chapter.1D0FB33861381EA3.title: "1 · CC: Tweaked"
+	chapter.2391D2380235EA43.chapter_subtitle: [
+		"IE's big machines."
+	]
+	chapter.2391D2380235EA43.title: "3 · Industry"
+	chapter.24A973B4B673AF35.chapter_subtitle: [
+		"More inventory room."
+	]
+	chapter.24A973B4B673AF35.title: "Sophisticated Backpacks"
+	chapter.3E743DE62AEEA8CF.title: "6 · Endgame"
+	chapter.3F76245506FC8E76.chapter_subtitle: [
+		"Circuits and electric machines."
+	]
+	chapter.3F76245506FC8E76.title: "2 · Electric Age"
+	chapter.422EB1D3BE521CEA.chapter_subtitle: [
+		"From gas to fusion."
+	]
+	chapter.422EB1D3BE521CEA.title: "3 · Generation"
+	chapter.44414FB670DDA70E.chapter_subtitle: [
+		"Sensors and alarms."
+	]
+	chapter.44414FB670DDA70E.title: "2 · Advanced Peripherals"
+	chapter.460B6C9D4F256CF6.chapter_subtitle: [
+		"Wires, windmills and generators."
+	]
+	chapter.460B6C9D4F256CF6.title: "2 · Power"
+	chapter.58298C42ED557E75.chapter_subtitle: [
+		"Steel, fuel and the first rocket."
+	]
+	chapter.58298C42ED557E75.title: "1 · Rockets"
+	chapter.601319E0389E245D.chapter_subtitle: [
+		"A yellorium reactor."
+	]
+	chapter.601319E0389E245D.title: "1 · Reactor"
+	chapter.635C55333B506375.chapter_subtitle: [
+		"From the basic generator to the atomic forge."
+	]
+	chapter.635C55333B506375.title: "1 · Oritech"
+	chapter.6DA11BF59729D7A8.chapter_subtitle: [
+		"A moon base and the trip to Mars."
+	]
+	chapter.6DA11BF59729D7A8.title: "2 · Moon and Mars"
+	chapter.6FB51D13AE453242.title: "2 · Startup"
+	chapter.719A41C71BC88746.title: "1 · Garage"
+	chapter.7735B8FAC00CD4DA.chapter_subtitle: [
+		"Bronze and steam before electricity."
+	]
+	chapter.7735B8FAC00CD4DA.title: "1 · Steam Age"
+	chapter.7A776C0CD65AF3C1.chapter_subtitle: [
+		"Storage before the datacenter network."
+	]
+	chapter.7A776C0CD65AF3C1.title: "Storage Drawers"
+	chapter_group.13A8F57D1AB29217.title: "Immersive Engineering"
+	chapter_group.1A8CF473CCF07CB1.title: "Advanced Datacenter"
+	chapter_group.2723BDF75E6A1A59.title: "Computers"
+	chapter_group.2CDB4444BF7296FD.title: "Modern Industrialization"
+	chapter_group.34B43C3F58073AE5.title: "Extreme Reactors"
+	chapter_group.359466736F402E9A.title: "Oritech"
+	chapter_group.5AE310D5B2FB2E69.title: "Mekanism"
+	chapter_group.64A4C84C41F65FB9.title: "Ad Astra"
+	chapter_group.78721B1463D42BF6.title: "Logistics"
+	file.0000000000000001.title: "Uptime"
+	quest.026A9B6F6BC71567.quest_desc: [
+		"In Uptime Advanced the &bAdvanced Computing Engine&r takes datacenter &bsilicon wafers&r."
+	]
+	quest.026A9B6F6BC71567.title: "Advanced Computing"
+	quest.0349C1FCF5D7CB2D.quest_desc: [
+		"A &bturbine&r turns the reactor's steam into much more FE."
+	]
+	quest.0349C1FCF5D7CB2D.title: "Spin Up"
+	quest.046FA3E4948EBEC0.quest_desc: [
+		"&bOsmium&r is Mekanism's metal: look for osmium ore."
+	]
+	quest.046FA3E4948EBEC0.title: "Osmium"
+	quest.07AE772E6608DAFB.quest_desc: [
+		"&bStorage&r customers pay for the free space you keep for them."
+	]
+	quest.07AE772E6608DAFB.title: "Storage for Rent"
+	quest.085716E91923B183.quest_desc: [
+		"Steel goes into racks and the controller. The &bCoke Oven&r and &bBlast Furnace&r from"
+		"Immersive Engineering are the shortest path."
+	]
+	quest.085716E91923B183.title: "Steel"
+	quest.087F92DA7E45C52C.quest_desc: [
+		"The &bNOC Display&r shows live graphs, power, temperature and PUE."
+	]
+	quest.087F92DA7E45C52C.title: "Network Operations Center"
+	quest.09392AE1BC2A3931.quest_desc: [
+		"The &bTerminal&r shows everything stored on the network's disks. Search, take and insert."
+		"It only works with compute cores on the network (a server with the compute OS)."
+	]
+	quest.09392AE1BC2A3931.title: "Single Pane of Glass"
+	quest.09EF4B7636DF1002.quest_desc: [
+		"The &bForge Hammer&r makes plates and rods with no machines, using up hammer durability."
+	]
+	quest.09EF4B7636DF1002.title: "Forge Hammer"
+	quest.0A5D69BF6A274334.quest_desc: [
+		"The &bElectrolytic Separator&r splits water into hydrogen and oxygen."
+	]
+	quest.0A5D69BF6A274334.title: "Split Water"
+	quest.0A600549BE0CDBE0.quest_desc: [
+		"The &bSteam Blast Furnace&r turns iron and coke into &bsteel&r."
+	]
+	quest.0A600549BE0CDBE0.title: "Steel Age"
+	quest.0A74DA0F44903D46.quest_desc: [
+		"The &bNucleosynthesizer&r takes a datacenter &bCPU Extreme&r and makes antimatter, which the endgame asks for."
+	]
+	quest.0A74DA0F44903D46.title: "Antimatter"
+	quest.0B05E9E7C2F953E7.quest_desc: [
+		"The &bWireless Terminal&r puts the network in your pocket."
+	]
+	quest.0B05E9E7C2F953E7.title: "Untethered"
+	quest.0C44C84C56EF28C4.quest_desc: [
+		"The &bCapacitor&r stores FE between generators and use."
+	]
+	quest.0C44C84C56EF28C4.title: "Capacitor"
+	quest.0D8A7976AD643754.quest_desc: [
+		"The &bQIO&r drive base takes a &bNAND chip&r from the datacenter's chip fab."
+	]
+	quest.0D8A7976AD643754.title: "Quantum Storage"
+	quest.0EEC9EC21753C37F.quest_desc: [
+		"&bYellorite ore&r sits deep down. Smelt it into &byellorium&r, the reactors' fuel."
+	]
+	quest.0EEC9EC21753C37F.title: "Yellorium"
+	quest.12CAFC84F88A7436.quest_desc: [
+		"With &bCC: Tweaked&r and &bAdvanced Peripherals&r you can write Lua programs"
+		"that watch the racks and raise alarms."
+		"In Uptime Advanced the advanced computer takes a datacenter &bbasic CPU&r."
+	]
+	quest.12CAFC84F88A7436.title: "Automate the Watch"
+	quest.1355E2177E3F6A9D.quest_desc: [
+		"The &bHammer&r forms multiblocks: build the structure and hit its middle block."
+		"Immersive Engineering's manual shows every structure."
+	]
+	quest.1355E2177E3F6A9D.title: "Engineer's Hammer"
+	quest.1646CF4AE55D4F29.quest_desc: [
+		"A power outage is an SLA breach. Energy cubes absorb the spikes."
+	]
+	quest.1646CF4AE55D4F29.title: "Uninterruptible"
+	quest.1770E41554DFD071.quest_desc: [
+		"Land on the &bMoon&r."
+	]
+	quest.1770E41554DFD071.title: "One Small Step"
+	quest.17AE0484C4A14A1D.quest_desc: [
+		"There's no air out there. A full space suit and oxygen."
+	]
+	quest.17AE0484C4A14A1D.title: "Suit Up"
+	quest.1A0FD1C3DE6EC7A3.quest_desc: [
+		"&bComputers&r run Lua programs. A program called `startup` runs by itself."
+	]
+	quest.1A0FD1C3DE6EC7A3.title: "Hello, World"
+	quest.1B3ED3CBC6342078.quest_desc: [
+		"Customers pay in emeralds: build up a real reserve for the bad months."
+	]
+	quest.1B3ED3CBC6342078.title: "Treasury"
+	quest.1BEEFBA59E4CFEBF.quest_desc: [
+		"The &bArc Furnace&r (multiblock) turns quartz into metallurgical silicon."
+	]
+	quest.1BEEFBA59E4CFEBF.title: "Silicon"
+	quest.1C8AFDB574ADD798.quest_desc: [
+		"Crusher, Alloy Furnace, Press and Wire Drawer: the base production machines."
+		"They need &bMachine Casings&r (iron + tin) and power."
+	]
+	quest.1C8AFDB574ADD798.title: "Workshop"
+	quest.1D6FD8F6A0632604.quest_desc: [
+		"A tier 1 rocket reaches the Moon."
+	]
+	quest.1D6FD8F6A0632604.title: "Liftoff"
+	quest.1DD3714E879D8DF3.quest_desc: [
+		"The &bTeleportation Core&r makes teleporters and, in Uptime Advanced, the &bCloud Gateway&r."
+	]
+	quest.1DD3714E879D8DF3.title: "Teleportation"
+	quest.2038EEE6D641AF5C.quest_desc: [
+		"&bStorage upgrades&r multiply what fits in a drawer."
+	]
+	quest.2038EEE6D641AF5C.title: "Bigger Drawers"
+	quest.20635EB2A25685B7.quest_desc: [
+		"The &bCrystal Puller&r grows the silicon ingot and the &bSaw&r slices it into wafers."
+	]
+	quest.20635EB2A25685B7.title: "Wafers"
+	quest.20A13DCE691C55BC.quest_desc: [
+		"The &bQIO Drive Array&r holds QIO drives and takes the datacenter's &bcontroller chips&r."
+	]
+	quest.20A13DCE691C55BC.title: "QIO"
+	quest.22911306C899B725.quest_desc: [
+		"&bLight engineering blocks&r are the frame of the press, the crusher and the other big machines."
+	]
+	quest.22911306C899B725.title: "Light Engineering"
+	quest.229D5DC19EF6F597.quest_desc: [
+		"The &bController&r joins the drawers next to it: put items in it and they go to the right drawer."
+	]
+	quest.229D5DC19EF6F597.title: "Drawer Wall"
+	quest.2331E2BE5959AB43.quest_desc: [
+		"Steel makes &bheavy engineering&r: IE's &bMetal Press&r and &bCrusher&r need it."
+	]
+	quest.2331E2BE5959AB43.title: "Heavy Engineering"
+	quest.23E5AFD07058C80F.quest_desc: [
+		"The &bdiamond&r backpack holds nearly a double chest."
+	]
+	quest.23E5AFD07058C80F.title: "Diamond Bag"
+	quest.24BAE056E0CC7305.quest_desc: [
+		"&bContainment panels&r separate hot air from cold. Racks run cooler."
+	]
+	quest.24BAE056E0CC7305.title: "Hot Aisle, Cold Aisle"
+	quest.256E71924ED0AD9E.quest_desc: [
+		"&bFiber&r links racks, terminals and buses to the controller. It lights up when data flows."
+		"It is made of glass, string and &bcopper&r (or prismarine crystals, which make twice as much)."
+	]
+	quest.256E71924ED0AD9E.title: "Fiber"
+	quest.2598E55B2732FCD2.quest_desc: [
+		"Fans aren't enough for many racks. &bChillers&r, &bimmersion tanks&r or a"
+		"&bcooling tower&r carry the heat away."
+		"The chiller uses water: a &bwater source next to it&r fills it by itself (2 buckets at the ends of a 3×1 hole make an infinite source)."
+	]
+	quest.2598E55B2732FCD2.title: "Cold Blooded"
+	quest.26CB1992A45CFEF6.quest_desc: [
+		"Copper and tin make &bbronze&r, the metal of steam machines."
+	]
+	quest.26CB1992A45CFEF6.title: "Bronze"
+	quest.2759308EC7C42DBB.quest_desc: [
+		"A &bturtle&r is a computer that moves, digs and builds."
+	]
+	quest.2759308EC7C42DBB.title: "Turtle Power"
+	quest.28CDDDF41046DBD3.quest_desc: [
+		"The &bLV Steam Turbine&r turns boiler steam into electricity."
+	]
+	quest.28CDDDF41046DBD3.title: "Steam Turbine"
+	quest.2910ACAF7D28936B.quest_desc: [
+		"Oritech's &bAssembler&r makes motors and &bprocessing units&r."
+	]
+	quest.2910ACAF7D28936B.title: "Assembly"
+	quest.2A1FD92535DFA022.quest_desc: [
+		"The &bPattern Provider&r and &bProcessing Patterns&r let autocrafting use any machine,"
+		"from other mods too, with fluids in and out."
+	]
+	quest.2A1FD92535DFA022.title: "Teaching Machines"
+	quest.2AC32A1BB2AF31DA.quest_desc: [
+		"The &bupgrade base&r makes upgrades: &bpickup&r, magnet, crafting, auto-feeding..."
+	]
+	quest.2AC32A1BB2AF31DA.title: "Upgrades"
+	quest.2B4270F6F4061F8F.quest_desc: [
+		"The &bAssembler&r makes electronic and digital circuits."
+	]
+	quest.2B4270F6F4061F8F.title: "Assembler"
+	quest.2B45DB342DAE7A2C.quest_desc: [
+		"A &bBusiness&r contract pays more and demands more uptime."
+	]
+	quest.2B45DB342DAE7A2C.title: "Business Class"
+	quest.2CA00B5183186403.quest_desc: [
+		"A power outage is an SLA breach. When the coal runs out the generator stops and customers notice."
+		"The &bBattery Bank&r stores 2 M FE and feeds the network when the generators fall short:"
+		"a small datacenter gets over 10 minutes of runtime."
+		"Connect it to the &bcontroller&r with a &bpower cable&r: it does not reach it through the generators."
+		"It only charges with the surplus: it needs more generation than the base uses (one more generator)."
+		"Without power the terminal does not open: keep some fuel outside the network for an outage."
+	]
+	quest.2CA00B5183186403.title: "No Break"
+	quest.2D4EE80BA090837F.quest_desc: [
+		"Bronze makes the &bAssembler&r and the &bChemical Reactor&r: boards, RAM and disks come from them."
+	]
+	quest.2D4EE80BA090837F.title: "Assembly Line"
+	quest.2D6C29C1693050D0.quest_desc: [
+		"Servers inside dielectric fluid: the most efficient cooling there is."
+	]
+	quest.2D6C29C1693050D0.title: "Deep Dive"
+	quest.2DA69AD9B05D97A0.quest_desc: [
+		"The &bcompacting drawer&r keeps ingots, nuggets and blocks together and converts between them."
+	]
+	quest.2DA69AD9B05D97A0.title: "Compacting"
+	quest.2F3E8FA8E0FD9082.quest_desc: [
+		"Copper and nickel in the &bAlloy Kiln&r (kiln bricks) make constantan."
+	]
+	quest.2F3E8FA8E0FD9082.title: "Constantan"
+	quest.2F582937C956176D.quest_desc: [
+		"Ad Astra's &bNASA Workbench&r builds rockets. Start by gathering steel and fuel."
+		"The rocket is not made on a crafting table: it is assembled on the workbench (see JEI)."
+	]
+	quest.2F582937C956176D.title: "Rocket Science"
+	quest.34D5B08C59B63A56.quest_desc: [
+		"&bConveyors&r carry items between machines."
+	]
+	quest.34D5B08C59B63A56.title: "Conveyors"
+	quest.36653DB7FD7E33DB.quest_desc: [
+		"&bGraphite&r (smelted coal) makes the reactor's rods and casing."
+	]
+	quest.36653DB7FD7E33DB.title: "Graphite"
+	quest.36D14FC551A7A7F7.quest_desc: [
+		"The &bHypervisor&r OS runs compute and storage on the same server."
+	]
+	quest.36D14FC551A7A7F7.title: "Virtualization"
+	quest.37F903956C71876F.quest_desc: [
+		"A tier 2 rocket reaches &bMars&r."
+	]
+	quest.37F903956C71876F.title: "Red Planet"
+	quest.385A09548B6BD21A.quest_desc: [
+		"The &bBlast Furnace&r (27 blast bricks) combines iron and coke."
+	]
+	quest.385A09548B6BD21A.title: "Blast Furnace"
+	quest.38C85B6CE732CCF2.quest_desc: [
+		"&bWire coils&r and &bconnectors&r carry FE overhead, from post to post."
+	]
+	quest.38C85B6CE732CCF2.title: "Wire It Up"
+	quest.39824077AD8740D4.quest_desc: [
+		"&bIron components&r (sheets and copper) go into almost every IE machine."
+	]
+	quest.39824077AD8740D4.title: "Components"
+	quest.39ED11BDE7EFC0D3.quest_desc: [
+		"Everything uses FE. The &bCombustion Generator&r burns coal and is enough to start."
+		"Hook it up to the machines with &bPower Cable&r."
+		"The cable takes copper and dried kelp or &bwool&r."
+	]
+	quest.39ED11BDE7EFC0D3.title: "First Power"
+	quest.3ABD6205837EAD75.quest_desc: [
+		"MI's &bCoke Oven&r (a multiblock of fire clay bricks) makes coke for steel."
+	]
+	quest.3ABD6205837EAD75.title: "Coke Oven"
+	quest.3B150625926B541A.quest_desc: [
+		"The most demanding contract, and the best paid. Nothing may fail."
+	]
+	quest.3B150625926B541A.title: "Enterprise"
+	quest.3B8E8C3403E28A23.quest_desc: [
+		"The &bAdvanced Connector&r moves more per operation and reaches more sides."
+	]
+	quest.3B8E8C3403E28A23.title: "Faster"
+	quest.3BF452486856976A.quest_desc: [
+		"The &bPower Tap&r takes the reactor's FE out to cables."
+	]
+	quest.3BF452486856976A.title: "Power Tap"
+	quest.3C4C8FA2BF445895.quest_desc: [
+		"The &bStorage Array&r puts disks in RAID. A dead disk is no longer a disaster."
+	]
+	quest.3C4C8FA2BF445895.title: "Redundancy"
+	quest.3CFEBE3CDFBA6AB4.quest_desc: [
+		"A &bbackpack&r carries a chest on your back. Place it with Shift + right-click."
+	]
+	quest.3CFEBE3CDFBA6AB4.title: "Backpack"
+	quest.3D85CE665E11F5F3.quest_desc: [
+		"A &bBasic&r contract is your first customer. Put it in the console and keep the network up."
+		"It takes paper, a feather and an &bink sac&r (squid, in rivers and oceans)."
+		"A failed cycle is a breach; a clean cycle wipes an old breach."
+		""
+		"The pay goes to the autocrafting LUNs, and in Advanced you have to map them in a &bSAN Console&r."
+		"Until then the customer owes you: nothing is lost, they pay it all once you map them."
+	]
+	quest.3D85CE665E11F5F3.title: "Signed"
+	quest.42675C9BB372D117.quest_desc: [
+		"The &bSteel Casing&r is the base of every Mekanism machine."
+	]
+	quest.42675C9BB372D117.title: "Steel Casing"
+	quest.4353B5470EE8F298.quest_desc: [
+		"The &bMetallurgic Infuser&r opens up Mekanism and its control circuits."
+	]
+	quest.4353B5470EE8F298.title: "Mekanism"
+	quest.43E7DFB78563428A.quest_desc: [
+		"An empty server does nothing: it needs a &bCPU&r, &bRAM&r, an &boperating system&r and &bdisks&r."
+		"Put the parts in the server and the server in the rack."
+	]
+	quest.43E7DFB78563428A.title: "Bare Metal"
+	quest.43ED9AC73B44A4A2.quest_desc: [
+		"The &bBasic Generator&r burns fuel and runs Oritech's first machines."
+	]
+	quest.43ED9AC73B44A4A2.title: "Spark"
+	quest.447F4F34FAD1AFCC.quest_desc: [
+		"A &bwindmill&r or a &bwater wheel&r turning a &bkinetic dynamo&r gives FE without fuel."
+	]
+	quest.447F4F34FAD1AFCC.title: "Wind and Water"
+	quest.44CBF777618C04B6.quest_desc: [
+		"Import and export &bBuses&r connect the network to chests and machines."
+	]
+	quest.44CBF777618C04B6.title: "In and Out"
+	quest.45C0D2F90D59D501.quest_desc: [
+		"&bModems&r and &bcable&r link peripherals and other computers."
+	]
+	quest.45C0D2F90D59D501.title: "Networked"
+	quest.45F934E151630E67.quest_desc: [
+		"The Chemical Reactor etches &bcircuit boards&r. Almost everything in the datacenter needs one."
+	]
+	quest.45F934E151630E67.title: "Printed Circuits"
+	quest.471754B498FB0AD5.quest_desc: [
+		"A &bdrawer&r holds lots of one item. The quest asks for oak; other woods do the same."
+	]
+	quest.471754B498FB0AD5.title: "Drawers"
+	quest.48665BE18BC63169.quest_desc: [
+		"The &bFusion Reactor&r: the power of a star for your datacenter."
+	]
+	quest.48665BE18BC63169.title: "Fusion"
+	quest.48C80D9FAB135A32.quest_desc: [
+		"Martian &bostrum&r opens the tier 3 rocket."
+	]
+	quest.48C80D9FAB135A32.title: "Ostrum"
+	quest.48EC1DE5914D5733.quest_desc: [
+		"Bronze &bmacerator&r and &bcompressor&r: more dust per ore and plates in bulk."
+	]
+	quest.48EC1DE5914D5733.title: "Steam Machines"
+	quest.4AC457398852A1D8.quest_desc: [
+		"The &bStock Keeper&r keeps quantities up and the &bLevel Emitter&r gives redstone when stock is low."
+	]
+	quest.4AC457398852A1D8.title: "Just in Time"
+	quest.4C95D7FB96C09DBB.quest_desc: [
+		"A &bRack&r holds up to 8 servers. Servers and parts are made in chapter 3."
+	]
+	quest.4C95D7FB96C09DBB.title: "Server Rack"
+	quest.4CCDA49060A81CA3.quest_desc: [
+		"You build a &breal datacenter&r: racks, servers, power, heat and paying customers."
+		""
+		"The mode is &bHARDCORE&r: a hot rack corrupts data and burns parts, and customers leave after the 2nd outage."
+		"Recipes are &brealistic&r: boards, CPUs, RAM and disks only come out of machines."
+		""
+		"The Manual (item) and JEI explain every block. Check this quest to start."
+	]
+	quest.4CCDA49060A81CA3.title: "Welcome to Uptime"
+	quest.4CD50573E3BC722D.quest_desc: [
+		"Every datacenter advancement. Congratulations: your datacenter is a legend."
+	]
+	quest.4CD50573E3BC722D.title: "Uptime"
+	quest.4CE17CDFCDD65E98.quest_desc: [
+		"&bDesh&r only exists on the Moon. It makes the tier 2 rocket."
+	]
+	quest.4CE17CDFCDD65E98.title: "Desh"
+	quest.4D23F40EEE4AEABA.quest_desc: [
+		"In Uptime Advanced the &bProcessing Unit&r takes a datacenter &bCPU Pro&r instead of the ALU."
+	]
+	quest.4D23F40EEE4AEABA.title: "Processing Unit"
+	quest.4DEB3A014CD60965.quest_desc: [
+		"IE &bvacuum tubes&r and &bcircuit boards&r: the finer machines ask for them."
+	]
+	quest.4DEB3A014CD60965.title: "Circuits"
+	quest.4E7893B4D219D010.quest_desc: [
+		"The rocket takes &bsteel&r and &bsteel plates&r: Ad Astra's &bCompressor&r makes the plates."
+	]
+	quest.4E7893B4D219D010.title: "Space Steel"
+	quest.4F1F1C6B8EDA7B02.quest_desc: [
+		"An &bExtreme CPU&r or a &bPro GPU&r: the best silicon you can make."
+	]
+	quest.4F1F1C6B8EDA7B02.title: "Top Bin"
+	quest.4FE559E43F5228C6.quest_desc: [
+		"99.999% uptime: five minutes of downtime a year. Three Enterprise contracts at once."
+	]
+	quest.4FE559E43F5228C6.title: "Five Nines"
+	quest.51DEB26D9982FEBA.quest_desc: [
+		"The &bAtomic Forge&r is a multiblock: it needs &blaser arms&r to power it."
+	]
+	quest.51DEB26D9982FEBA.title: "Atomic Forge"
+	quest.5209D5AAB405558B.quest_desc: [
+		"Dust ruins chips. Enclose the lithography in a &bclean room&r with HEPA filters."
+	]
+	quest.5209D5AAB405558B.title: "Clean Room"
+	quest.52ACB5700A62A107.quest_desc: [
+		"The &bEUV&r lens unlocks the top-end chips."
+	]
+	quest.52ACB5700A62A107.title: "Extreme Ultraviolet"
+	quest.52D0913013F6E8CB.quest_desc: [
+		"The &bPurification Chamber&r with oxygen gives 3 per ore."
+	]
+	quest.52D0913013F6E8CB.title: "Times Three"
+	quest.53474B2FC45CCCCE.quest_desc: [
+		"The &bcomputer port&r links the reactor to CC: Tweaked. In Uptime Advanced it takes a datacenter &bcontroller chip&r."
+	]
+	quest.53474B2FC45CCCCE.title: "Remote Control"
+	quest.547D07D2750247FB.quest_desc: [
+		"The &bOxygen Distributor&r fills a sealed room with air: the moon base becomes livable."
+	]
+	quest.547D07D2750247FB.title: "Air to Breathe"
+	quest.554BD3F25D9EA7DE.quest_desc: [
+		"The &bGas-Burning Generator&r on ethylene is the first serious power."
+	]
+	quest.554BD3F25D9EA7DE.title: "Burn It"
+	quest.55A5E41557C74430.quest_desc: [
+		"The &bHeat Generator&r burns fuel or uses lava around it."
+	]
+	quest.55A5E41557C74430.title: "Heat"
+	quest.5668810059F4FC31.quest_desc: [
+		"An &bIndustrial Turbine&r turns steam into lots of FE."
+	]
+	quest.5668810059F4FC31.title: "Turbine"
+	quest.57B7F95FCA1AD274.quest_desc: [
+		"The &bChemical Injection Chamber&r with hydrogen chloride gives 4 per ore."
+	]
+	quest.57B7F95FCA1AD274.title: "Times Four"
+	quest.587F9642A042C09C.quest_desc: [
+		"The &bSAN Console&r splits storage into LUNs and decides who sees what."
+	]
+	quest.587F9642A042C09C.title: "SAN"
+	quest.59C8BBA6AC5D4AA5.quest_desc: [
+		"The &bTape Library&r stores a lot for little: ideal for what you rarely touch."
+	]
+	quest.59C8BBA6AC5D4AA5.title: "Cold Storage"
+	quest.5A3C942C0ED0177A.quest_desc: [
+		"A basic CPU, 16 GB of RAM, the storage and compute OS and an HDD. They come out of the Assembler and the Chip Tester."
+		"The OS decides what the server does: &bstorage&r, &bcompute&r or &bhypervisor&r."
+		"The storage OS keeps the items but &bgives no cores&r: the terminal and autocrafting"
+		"need at least one server with the &bcompute OS&r."
+	]
+	quest.5A3C942C0ED0177A.title: "Parts"
+	quest.5ADBB87C7C1B6E90.quest_desc: [
+		"&bLithography&r prints the mask's design onto the wafer. Your first die comes out of it."
+	]
+	quest.5ADBB87C7C1B6E90.title: "Life in the Fab"
+	quest.5BD4669EFB92C003.quest_desc: [
+		"The &bFoundry&r makes alloys: &belectrum&r, steel and Oritech's own."
+	]
+	quest.5BD4669EFB92C003.title: "Foundry"
+	quest.5C32FE97CA1B09B7.quest_desc: [
+		"The &bXNet Controller&r moves items, fluids and energy over one cable, in channels."
+		"Each cable colour is a separate network; the quest asks for red."
+	]
+	quest.5C32FE97CA1B09B7.title: "One Cable"
+	quest.5D65FF4A525AA64F.quest_desc: [
+		"The &bChat Box&r sends messages: an alarm in chat when a rack heats up."
+	]
+	quest.5D65FF4A525AA64F.title: "Pager"
+	quest.5E1B4C1C69909D2B.quest_desc: [
+		"&bReinforced reactors&r take more and can make steam instead of FE."
+	]
+	quest.5E1B4C1C69909D2B.title: "Reinforced"
+	quest.5FCF7BD62B558955.quest_desc: [
+		"The &bEnrichment Chamber&r gives 2 ingots per ore."
+	]
+	quest.5FCF7BD62B558955.title: "Times Two"
+	quest.61B8AC12A7664667.quest_desc: [
+		"&bUniversal cables&r (FE), &blogistical transporters&r (items) and &bmechanical pipes&r (fluids)."
+	]
+	quest.61B8AC12A7664667.title: "Transport"
+	quest.6228687C82AA3B32.quest_desc: [
+		"The &bEnvironment Detector&r reads time, weather, light and biome."
+	]
+	quest.6228687C82AA3B32.title: "Weather Station"
+	quest.622A5B10C8538EF3.quest_desc: [
+		"The &bCloud Gateway&r reaches the network from any dimension, with latency and an FE cost."
+		"Build a lunar outpost linked to the datacenter on Earth."
+		"In Uptime Advanced it takes a Mekanism teleportation core."
+	]
+	quest.622A5B10C8538EF3.title: "Head in the Clouds"
+	quest.622BCFB22A81C475.quest_desc: [
+		"The &bFuel Refinery&r turns oil into rocket &bfuel&r."
+	]
+	quest.622BCFB22A81C475.title: "Rocket Fuel"
+	quest.62F3011C8E378DE3.quest_desc: [
+		"The datacenter's &bController&r asks for advanced circuits; elite ones open Mekanism's better machines."
+	]
+	quest.62F3011C8E378DE3.title: "Better Circuits"
+	quest.64C18F9BF387363D.quest_desc: [
+		"The &bBronze Boiler&r burns fuel and makes steam for the bronze machines."
+	]
+	quest.64C18F9BF387363D.title: "Boiler"
+	quest.6967D9A53D1F4318.quest_desc: [
+		"The &bPeripheral Casing&r is the base of Advanced Peripherals' sensors."
+	]
+	quest.6967D9A53D1F4318.title: "Peripherals"
+	quest.6B02F1926E737FF1.quest_desc: [
+		"The &banalog circuit&r opens the electric machines."
+	]
+	quest.6B02F1926E737FF1.title: "Analog"
+	quest.6B1A6A16BD40D79D.quest_desc: [
+		"The &bFission Reactor&r: huge power, huge risk. Watch the temperature."
+	]
+	quest.6B1A6A16BD40D79D.title: "Fission"
+	quest.6B8E94EBCC625B09.quest_desc: [
+		"The &bBilling Console&r takes hosting contracts. Customers pay every cycle"
+		"as long as the uptime SLA is met. Outages cost money and customers."
+		"They pay in &bemeralds&r: look for emerald ore in the &bmountains&r."
+	]
+	quest.6B8E94EBCC625B09.title: "First Customers"
+	quest.6D8C4DAD1396158A.quest_desc: [
+		"The &bThermoelectric Generator&r makes FE with heat on one side and cold on the other (lava and ice, say)."
+	]
+	quest.6D8C4DAD1396158A.title: "Hot and Cold"
+	quest.7311006C33AC0C9E.quest_desc: [
+		"The &bController&r is the network's brain: one per network."
+		"In Uptime Advanced it takes steel (Immersive Engineering) and advanced circuits (Mekanism)."
+	]
+	quest.7311006C33AC0C9E.title: "The Controller"
+	quest.744DCCFC40160583.quest_desc: [
+		"The &bElectric Blast Furnace&r with &bcupronickel coils&r smelts the hard alloys."
+	]
+	quest.744DCCFC40160583.title: "Electric Blast Furnace"
+	quest.7497F9D66C03773F.quest_desc: [
+		"&bBurst&r customers have load spikes. You need spare cores."
+	]
+	quest.7497F9D66C03773F.title: "Burst"
+	quest.76A12B2B23211A4F.quest_desc: [
+		"&bExtreme Reactors&r builds yellorium reactors of any size you like."
+	]
+	quest.76A12B2B23211A4F.title: "Big Reactor"
+	quest.76E2CEA3156F4B0C.quest_desc: [
+		"The &bCoke Oven&r (27 coke bricks, 3×3×3) turns coal into coke and creosote."
+	]
+	quest.76E2CEA3156F4B0C.title: "Coke"
+	quest.78ACB1F87FD880F8.quest_desc: [
+		"The &bPulverizer&r gives ore dust and more ingots."
+	]
+	quest.78ACB1F87FD880F8.title: "Pulverizer"
+	quest.79269E3B3C5F4B0A.quest_desc: [
+		"The &bChip Tester&r bins dies by quality. The best become Pro CPUs."
+	]
+	quest.79269E3B3C5F4B0A.title: "Binning"
+	quest.7AE2025D5CF5E7E7.quest_desc: [
+		"Each metal (copper, iron, gold, diamond, netherite) gives more room and more upgrade slots."
+	]
+	quest.7AE2025D5CF5E7E7.title: "Bigger Bag"
+	quest.7B93CC144EF183DC.quest_desc: [
+		"The &bEnergy Detector&r measures the FE/t going through: put it between the generators and the datacenter."
+	]
+	quest.7B93CC144EF183DC.title: "Power Meter"
+	quest.7C06C279D086E22C.quest_desc: [
+		"A room full of top-end racks and antimatter to spare."
+	]
+	quest.7C06C279D086E22C.title: "Hyperscaler"
+	quest.7C4084C5701AE631.quest_desc: [
+		"The &bRouter&r links several XNet networks; the &bWireless Router&r links them at a distance."
+	]
+	quest.7C4084C5701AE631.title: "Routing"
+	quest.7CA0F9633746FC74.quest_desc: [
+		"The &bDigital Miner&r digs a whole area by itself. It takes a datacenter &bCPU Pro&r."
+	]
+	quest.7CA0F9633746FC74.title: "Digital Miner"
+	quest.7F1D087E13BE94E8.quest_desc: [
+		"Servers get hot. Without airflow the rack reaches &bcritical&r and burns parts."
+		"Each load settles at its own temperature: more CPUs run hotter, each fan brings it down."
+		"Add fans and leave room for the air to get out."
+	]
+	quest.7F1D087E13BE94E8.title: "Keep It Running"
+}

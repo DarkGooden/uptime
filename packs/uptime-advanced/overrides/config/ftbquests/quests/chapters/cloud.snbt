@@ -1,0 +1,88 @@
+{
+	id: "186E1AB5AFD7175A"
+	group: "1A8CF473CCF07CB1"
+	order_index: 4
+	filename: "cloud"
+	icon: {
+		id: "datacenter:cloud_gateway"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "622A5B10C8538EF3"
+			x: -0.875d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:cloud_gateway"
+				count: 1
+			}
+			dependencies: [
+				"1770E41554DFD071"
+				"1DD3714E879D8DF3"
+			]
+			tasks: [
+				{
+					id: "3F25FA953F3F8F5C"
+					type: "item"
+					item: {
+						id: "datacenter:cloud_gateway"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "193CC485CA60162B"
+					type: "item"
+					item: {
+						id: "datacenter:cloud_terminal"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "58A378B8E4B5F194"
+					type: "item"
+					item: {
+						id: "datacenter:cloud_link_card"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0B05E9E7C2F953E7"
+			x: 0.875d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:wireless_terminal"
+				count: 1
+			}
+			dependencies: [
+				"622A5B10C8538EF3"
+			]
+			tasks: [
+				{
+					id: "30FADB3BB95A0C66"
+					type: "advancement"
+					advancement: "datacenter:untethered"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2ABF9F05E82186CA"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+	]
+}

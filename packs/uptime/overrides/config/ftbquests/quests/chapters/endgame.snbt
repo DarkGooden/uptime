@@ -1,0 +1,189 @@
+{
+	id: "3E743DE62AEEA8CF"
+	group: "1A8CF473CCF07CB1"
+	order_index: 5
+	filename: "endgame"
+	icon: {
+		id: "datacenter:cpu_extreme"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4FE559E43F5228C6"
+			x: -2.625d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:contract_enterprise"
+				count: 1
+			}
+			dependencies: [
+				"3B150625926B541A"
+			]
+			tasks: [
+				{
+					id: "67337DBF4B08DEB9"
+					type: "item"
+					item: {
+						id: "datacenter:contract_enterprise"
+						count: 1
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "7695EEC11E3E2E73"
+					type: "item"
+					item: {
+						id: "minecraft:emerald_block"
+						count: 4
+					}
+				}
+			]
+		}
+		{
+			id: "1B3ED3CBC6342078"
+			x: -0.875d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "minecraft:emerald_block"
+				count: 1
+			}
+			dependencies: [
+				"4FE559E43F5228C6"
+			]
+			tasks: [
+				{
+					id: "48F91012C1D6327E"
+					type: "item"
+					item: {
+						id: "minecraft:emerald_block"
+						count: 1
+					}
+					count: 32L
+				}
+			]
+			rewards: [
+				{
+					id: "661715CC46DDDB77"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+			]
+		}
+		{
+			id: "7C06C279D086E22C"
+			x: 0.875d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "datacenter:server_rack"
+				count: 1
+			}
+			dependencies: [
+				"1B3ED3CBC6342078"
+			]
+			tasks: [
+				{
+					id: "43A7EED6824B187E"
+					type: "item"
+					item: {
+						id: "datacenter:server_rack"
+						count: 1
+					}
+					count: 16L
+				}
+				{
+					id: "7C8F124EB5BC4EF8"
+					type: "item"
+					item: {
+						id: "datacenter:cpu_extreme"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "776A0B280F0B0D0D"
+					type: "xp_levels"
+					xp_levels: 100
+				}
+			]
+		}
+		{
+			id: "4CD50573E3BC722D"
+			x: 2.625d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:noc_display"
+				count: 1
+			}
+			dependencies: [
+				"7C06C279D086E22C"
+			]
+			tasks: [
+				{
+					id: "1D602EFB29316685"
+					type: "advancement"
+					advancement: "datacenter:top_bin"
+					criterion: ""
+				}
+				{
+					id: "25F3378748C56034"
+					type: "advancement"
+					advancement: "datacenter:untethered"
+					criterion: ""
+				}
+				{
+					id: "5E4A33565E2C044F"
+					type: "advancement"
+					advancement: "datacenter:recipe_book"
+					criterion: ""
+				}
+				{
+					id: "2ECBEE2377E8B965"
+					type: "advancement"
+					advancement: "datacenter:cold_storage"
+					criterion: ""
+				}
+				{
+					id: "5248B9EDAE639689"
+					type: "advancement"
+					advancement: "datacenter:keep_cool"
+					criterion: ""
+				}
+				{
+					id: "6B3AA1630D5535D6"
+					type: "advancement"
+					advancement: "datacenter:uptime"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3128643D85F82BE2"
+					type: "item"
+					item: {
+						id: "minecraft:nether_star"
+						count: 1
+					}
+				}
+				{
+					id: "67959CF05E777A66"
+					type: "xp_levels"
+					xp_levels: 100
+				}
+			]
+		}
+	]
+}

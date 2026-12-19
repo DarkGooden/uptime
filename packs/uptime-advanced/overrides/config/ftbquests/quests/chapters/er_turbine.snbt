@@ -1,0 +1,130 @@
+{
+	id: "0A89726661716E38"
+	group: "34B43C3F58073AE5"
+	order_index: 17
+	filename: "er_turbine"
+	icon: {
+		id: "bigreactors:reinforced_turbinecontroller"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5E1B4C1C69909D2B"
+			x: -1.75d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "bigreactors:reinforced_reactorcontroller"
+				count: 1
+			}
+			dependencies: [
+				"76A12B2B23211A4F"
+			]
+			tasks: [
+				{
+					id: "4A0F3C879525982C"
+					type: "item"
+					item: {
+						id: "bigreactors:reinforced_reactorcontroller"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "00D4D48DCA463185"
+					type: "item"
+					item: {
+						id: "bigreactors:reinforced_reactorcasing"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "60DFC8C32DE2D8C0"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "0349C1FCF5D7CB2D"
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			size: 1.25d
+			icon: {
+				id: "bigreactors:reinforced_turbinecontroller"
+				count: 1
+			}
+			dependencies: [
+				"5E1B4C1C69909D2B"
+			]
+			tasks: [
+				{
+					id: "110B33CFC69A7DAF"
+					type: "item"
+					item: {
+						id: "bigreactors:reinforced_turbinecontroller"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "3450ED5F034B6E7F"
+					type: "item"
+					item: {
+						id: "bigreactors:reinforced_turbinerotorblade"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "114FC52DFDAA9B2C"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+		}
+		{
+			id: "53474B2FC45CCCCE"
+			x: 1.75d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "bigreactors:reinforced_reactorcomputerport"
+				count: 1
+			}
+			dependencies: [
+				"0349C1FCF5D7CB2D"
+				"79269E3B3C5F4B0A"
+				"1A0FD1C3DE6EC7A3"
+			]
+			tasks: [
+				{
+					id: "42184041D60E0414"
+					type: "item"
+					item: {
+						id: "bigreactors:reinforced_reactorcomputerport"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "16FDAF5B3D501BDC"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+	]
+}

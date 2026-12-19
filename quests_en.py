@@ -1,5 +1,5 @@
-"""English text of the quest descriptions and subtitles, by Portuguese line. Heracles cannot translate a description,
-so quests.py puts this English under each Portuguese description in a collapsible <details> block.
+"""English text of the older quest descriptions and subtitles, by Portuguese line. quests.py writes it to the FTB Quests
+en_us lang file (the Portuguese goes to pt_pt and pt_br). Newer quests give both languages as a (pt, en) tuple instead.
 A Portuguese line missing here fails the build: add its translation."""
 
 EN = {
@@ -30,8 +30,10 @@ EN = {
         "The **Controller** is the network's brain: one per network.",
     "Tudo o que ligares a ele com fibra passa a fazer parte do datacenter.":
         "Everything you connect to it with fiber becomes part of the datacenter.",
-    "No Uptime Advanced leva aço e circuitos avançados do Mekanism (capítulo 5).":
-        "In Uptime Advanced it takes steel and Mekanism advanced circuits (chapter 5).",
+    "No Uptime Advanced leva aço (Immersive Engineering) e circuitos avançados (Mekanism).":
+        "In Uptime Advanced it takes steel (Immersive Engineering) and advanced circuits (Mekanism).",
+    "No Uptime Advanced leva um núcleo de teletransporte do Mekanism.":
+        "In Uptime Advanced it takes a Mekanism teleportation core.",
     "A **Fibra** liga racks, terminais e buses ao controlador. Acende quando há dados a passar.":
         "**Fiber** links racks, terminals and buses to the controller. It lights up when data flows.",
     "Um **Rack** leva até 8 servidores. Cada servidor precisa de energia e arrefecimento.":

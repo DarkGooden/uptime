@@ -1,0 +1,107 @@
+{
+	id: "0DC6243E5F3D91B1"
+	group: "78721B1463D42BF6"
+	order_index: 18
+	filename: "waystones"
+	icon: {
+		id: "waystones:waystone"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "642CAFC271AFF41B"
+			x: -0.875d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "waystones:waystone"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "5BA87BB61FA8CF0F"
+					type: "item"
+					item: {
+						id: "waystones:waystone"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "6CD9F7362124A8ED"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "2A26B509CF8C4671"
+			x: 0.875d
+			y: 0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "waystones:warp_stone"
+				count: 1
+			}
+			dependencies: [
+				"642CAFC271AFF41B"
+			]
+			tasks: [
+				{
+					id: "2479B9A5183571A7"
+					type: "item"
+					item: {
+						id: "waystones:warp_stone"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4B8250D5283673DA"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "26DC8081A0856169"
+			x: 0.875d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "waystones:return_scroll"
+				count: 1
+			}
+			dependencies: [
+				"642CAFC271AFF41B"
+			]
+			tasks: [
+				{
+					id: "2873E457C253756D"
+					type: "item"
+					item: {
+						id: "waystones:return_scroll"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "06CA8AAC85588BFC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+	]
+}

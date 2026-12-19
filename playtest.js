@@ -1,6 +1,6 @@
 // Simulated playtest (copied into the test server by test_boot.sh --playtest, never shipped in a pack).
 // Builds four small datacenters with commands, runs one in-game hour with /tick sprint and logs what they did,
-// with the pack's own config: DataCoin mined by a GPU, a Basic contract's pay, and the heat of a full rack (8 Pro
+// with the pack's own config (crypto is switched off in Advanced Datacenter 0.9): a Basic contract's pay, and the heat of a full rack (8 Pro
 // CPUs) with no, three and five fans. Every line starts with PLAYTEST so test_boot.sh can print it.
 const PT_HOUR = 72000            // ticks in one hour of play
 const PT_SAMPLE = 6000           // log the racks every 5 minutes
@@ -43,9 +43,9 @@ for (let i = 0; i < 8; i++) PT_FULL.push(ptServer('cpu_pro', 'hypervisor'))
 
 const PT_SETUP = [].concat(
   ['forceload add -4 -4 124 8'],
-  // A (x=0): one 2U compute server (1U has no PCIe slot) with one basic GPU, mining at 100 %
+  // A (x=0): one 2U compute server (1U has no PCIe slot) with one basic GPU, idle (no crypto)
   ptNetwork(0), ptRack(3, [ptServer('cpu_basic', 'compute', ['{Slot:18,id:"datacenter:gpu_basic",count:1}'])], 'server_2u'),
-  ['setblock 3 100 -1 datacenter:crypto_console[facing=north]'], ptFans(3),
+  ptFans(3),
   // B (x=20): two hypervisors (cores + an NVMe for the pay) and a Basic contract
   ptNetwork(20), ptRack(23, [ptServer('cpu_pro', 'hypervisor', ['{Slot:10,id:"datacenter:nvme_drive",count:1}']),
     ptServer('cpu_pro', 'hypervisor', ['{Slot:10,id:"datacenter:nvme_drive",count:1}'])]),
@@ -92,8 +92,6 @@ ServerEvents.tick(event => {
   const server = event.server
   ptTick++
   if (ptTick === PT_WARMUP) {
-    server.runCommandSilent('datacenter crypto 3 100 -1 share 4')  // the console needs a formed network
-    ptStart.coin = ptGet(server, 'datacenter crypto 3 100 -1 balance')
     console.info(`PLAYTEST start: controller A active=${ptGet(server, 'execute if block 1 100 0 datacenter:controller[active=true]')} B active=${ptGet(server, 'execute if block 21 100 0 datacenter:controller[active=true]')}`)
     server.runCommandSilent(`tick sprint ${PT_HOUR}`)
   }
@@ -104,11 +102,9 @@ ServerEvents.tick(event => {
       ` | GPU rack ${ptRackState(server, 3)} | contract rack ${ptRackState(server, 23)}, up ${ptGet(server, c + '.up')}/${ptGet(server, c + '.seconds')} s, billed ${ptGet(server, c + '.billed')}, owed ${ptGet(server, c + '.owed')}`)
   }
   if (t === PT_HOUR) {
-    let coin = (ptGet(server, 'datacenter crypto 3 100 -1 balance') - ptStart.coin) / 1000
     let billed = ptGet(server, 'data get block 22 100 -1 Items[0].components."datacenter:contract".billed')
     let breaches = ptGet(server, 'data get block 22 100 -1 Items[0].components."datacenter:contract".breaches')
     let pos = ptGet(server, 'data get block 22 100 -1 Items[0].components."datacenter:contract".seconds')
-    console.info(`PLAYTEST result: 1 basic GPU mined ${coin.toFixed(2)} DC in 1 h`)
     console.info(`PLAYTEST result: Basic contract billed ${billed} currency in 1 h (breaches ${breaches}, ${pos} s into the current cycle)`)
     let f = 'data get block 102 100 -1 Items[0].components."datacenter:contract"'
     console.info(`PLAYTEST result: same contract without SAN mapping: billed ${ptGet(server, f + '.billed')}, owed ${ptGet(server, f + '.owed')}`)

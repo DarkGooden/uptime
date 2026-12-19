@@ -1,0 +1,391 @@
+{
+	id: "09EA1A16294D0BFB"
+	group: "1A8CF473CCF07CB1"
+	order_index: 2
+	filename: "fab"
+	icon: {
+		id: "datacenter:silicon_wafer"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1BEEFBA59E4CFEBF"
+			x: -4.375d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:metallurgical_silicon"
+				count: 1
+			}
+			dependencies: [
+				"2D4EE80BA090837F"
+			]
+			tasks: [
+				{
+					id: "142D6098568F5107"
+					type: "item"
+					item: {
+						id: "datacenter:arc_furnace_controller"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "1610BA39B1D45322"
+					type: "item"
+					item: {
+						id: "datacenter:metallurgical_silicon"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "7601285AA6D453C1"
+					type: "item"
+					item: {
+						id: "datacenter:graphite_electrode"
+						count: 2
+					}
+				}
+			]
+		}
+		{
+			id: "20635EB2A25685B7"
+			x: -2.625d
+			y: 0.0d
+			shape: "gear"
+			size: 1.25d
+			icon: {
+				id: "datacenter:silicon_wafer"
+				count: 1
+			}
+			dependencies: [
+				"1BEEFBA59E4CFEBF"
+			]
+			tasks: [
+				{
+					id: "529BD7983A4FC3B0"
+					type: "item"
+					item: {
+						id: "datacenter:crystal_puller_controller"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "116B8720FC44C3EE"
+					type: "item"
+					item: {
+						id: "datacenter:silicon_wafer"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "2096520CD55D7CDC"
+					type: "item"
+					item: {
+						id: "datacenter:quartz_crucible"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5ADBB87C7C1B6E90"
+			x: -0.875d
+			y: 0.0d
+			shape: "gear"
+			size: 1.25d
+			icon: {
+				id: "datacenter:lithography_controller"
+				count: 1
+			}
+			dependencies: [
+				"20635EB2A25685B7"
+			]
+			tasks: [
+				{
+					id: "612B8FC890C9D434"
+					type: "item"
+					item: {
+						id: "datacenter:lithography_controller"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "2A265915E0438A27"
+					type: "advancement"
+					advancement: "datacenter:fab"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D64B53AF2404028"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "5209D5AAB405558B"
+			x: 0.875d
+			y: -1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:cleanroom_casing"
+				count: 1
+			}
+			dependencies: [
+				"5ADBB87C7C1B6E90"
+			]
+			tasks: [
+				{
+					id: "2106336E4F3D3746"
+					type: "item"
+					item: {
+						id: "datacenter:cleanroom_casing"
+						count: 1
+					}
+					count: 16L
+				}
+				{
+					id: "2D9C7DAE3DC6CDBC"
+					type: "item"
+					item: {
+						id: "datacenter:hepa_filter"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "7CA3B935E5D62B9E"
+					type: "item"
+					item: {
+						id: "datacenter:cleanroom_glass"
+						count: 8
+					}
+				}
+			]
+		}
+		{
+			id: "79269E3B3C5F4B0A"
+			x: 0.875d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "datacenter:chip_tester"
+				count: 1
+			}
+			dependencies: [
+				"5ADBB87C7C1B6E90"
+			]
+			tasks: [
+				{
+					id: "30E1EEC0D333A3A4"
+					type: "item"
+					item: {
+						id: "datacenter:chip_tester"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "1518C5429D030A00"
+					type: "item"
+					item: {
+						id: "datacenter:cpu_pro"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1ACD226D0E51539F"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "43E7DFB78563428A"
+			x: 2.625d
+			y: 1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:server_1u"
+				count: 1
+			}
+			dependencies: [
+				"79269E3B3C5F4B0A"
+				"4C95D7FB96C09DBB"
+			]
+			tasks: [
+				{
+					id: "3CC3988BEC842295"
+					type: "item"
+					item: {
+						id: "datacenter:server_1u"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "730449DA8B09D8A9"
+					type: "item"
+					item: {
+						id: "datacenter:hdd_drive"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5A3C942C0ED0177A"
+			x: 4.375d
+			y: 1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:cpu_basic"
+				count: 1
+			}
+			dependencies: [
+				"43E7DFB78563428A"
+			]
+			tasks: [
+				{
+					id: "06B72E4C70E46EB7"
+					type: "item"
+					item: {
+						id: "datacenter:cpu_basic"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "70B6ADF4F6A6A8CE"
+					type: "item"
+					item: {
+						id: "datacenter:ram_16gb"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "344E1D1B72976A5D"
+					type: "item"
+					item: {
+						id: "datacenter:os_storage"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "32FF4974CEBA0CFA"
+					type: "item"
+					item: {
+						id: "datacenter:os_compute"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "2F1F4AE66EA41B74"
+					type: "item"
+					item: {
+						id: "datacenter:hdd_drive"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "49127BC4AAC4FD23"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "52ACB5700A62A107"
+			x: 2.625d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "datacenter:euv_lens"
+				count: 1
+			}
+			dependencies: [
+				"79269E3B3C5F4B0A"
+				"5209D5AAB405558B"
+			]
+			tasks: [
+				{
+					id: "020064417355BC7D"
+					type: "advancement"
+					advancement: "datacenter:euv"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "233043E46C4F08D2"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+		}
+		{
+			id: "4F1F1C6B8EDA7B02"
+			x: 4.375d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:cpu_extreme"
+				count: 1
+			}
+			dependencies: [
+				"52ACB5700A62A107"
+			]
+			tasks: [
+				{
+					id: "6F1D2B6CF22B5060"
+					type: "advancement"
+					advancement: "datacenter:top_bin"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3D38278CBA5BDAAB"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 8
+					}
+				}
+			]
+		}
+	]
+}

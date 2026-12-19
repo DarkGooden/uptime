@@ -1,0 +1,149 @@
+{
+	id: "7A776C0CD65AF3C1"
+	group: "78721B1463D42BF6"
+	order_index: 16
+	filename: "drawers"
+	icon: {
+		id: "storagedrawers:controller"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "471754B498FB0AD5"
+			x: -1.75d
+			y: 0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "storagedrawers:oak_full_drawers_1"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "531095F8A83D9EF6"
+					type: "item"
+					item: {
+						id: "storagedrawers:oak_full_drawers_1"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "166179851B40717C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "2038EEE6D641AF5C"
+			x: 0.0d
+			y: -0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "storagedrawers:iron_storage_upgrade"
+				count: 1
+			}
+			dependencies: [
+				"471754B498FB0AD5"
+			]
+			tasks: [
+				{
+					id: "6E55E860C807BB53"
+					type: "item"
+					item: {
+						id: "storagedrawers:upgrade_template"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "0035220A23F6D834"
+					type: "item"
+					item: {
+						id: "storagedrawers:iron_storage_upgrade"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "558E9E05CEB717D3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "2DA69AD9B05D97A0"
+			x: 0.0d
+			y: 0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "storagedrawers:compacting_drawers_3"
+				count: 1
+			}
+			dependencies: [
+				"471754B498FB0AD5"
+			]
+			tasks: [
+				{
+					id: "4EE9C2A6E7715295"
+					type: "item"
+					item: {
+						id: "storagedrawers:compacting_drawers_3"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "405E953C34A9292B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "229D5DC19EF6F597"
+			x: 1.75d
+			y: 0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "storagedrawers:controller"
+				count: 1
+			}
+			dependencies: [
+				"2DA69AD9B05D97A0"
+				"2038EEE6D641AF5C"
+			]
+			tasks: [
+				{
+					id: "72F05D991937C150"
+					type: "item"
+					item: {
+						id: "storagedrawers:controller"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "558803042CB0DA68"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,529 @@
+{
+	chapter.09EA1A16294D0BFB.title: "3 · Fábrica de Chips"
+	chapter.0DC27BFA74045363.chapter_subtitle: [
+		"Create e Create: New Age a alimentar o datacenter."
+	]
+	chapter.0DC27BFA74045363.title: "5 · Energia"
+	chapter.0DC6243E5F3D91B1.chapter_subtitle: [
+		"Viajar depressa entre bases."
+	]
+	chapter.0DC6243E5F3D91B1.title: "Waystones"
+	chapter.11C6A8973DA3F763.title: "4 · Hyperscaler"
+	chapter.186E1AB5AFD7175A.title: "5 · Nuvem"
+	chapter.1DFA41EC6B0511EE.chapter_subtitle: [
+		"Do quartzo rosa ao braço mecânico."
+	]
+	chapter.1DFA41EC6B0511EE.title: "2 · Latão e Eletrónica"
+	chapter.204F4A35976C4693.chapter_subtitle: [
+		"Canos simples."
+	]
+	chapter.204F4A35976C4693.title: "Pipez"
+	chapter.210A42643ACFA5F2.chapter_subtitle: [
+		"Do Furnator ao reator."
+	]
+	chapter.210A42643ACFA5F2.title: "2 · Geração"
+	chapter.21BBC45EE0D67D01.chapter_subtitle: [
+		"Rotação, chapas e misturas."
+	]
+	chapter.21BBC45EE0D67D01.title: "1 · Primeiros Passos"
+	chapter.24A973B4B673AF35.chapter_subtitle: [
+		"Mais espaço no inventário."
+	]
+	chapter.24A973B4B673AF35.title: "Sophisticated Backpacks"
+	chapter.3E743DE62AEEA8CF.title: "6 · Fim de Jogo"
+	chapter.444AA28C4A7AB516.chapter_subtitle: [
+		"Pasta, orbe e cristais."
+	]
+	chapter.444AA28C4A7AB516.title: "1 · Básico"
+	chapter.58298C42ED557E75.chapter_subtitle: [
+		"Aço, combustível e o primeiro foguetão."
+	]
+	chapter.58298C42ED557E75.title: "1 · Foguetões"
+	chapter.64B471C3069018BB.chapter_subtitle: [
+		"Passadeiras, funis e canos."
+	]
+	chapter.64B471C3069018BB.title: "4 · Logística"
+	chapter.6DA11BF59729D7A8.chapter_subtitle: [
+		"Uma base na Lua e a viagem a Marte."
+	]
+	chapter.6DA11BF59729D7A8.title: "2 · Lua e Marte"
+	chapter.6FB51D13AE453242.title: "2 · Startup"
+	chapter.70294D325F656F7F.chapter_subtitle: [
+		"Mais lingotes por minério."
+	]
+	chapter.70294D325F656F7F.title: "3 · Processamento"
+	chapter.719A41C71BC88746.title: "1 · Garagem"
+	chapter.7A776C0CD65AF3C1.chapter_subtitle: [
+		"Armazenamento antes da rede do datacenter."
+	]
+	chapter.7A776C0CD65AF3C1.title: "Storage Drawers"
+	chapter_group.1A8CF473CCF07CB1.title: "Advanced Datacenter"
+	chapter_group.1BA372C42AA7442D.title: "Powah"
+	chapter_group.5BB0CD8EDA51BEA8.title: "Create"
+	chapter_group.64A4C84C41F65FB9.title: "Ad Astra"
+	chapter_group.78721B1463D42BF6.title: "Logística"
+	file.0000000000000001.title: "Uptime"
+	quest.06FA3806E6FCB3E5.quest_desc: [
+		"Apanha um blaze com um &bQueimador Vazio&r (no Nether) e põe-no por baixo da bacia."
+	]
+	quest.06FA3806E6FCB3E5.title: "Fogo Enjaulado"
+	quest.074D955F7144D9E4.quest_desc: [
+		"Canos de &bitens&r, &bfluidos&r e &benergia&r. Com a &bchave&r, escolhe que lados puxam e quais empurram."
+	]
+	quest.074D955F7144D9E4.title: "Canos"
+	quest.07AE772E6608DAFB.quest_desc: [
+		"Clientes de &barmazenamento&r pagam pelo espaço livre que lhes guardas."
+	]
+	quest.07AE772E6608DAFB.title: "Armazenamento à Venda"
+	quest.083968CE52C8247B.quest_desc: [
+		"Diamantes no orbe dão &bcristais nióticos&r; esmeraldas dão &bespirituosos&r. Cada um abre um tier."
+	]
+	quest.083968CE52C8247B.title: "Cristais"
+	quest.087F92DA7E45C52C.quest_desc: [
+		"O &bEcrã NOC&r mostra gráficos em direto, energia, temperatura e PUE."
+	]
+	quest.087F92DA7E45C52C.title: "Centro de Operações"
+	quest.09392AE1BC2A3931.quest_desc: [
+		"O &bTerminal&r mostra tudo o que está guardado nos discos da rede. Pesquisa, tira e põe."
+		"Só funciona com núcleos de computação na rede (um servidor com o SO de computação)."
+	]
+	quest.09392AE1BC2A3931.title: "Painel Único"
+	quest.0A27A49AE4307EAF.quest_desc: [
+		"&bTúneis de Latão&r dividem os itens de uma passadeira por várias saídas."
+	]
+	quest.0A27A49AE4307EAF.title: "Dividir"
+	quest.0B05E9E7C2F953E7.quest_desc: [
+		"O &bTerminal Sem Fios&r leva a rede no bolso."
+	]
+	quest.0B05E9E7C2F953E7.title: "Sem Fios"
+	quest.0BBE7B568D7743EB.quest_desc: [
+		"A &bCarcaça de Andesito&r (madeira descascada e liga) protege eixos e faz muitas máquinas."
+	]
+	quest.0BBE7B568D7743EB.title: "Carcaça"
+	quest.0CE0E3159D47CCAC.quest_desc: [
+		"&bMelhorias&r num cano (botão direito no lado de saída) aumentam a velocidade e dão filtros."
+	]
+	quest.0CE0E3159D47CCAC.title: "Canos Mais Rápidos"
+	quest.0E5D215BB2D336EA.quest_desc: [
+		"O &bCreate&r dá força mecânica. Uma roda de água é o início."
+	]
+	quest.0E5D215BB2D336EA.title: "Rodar"
+	quest.0FABB962E26C17C7.quest_desc: [
+		"As &bEnder Cells&r partilham a mesma energia em qualquer sítio, e o &bTransmissor&r carrega o que levas contigo."
+	]
+	quest.0FABB962E26C17C7.title: "Energia Sem Fios"
+	quest.111A9B7B343CA457.quest_desc: [
+		"Duas &bRodas Trituradoras&r a rodar uma contra a outra: o minério dá mais, com extras."
+	]
+	quest.111A9B7B343CA457.title: "Triturado"
+	quest.149221361E259C6B.quest_desc: [
+		"A &bCarcaça de Latão&r é a base das máquinas de logística mais espertas."
+	]
+	quest.149221361E259C6B.title: "Carcaça de Latão"
+	quest.170C2D974AEEFCE0.quest_desc: [
+		"Os &bcabos de energia&r do Powah ligam geradores, células e o datacenter."
+	]
+	quest.170C2D974AEEFCE0.title: "Ligado"
+	quest.1770E41554DFD071.quest_desc: [
+		"Aterra na &bLua&r."
+	]
+	quest.1770E41554DFD071.title: "Um Pequeno Passo"
+	quest.17AE0484C4A14A1D.quest_desc: [
+		"Lá fora não há ar. Fato espacial completo e oxigénio."
+	]
+	quest.17AE0484C4A14A1D.title: "Fato Espacial"
+	quest.184F33C51139525D.quest_desc: [
+		"O &bDeployer&r usa itens como um jogador: monta, lixa e coloca blocos."
+	]
+	quest.184F33C51139525D.title: "Mão Robótica"
+	quest.18E6CA12B1172EAC.quest_desc: [
+		"O &bQuartzo Rosa&r é quartzo do Nether com redstone."
+	]
+	quest.18E6CA12B1172EAC.title: "Quartzo Rosa"
+	quest.197DF13E70DA0C06.quest_desc: [
+		"A &bMisturadora&r sobre uma &bbacia&r junta ingredientes: ligas, massas e, com calor, latão."
+	]
+	quest.197DF13E70DA0C06.title: "Misturar"
+	quest.1B3ED3CBC6342078.quest_desc: [
+		"Os clientes pagam em esmeraldas: junta uma reserva a sério para os meses maus."
+	]
+	quest.1B3ED3CBC6342078.title: "Tesouraria"
+	quest.1BEEFBA59E4CFEBF.quest_desc: [
+		"O &bForno de Arco&r (multibloco) transforma quartzo em silício metalúrgico."
+	]
+	quest.1BEEFBA59E4CFEBF.title: "Silício"
+	quest.1C8AFDB574ADD798.quest_desc: [
+		"Britadeira, Forno de Ligas, Prensa e Trefiladora: as máquinas base da produção."
+		"Precisam de &bCarcaças de Máquina&r (ferro + estanho) e de energia."
+	]
+	quest.1C8AFDB574ADD798.quest_subtitle: "Opcional no Uptime: as receitas simples também fazem chips"
+	quest.1C8AFDB574ADD798.title: "Oficina"
+	quest.1D6FD8F6A0632604.quest_desc: [
+		"Um foguetão de nível 1 chega à Lua."
+	]
+	quest.1D6FD8F6A0632604.title: "Descolagem"
+	quest.2024CFE5DB0F3CBD.quest_desc: [
+		"Uma falha de energia é uma falha de SLA. Guarda energia para as noites e os picos."
+	]
+	quest.2024CFE5DB0F3CBD.title: "Sem Interrupções"
+	quest.2038EEE6D641AF5C.quest_desc: [
+		"&bMelhorias de armazenamento&r multiplicam o que cabe numa gaveta."
+	]
+	quest.2038EEE6D641AF5C.title: "Gavetas Maiores"
+	quest.20635EB2A25685B7.quest_desc: [
+		"O &bPuxador de Cristal&r faz o lingote de silício e a &bSerra&r corta-o em wafers."
+	]
+	quest.20635EB2A25685B7.title: "Wafers"
+	quest.229D5DC19EF6F597.quest_desc: [
+		"O &bControlador&r junta as gavetas encostadas: mete itens nele e vão para a gaveta certa."
+	]
+	quest.229D5DC19EF6F597.title: "Parede de Gavetas"
+	quest.2311FE438B5E96DA.quest_desc: [
+		"O &bBraço Mecânico&r tira e põe itens entre depósitos, máquinas e baús à volta dele."
+	]
+	quest.2311FE438B5E96DA.title: "Uma Mãozinha"
+	quest.23E5AFD07058C80F.quest_desc: [
+		"A mochila de &bdiamante&r já leva quase um baú duplo."
+	]
+	quest.23E5AFD07058C80F.title: "Mochila de Diamante"
+	quest.24288ECF770CB671.quest_desc: [
+		"O &bMotor&r faz o contrário: gasta FE e dá rotação, onde não há água nem vapor."
+	]
+	quest.24288ECF770CB671.title: "Motor Elétrico"
+	quest.24BAE056E0CC7305.quest_desc: [
+		"Os &bpainéis de contenção&r separam o ar quente do frio. Os racks ficam mais frescos."
+	]
+	quest.24BAE056E0CC7305.title: "Corredor Quente, Corredor Frio"
+	quest.24D24FE7865354E5.quest_desc: [
+		"&bBrocas&r e &bserras&r mecânicas partem blocos à frente. Numa engenhoca que se move, escavam sozinhas."
+	]
+	quest.24D24FE7865354E5.title: "Engenhocas"
+	quest.24E76213A198AD5A.quest_desc: [
+		"O &bReator&r do Powah aguenta um datacenter grande. Precisa de urânio e arrefecimento."
+	]
+	quest.24E76213A198AD5A.title: "Reator"
+	quest.256E71924ED0AD9E.quest_desc: [
+		"A &bFibra&r liga racks, terminais e buses ao controlador. Acende quando há dados a passar."
+		"Faz-se com vidro, linha e &bcobre&r (ou cristais de prismarine, que rendem o dobro)."
+	]
+	quest.256E71924ED0AD9E.title: "Fibra"
+	quest.2598E55B2732FCD2.quest_desc: [
+		"Ventoinhas não chegam para muitos racks. &bChillers&r, &btanques de imersão&r ou uma"
+		"&btorre de arrefecimento&r levam o calor para fora."
+		"O chiller gasta água: uma &bfonte de água encostada&r enche-o sozinha (2 baldes nas pontas de um buraco 3×1 fazem uma fonte infinita)."
+	]
+	quest.2598E55B2732FCD2.title: "Sangue Frio"
+	quest.26DC8081A0856169.quest_desc: [
+		"O &bPergaminho de Regresso&r leva-te à última waystone que usaste."
+	]
+	quest.26DC8081A0856169.title: "Casa"
+	quest.2A1FD92535DFA022.quest_desc: [
+		"O &bPattern Provider&r e os &bProcessing Patterns&r deixam o autocrafting usar qualquer máquina,"
+		"também de outros mods, com fluidos à entrada e à saída."
+	]
+	quest.2A1FD92535DFA022.title: "Ensinar as Máquinas"
+	quest.2A26B509CF8C4671.quest_desc: [
+		"A &bPedra de Teletransporte&r leva-te a qualquer waystone ativada, de qualquer sítio."
+	]
+	quest.2A26B509CF8C4671.title: "Pedra de Teletransporte"
+	quest.2AC32A1BB2AF31DA.quest_desc: [
+		"A &bbase de melhoria&r faz melhorias: &bapanhar&r itens, íman, crafting, comer sozinho..."
+	]
+	quest.2AC32A1BB2AF31DA.title: "Melhorias"
+	quest.2B45DB342DAE7A2C.quest_desc: [
+		"Um contrato &bBusiness&r paga mais e exige mais uptime."
+	]
+	quest.2B45DB342DAE7A2C.title: "Classe Executiva"
+	quest.2CA00B5183186403.quest_desc: [
+		"Uma falha de energia é uma falha de SLA. Quando o carvão acaba, o gerador pára e os clientes notam."
+		"O &bBanco de Baterias&r guarda 2 M FE e alimenta a rede quando os geradores não chegam:"
+		"com um datacenter pequeno, dá mais de 10 minutos de autonomia."
+		"Liga-o ao &bcontrolador&r com um &bcabo de energia&r: através dos geradores não chega."
+		"Só carrega com o que sobra: precisa de mais geração do que a base gasta (um gerador a mais)."
+		"Sem energia, o terminal não abre: guarda algum combustível fora da rede para um apagão."
+	]
+	quest.2CA00B5183186403.title: "Sem Interrupções"
+	quest.2D6C29C1693050D0.quest_desc: [
+		"Servidores dentro de líquido dielétrico: o arrefecimento mais eficiente que há."
+	]
+	quest.2D6C29C1693050D0.title: "Mergulho"
+	quest.2DA69AD9B05D97A0.quest_desc: [
+		"A &bgaveta compactadora&r guarda lingotes, pepitas e blocos juntos e converte entre eles."
+	]
+	quest.2DA69AD9B05D97A0.title: "Compactar"
+	quest.2F582937C956176D.quest_desc: [
+		"A &bBancada da NASA&r do Ad Astra faz foguetões. Começa por juntar aço e combustível."
+		"O foguetão não se faz na mesa de crafting: monta-se na bancada (vê no JEI)."
+	]
+	quest.2F582937C956176D.title: "Ciência de Foguetões"
+	quest.2FD4ACEFE2942063.quest_desc: [
+		"&bConectores&r e &bfio de cobre&r levam o FE do New Age para longe, sem cabos no chão."
+	]
+	quest.2FD4ACEFE2942063.title: "Linhas Elétricas"
+	quest.32C6C2480F5C8B56.quest_desc: [
+		"&bEixos&r e &brodas dentadas&r levam a rotação de bloco em bloco."
+		"Uma roda dentada grande ao lado de uma pequena muda a velocidade."
+	]
+	quest.32C6C2480F5C8B56.title: "Peças em Movimento"
+	quest.343B6CA597AEA0DD.quest_desc: [
+		"A &bLiga de Andesito&r (andesito com pepitas de ferro ou zinco) é a base de quase tudo no Create."
+	]
+	quest.343B6CA597AEA0DD.title: "Liga de Andesito"
+	quest.35DB3DB9B82613B7.quest_desc: [
+		"Uma &bVentoinha&r sopra itens através de água (lava-os), lava (funde-os) ou fogo (assa-os)."
+	]
+	quest.35DB3DB9B82613B7.title: "Corrente de Ar"
+	quest.36D14FC551A7A7F7.quest_desc: [
+		"O SO &bHipervisor&r junta computação e armazenamento no mesmo servidor."
+	]
+	quest.36D14FC551A7A7F7.title: "Virtualização"
+	quest.37F903956C71876F.quest_desc: [
+		"Um foguetão de nível 2 chega a &bMarte&r."
+	]
+	quest.37F903956C71876F.title: "Planeta Vermelho"
+	quest.39ED11BDE7EFC0D3.quest_desc: [
+		"Tudo no datacenter gasta FE. O &bGerador a Combustão&r queima carvão e chega para começar."
+		"Liga-o com &bCabo de Energia&r."
+		"O cabo leva cobre e alga seca ou &blã&r."
+	]
+	quest.39ED11BDE7EFC0D3.title: "Primeira Energia"
+	quest.3B150625926B541A.quest_desc: [
+		"O contrato mais exigente e o que paga melhor. Nada pode falhar."
+	]
+	quest.3B150625926B541A.title: "Enterprise"
+	quest.3C4C8FA2BF445895.quest_desc: [
+		"O &bStorage Array&r junta discos em RAID. Um disco que morre deixa de ser um desastre."
+	]
+	quest.3C4C8FA2BF445895.title: "Redundância"
+	quest.3CFEBE3CDFBA6AB4.quest_desc: [
+		"Uma &bmochila&r leva um baú às costas. Coloca-a no chão com Shift + botão direito."
+	]
+	quest.3CFEBE3CDFBA6AB4.title: "Mochila"
+	quest.3CFF2CBFFD08136B.quest_desc: [
+		"Canos de energia levam FE dos geradores ao datacenter."
+	]
+	quest.3CFF2CBFFD08136B.title: "Canos de Energia"
+	quest.3D85CE665E11F5F3.quest_desc: [
+		"Um contrato &bBásico&r é o primeiro cliente. Mete-o na consola e mantém a rede ligada."
+		"Leva papel, uma pena e um &bsaco de tinta&r (lulas, em rios e oceanos)."
+		"Um ciclo falhado é uma falha; um ciclo limpo apaga uma falha antiga."
+	]
+	quest.3D85CE665E11F5F3.title: "Assinado"
+	quest.3F61884DBAF3684B.quest_desc: [
+		"O &bOrbe Energizante&r, com &bhastes energizantes&r viradas para ele, transforma itens com FE."
+	]
+	quest.3F61884DBAF3684B.title: "Energizar"
+	quest.43E7DFB78563428A.quest_desc: [
+		"Um servidor vazio não faz nada: precisa de &bCPU&r, &bRAM&r, &bsistema operativo&r e &bdiscos&r."
+		"Mete as peças no servidor e o servidor no rack."
+	]
+	quest.43E7DFB78563428A.title: "Bare Metal"
+	quest.44CBF777618C04B6.quest_desc: [
+		"Os &bBuses&r de importação e exportação ligam a rede a baús e máquinas."
+	]
+	quest.44CBF777618C04B6.title: "Entrada e Saída"
+	quest.44D13D28293ADB9A.quest_desc: [
+		"Com a &bpassadeira&r na mão, liga dois eixos: leva itens (e jogadores)."
+	]
+	quest.44D13D28293ADB9A.title: "Passadeira"
+	quest.46A24390F82ABD8C.quest_desc: [
+		"A &bPrensa Mecânica&r sobre um depósito ou uma passadeira faz chapas a partir de lingotes."
+		"As &bchapas de ferro&r entram nos racks do datacenter."
+	]
+	quest.46A24390F82ABD8C.title: "Chapa"
+	quest.471754B498FB0AD5.quest_desc: [
+		"Uma &bgaveta&r guarda muitos itens de um só tipo. A quest pede de carvalho; as outras madeiras fazem o mesmo."
+	]
+	quest.471754B498FB0AD5.title: "Gavetas"
+	quest.48C80D9FAB135A32.quest_desc: [
+		"O &bostrum&r de Marte abre o foguetão de nível 3."
+	]
+	quest.48C80D9FAB135A32.title: "Ostrum"
+	quest.4AC457398852A1D8.quest_desc: [
+		"O &bStock Keeper&r mantém quantidades e o &bLevel Emitter&r dá redstone quando há pouco."
+	]
+	quest.4AC457398852A1D8.title: "Just in Time"
+	quest.4C95D7FB96C09DBB.quest_desc: [
+		"Um &bRack&r leva até 8 servidores. Cada servidor precisa de energia e arrefecimento."
+	]
+	quest.4C95D7FB96C09DBB.title: "Rack de Servidores"
+	quest.4CCDA49060A81CA3.quest_desc: [
+		"Constróis um &bdatacenter a sério&r: racks, servidores, energia, calor e clientes que pagam."
+		""
+		"O modo é &bCASUAL&r: um rack quente desliga-se até arrefecer, sem perder nada."
+		""
+		"O Manual (item) e o JEI explicam cada bloco. Marca esta quest para começar."
+	]
+	quest.4CCDA49060A81CA3.title: "Bem-vindo ao Uptime"
+	quest.4CD50573E3BC722D.quest_desc: [
+		"Todas as conquistas do datacenter. Parabéns: o teu datacenter é lenda."
+	]
+	quest.4CD50573E3BC722D.title: "Uptime"
+	quest.4CE17CDFCDD65E98.quest_desc: [
+		"O &bdesh&r só existe na Lua. Faz o foguetão de nível 2."
+	]
+	quest.4CE17CDFCDD65E98.title: "Desh"
+	quest.4E7893B4D219D010.quest_desc: [
+		"O foguetão leva &baço&r e &bchapas de aço&r: o &bCompressor&r do Ad Astra faz as chapas."
+	]
+	quest.4E7893B4D219D010.title: "Aço Espacial"
+	quest.4F1F1C6B8EDA7B02.quest_desc: [
+		"Um &bCPU Extreme&r ou uma &bGPU Pro&r: o melhor silício que sabes fazer."
+	]
+	quest.4F1F1C6B8EDA7B02.title: "Topo de Gama"
+	quest.4FE559E43F5228C6.quest_desc: [
+		"99,999% de uptime: cinco minutos de falha por ano. Três contratos Enterprise ao mesmo tempo."
+	]
+	quest.4FE559E43F5228C6.title: "Cinco Noves"
+	quest.5101210367294D7B.quest_desc: [
+		"A &bMó&r mói minério e pedra devagar. Primeiro passo para mais lingotes por minério."
+	]
+	quest.5101210367294D7B.title: "Moer"
+	quest.5209D5AAB405558B.quest_desc: [
+		"Pó estraga chips. Fecha a litografia numa &bsala limpa&r com filtros HEPA."
+	]
+	quest.5209D5AAB405558B.title: "Sala Limpa"
+	quest.52ACB5700A62A107.quest_desc: [
+		"A lente &bEUV&r abre os chips topo de gama."
+	]
+	quest.52ACB5700A62A107.title: "Ultravioleta Extremo"
+	quest.53014D7DE37B5236.quest_desc: [
+		"O &bPowah&r é energia simples: o Furnator queima combustível e dá FE."
+	]
+	quest.53014D7DE37B5236.title: "Powah!"
+	quest.542F4F6916343D21.quest_desc: [
+		"&bCobre&r e &bzinco&r na misturadora, com o queimador aceso, dão latão."
+	]
+	quest.542F4F6916343D21.title: "Latão"
+	quest.54548278824F61F1.quest_desc: [
+		"O &bMecanismo de Precisão&r sai de uma linha de montagem sequencial (vê no JEI)."
+	]
+	quest.54548278824F61F1.title: "Precisão"
+	quest.547D07D2750247FB.quest_desc: [
+		"O &bDistribuidor de Oxigénio&r enche de ar uma sala fechada: a base lunar fica habitável."
+	]
+	quest.547D07D2750247FB.title: "Ar para Respirar"
+	quest.5752333354EF5504.quest_desc: [
+		"Ferro e ouro no orbe dão &bAço Energizado&r, a base dos tiers seguintes."
+	]
+	quest.5752333354EF5504.title: "Aço Energizado"
+	quest.57C471753AF6167A.quest_desc: [
+		"O &bEnergizador&r carrega itens com FE e faz &bferro sobrecarregado&r para as peças melhores do New Age."
+	]
+	quest.57C471753AF6167A.title: "Sobrecarregado"
+	quest.587F9642A042C09C.quest_desc: [
+		"A &bConsola SAN&r divide o armazenamento em LUNs e decide quem vê o quê."
+	]
+	quest.587F9642A042C09C.title: "SAN"
+	quest.58D4690DA8DF8908.quest_desc: [
+		"A &bPasta Dielétrica&r (carvão, argila e lava) isola tudo no Powah."
+	]
+	quest.58D4690DA8DF8908.title: "Dielétrico"
+	quest.59C8BBA6AC5D4AA5.quest_desc: [
+		"A &bBiblioteca de Fitas&r guarda imenso por pouco: ideal para o que quase não se usa."
+	]
+	quest.59C8BBA6AC5D4AA5.title: "Armazenamento a Frio"
+	quest.5A3C942C0ED0177A.quest_desc: [
+		"CPU básico, 16 GB de RAM, os SO de armazenamento e de computação e um disco HDD."
+		"O SO decide o que o servidor faz: &barmazenamento&r, &bcomputação&r ou &bhipervisor&r."
+		"O SO de armazenamento guarda os itens mas &bnão dá núcleos&r: o terminal e o autocrafting"
+		"precisam de pelo menos um servidor com o &bSO de computação&r."
+	]
+	quest.5A3C942C0ED0177A.title: "Peças"
+	quest.5ADBB87C7C1B6E90.quest_desc: [
+		"A &bLitografia&r grava o desenho da máscara no wafer. Daqui sai o primeiro die."
+	]
+	quest.5ADBB87C7C1B6E90.title: "Vida de Fábrica"
+	quest.5B177F2400CD6242.quest_desc: [
+		"&bBombas&r, &bcanos&r e &btanques&r movem fluidos."
+		"Água canalizada também enche o chiller do datacenter."
+	]
+	quest.5B177F2400CD6242.title: "Canalização"
+	quest.5C33EA31B83FEB3E.quest_desc: [
+		"O &bcano universal&r leva itens, fluidos e energia ao mesmo tempo."
+	]
+	quest.5C33EA31B83FEB3E.title: "Um Só Cano"
+	quest.5F6018EDDA34D1DB.quest_desc: [
+		"O &bMagmator&r queima lava em vez de carvão."
+	]
+	quest.5F6018EDDA34D1DB.title: "Calor Líquido"
+	quest.622A5B10C8538EF3.quest_desc: [
+		"O &bCloud Gateway&r deixa-te chegar à rede a partir de qualquer dimensão, com latência e custo em FE."
+		"Monta um posto avançado lunar ligado ao datacenter da Terra."
+	]
+	quest.622A5B10C8538EF3.title: "Cabeça nas Nuvens"
+	quest.622BCFB22A81C475.quest_desc: [
+		"A &bRefinaria&r transforma petróleo em &bcombustível&r de foguetão."
+	]
+	quest.622BCFB22A81C475.title: "Combustível"
+	quest.6356AC3BF0D25DC2.quest_desc: [
+		"Motores a vapor dão muito mais força: caldeira, queimador de blaze e água."
+	]
+	quest.6356AC3BF0D25DC2.title: "A Todo o Vapor"
+	quest.642CAFC271AFF41B.quest_desc: [
+		"As &bwaystones&r aparecem nas aldeias ou fazem-se. Ativa-as e viaja entre elas."
+	]
+	quest.642CAFC271AFF41B.title: "Waystone"
+	quest.6B36AC547F6E04C3.quest_desc: [
+		"O &bTubo de Eletrões&r (quartzo rosa polido e chapa de ferro) faz as máquinas mais finas do Create."
+		"No Uptime também é preciso para o &bControlador&r do datacenter."
+	]
+	quest.6B36AC547F6E04C3.title: "Válvula"
+	quest.6B8E94EBCC625B09.quest_desc: [
+		"A &bConsola de Faturação&r aceita contratos de alojamento. Os clientes pagam a cada ciclo"
+		"enquanto o SLA de uptime for cumprido. Falhas custam dinheiro."
+		"Pagam em &besmeraldas&r: procura minério de esmeralda nas &bmontanhas&r."
+	]
+	quest.6B8E94EBCC625B09.title: "Primeiros Clientes"
+	quest.7029D50056F1B829.quest_desc: [
+		"O &bGerador Térmico&r tira FE do calor por baixo dele (lava, magma) e gasta água."
+	]
+	quest.7029D50056F1B829.title: "Geotermia"
+	quest.7311006C33AC0C9E.quest_desc: [
+		"O &bControlador&r é o cérebro da rede: só pode haver um por rede."
+		"Tudo o que ligares a ele com fibra passa a fazer parte do datacenter."
+		"Leva placas de circuito (quartzo do Nether ou, com metade do rendimento, &bcobre&r) e um &bElectron Tube&r do Create:"
+		"rose quartz polida com lixa e uma iron sheet."
+	]
+	quest.7311006C33AC0C9E.title: "O Controlador"
+	quest.736CF14294A402C1.quest_desc: [
+		"Painéis solares não gastam nada, mas param à noite. Junta baterias."
+	]
+	quest.736CF14294A402C1.title: "Energia Grátis"
+	quest.7497F9D66C03773F.quest_desc: [
+		"Clientes &bburst&r têm picos de carga. Precisas de núcleos de sobra."
+	]
+	quest.7497F9D66C03773F.title: "Picos de Carga"
+	quest.7680C7F3CD0A675B.quest_desc: [
+		"Com &blixa&r na mão (botão direito), ou num Deployer, o quartzo rosa fica polido."
+	]
+	quest.7680C7F3CD0A675B.title: "Lixado"
+	quest.78257D65C424CD45.quest_desc: [
+		"&bFunis&r põem e tiram itens de passadeiras, depósitos e baús."
+	]
+	quest.78257D65C424CD45.title: "Entra e Sai"
+	quest.79269E3B3C5F4B0A.quest_desc: [
+		"O &bTestador de Chips&r separa os dies por qualidade. Os melhores dão CPUs Pro."
+	]
+	quest.79269E3B3C5F4B0A.title: "Binning"
+	quest.7AE2025D5CF5E7E7.quest_desc: [
+		"Cada metal (cobre, ferro, ouro, diamante, netherite) dá mais espaço e mais melhorias."
+	]
+	quest.7AE2025D5CF5E7E7.title: "Mochila Maior"
+	quest.7BDDB23E49A1AD00.quest_desc: [
+		"O &bCreate: New Age&r transforma rotação em FE para o datacenter."
+		"Põe os &bímanes&r num anel à volta da bobina, a &b2 blocos do eixo&r (encostados não geram); as &bescovas de carbono&r recolhem o FE."
+		"Uma roda de água dá ~16 FE/t: são precisas &b~5 rodas&r por gerador a carvão. Junta várias ou passa ao vapor."
+	]
+	quest.7BDDB23E49A1AD00.title: "Rotação em FE"
+	quest.7C06C279D086E22C.quest_desc: [
+		"Uma sala cheia de racks topo de gama."
+	]
+	quest.7C06C279D086E22C.title: "Hyperscaler"
+	quest.7F1D087E13BE94E8.quest_desc: [
+		"Servidores aquecem. Sem ventilação o rack chega a &bcrítico&r e desliga-se."
+		"Cada carga estabiliza numa temperatura: mais CPUs aquecem mais, cada ventoinha baixa-a."
+		"Põe ventoinhas e deixa espaço para o ar sair."
+	]
+	quest.7F1D087E13BE94E8.title: "Mantém-no a Funcionar"
+}

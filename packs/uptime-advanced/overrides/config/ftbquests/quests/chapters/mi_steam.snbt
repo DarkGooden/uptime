@@ -1,0 +1,231 @@
+{
+	id: "7735B8FAC00CD4DA"
+	group: "2CDB4444BF7296FD"
+	order_index: 13
+	filename: "mi_steam"
+	icon: {
+		id: "modern_industrialization:bronze_boiler"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "09EF4B7636DF1002"
+			x: -3.5d
+			y: 0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "modern_industrialization:forge_hammer"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "5E787C08AC7F3331"
+					type: "item"
+					item: {
+						id: "modern_industrialization:forge_hammer"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4322C453B6CB2155"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "26CB1992A45CFEF6"
+			x: -1.75d
+			y: 0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "modern_industrialization:bronze_ingot"
+				count: 1
+			}
+			dependencies: [
+				"09EF4B7636DF1002"
+			]
+			tasks: [
+				{
+					id: "731FF05804A3848A"
+					type: "item"
+					item: {
+						id: "modern_industrialization:bronze_ingot"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "783329FFC1925673"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "64C18F9BF387363D"
+			x: 0.0d
+			y: 0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "modern_industrialization:bronze_boiler"
+				count: 1
+			}
+			dependencies: [
+				"26CB1992A45CFEF6"
+			]
+			tasks: [
+				{
+					id: "6FCB97B74142FB8E"
+					type: "item"
+					item: {
+						id: "modern_industrialization:bronze_boiler"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2BB393D5731A4C88"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "48EC1DE5914D5733"
+			x: 1.75d
+			y: 0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "modern_industrialization:bronze_macerator"
+				count: 1
+			}
+			dependencies: [
+				"64C18F9BF387363D"
+			]
+			tasks: [
+				{
+					id: "5A9DCEF83182FA2E"
+					type: "item"
+					item: {
+						id: "modern_industrialization:bronze_macerator"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "5BB7EFBEF2640310"
+					type: "item"
+					item: {
+						id: "modern_industrialization:bronze_compressor"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "23FE3D3F843F43C0"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "3ABD6205837EAD75"
+			x: 1.75d
+			y: -0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "modern_industrialization:coke_oven"
+				count: 1
+			}
+			dependencies: [
+				"64C18F9BF387363D"
+			]
+			tasks: [
+				{
+					id: "2D51C403765D1A03"
+					type: "item"
+					item: {
+						id: "modern_industrialization:coke_oven"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "49D4FD5AF97EAD85"
+					type: "item"
+					item: {
+						id: "modern_industrialization:fire_clay_bricks"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "7E0D4E569335EE20"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "0A600549BE0CDBE0"
+			x: 3.5d
+			y: 0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "modern_industrialization:steel_ingot"
+				count: 1
+			}
+			dependencies: [
+				"48EC1DE5914D5733"
+				"3ABD6205837EAD75"
+			]
+			tasks: [
+				{
+					id: "09FD95D86B394600"
+					type: "item"
+					item: {
+						id: "modern_industrialization:steam_blast_furnace"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "41D9D217DA9AFF40"
+					type: "item"
+					item: {
+						id: "modern_industrialization:steel_ingot"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "71D9BA37B803C01D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+	]
+}

@@ -3,6 +3,7 @@
 # Datacenter dev environment in ../datacenter) in a copy of the boot test's world, completes a few quests so every state
 # shows, opens each chapter and a few quests, saves the screenshots in test/<pack>-client/screenshots and quits.
 # Usage: JAVA_HOME=<jdk21> ./preview_quests.sh <pack id> [quest ...]   (quests to open; default: welcome rack)
+#   LANG_CODE=en_us for the English book (default pt_pt)
 set -uo pipefail
 cd "$(dirname "$0")"
 PACK=$1; shift
@@ -10,61 +11,56 @@ QUESTS=${*:-welcome rack}
 DIR=$(pwd)/test/$PACK-client
 [ -d "test/$PACK/world" ] || ./test_boot.sh "$PACK" >/dev/null   # a world made by the pack's server
 python build.py "$PACK" --download "$DIR" --client >/dev/null || exit 1
-rm -f "$DIR"/mods/advanced-datacenter-*.jar "$DIR"/*.mrpack   # the dev environment loads the mod from source
-rm -rf "$DIR/saves/Preview" "$DIR/screenshots" "$DIR/config/heracles" "$DIR/logs"
-mkdir -p "$DIR/saves" "$DIR/kubejs/client_scripts"
+rm -f "$DIR"/mods/advanced-datacenter-*.jar "$DIR"/*.zip   # the dev environment loads the mod from source
+rm -rf "$DIR/saves/Preview" "$DIR/screenshots" "$DIR/config/heracles" "$DIR/config/ftbquests" "$DIR/logs" \
+  "$DIR/kubejs/assets/heracles" "$DIR/kubejs/client_scripts/heracles_client_fix.js"   # left from the Heracles book
+mkdir -p "$DIR/saves" "$DIR/kubejs/client_scripts" "$DIR/config"
 cp -r "test/$PACK/world" "$DIR/saves/Preview"
-cp -r "packs/$PACK/overrides/config/heracles" "$DIR/config/heracles"
+rm -rf "$DIR/saves/Preview/ftbquests"   # progress from the server's run
+cp -r "packs/$PACK/overrides/config/ftbquests" "$DIR/config/ftbquests"
 rm -f "$DIR/saves/Preview/session.lock"
-printf 'version:3955\npauseOnLostFocus:false\nonboardAccessibility:false\ntutorialStep:none\nguiScale:2\nnarrator:0\nsoundCategory_master:0.0\nmaxFps:60\nrenderDistance:6\n' > "$DIR/options.txt"
+printf 'version:3955\npauseOnLostFocus:false\nonboardAccessibility:false\ntutorialStep:none\nguiScale:2\nnarrator:0\nsoundCategory_master:0.0\nmaxFps:60\nrenderDistance:6\nlang:'"${LANG_CODE:-pt_pt}"'\n' > "$DIR/options.txt"
 
-CHAPTERS=$(python -c "import json,sys; print(json.dumps(open(sys.argv[1], encoding='utf-8').read().split('\n')))" "packs/$PACK/overrides/config/heracles/groups.txt")
-# first quests of each chapter done, so locked, open, claimable and done all show
-DONE=$(python -c "
+# chapters to show, and the first third of each chapter done, so locked, open, claimable and done all show (hex ids)
+read -r CHAPTERS DONE OPEN < <(python -c "
 import json, sys, quests
-done = []
-for g, _i, qs in quests.PACKS[sys.argv[1]]:
-    done += [q['id'] for q in qs[:max(1, len(qs) // 3)]]
-print(json.dumps(done))" "$PACK")
-OPEN=$(python -c "
-import json, sys, quests
-where = {q['id']: g for g, _i, qs in quests.PACKS[sys.argv[1]] for q in qs}
-print(json.dumps([[where[q], q] for q in sys.argv[2:]]))" "$PACK" $QUESTS)
+P = quests.PACKS[sys.argv[1]]
+chapters = [quests.hexid('chapter:' + c['key']) for g in P for c in g['chapters']]
+done = [quests.hexid('quest:' + q['id']) for g in P for c in g['chapters'] for q in c['quests'][:max(1, len(c['quests']) // 3)]]
+opened = [quests.hexid('quest:' + q) for q in sys.argv[2:]]
+print(json.dumps(chapters, separators=(',', ':')), json.dumps(done, separators=(',', ':')), json.dumps(opened, separators=(',', ':')))" "$PACK" $QUESTS | tr -d '\r')
 cat > "$DIR/kubejs/client_scripts/zz_preview.js" <<JS
-const GROUPS = $CHAPTERS
+const CHAPTERS = $CHAPTERS
 const DONE = $DONE
 const OPEN = $OPEN
 const MC = Java.loadClass('net.minecraft.client.Minecraft')
 const Screenshot = Java.loadClass('net.minecraft.client.Screenshot')
-const NH = Java.loadClass('earth.terrarium.heracles.common.network.NetworkHandler')
-const OpenGroup = Java.loadClass('earth.terrarium.heracles.common.network.packets.groups.OpenGroupPacket')
-const OpenQuest = Java.loadClass('earth.terrarium.heracles.common.network.packets.quests.OpenQuestPacket')
+const CQF = Java.loadClass('dev.ftb.mods.ftbquests.client.ClientQuestFile')
+const JLong = Java.loadClass('java.lang.Long')
 let t = 0
 // a world from the dedicated server asks for a backup first: load it without one
 NativeEvents.onEvent('net.neoforged.neoforge.client.event.ScreenEvent\$Init\$Post', e => {
   if (String(e.getScreen()).indexOf('BackupConfirmScreen') < 0) return
   const buttons = []
   e.getListenersList().forEach(w => { if (String(w).indexOf('Button') >= 0) buttons.push(w) })
-  buttons.forEach(b => console.info('PREVIEW button ' + b.getMessage().getString()))
   if (buttons.length > 1) buttons[1].onPress()
 })
 const shots = []
-GROUPS.forEach((g, i) => shots.push(['group', g, null, 'chapter_' + (i + 1)]))
-OPEN.forEach(([g, q]) => shots.push(['quest', g, q, 'quest_' + q]))
+CHAPTERS.forEach((c, i) => shots.push([c, 'chapter_' + (i + 1)]))
+OPEN.forEach(q => shots.push([q, 'quest_' + q]))
 ClientEvents.tick(event => {
   let mc = MC.getInstance()
   if (!mc.player) return
   t++
   if (t == 100) {
     let srv = mc.getSingleplayerServer()
-    DONE.forEach(d => srv.getCommands().performPrefixedCommand(srv.createCommandSourceStack(), 'heracles complete ' + d + ' @a'))
+    DONE.forEach(d => srv.getCommands().performPrefixedCommand(srv.createCommandSourceStack(), 'ftbquests change_progress @a complete ' + d))
   }
   let k = Math.floor((t - 200) / 60), phase = (t - 200) % 60
   if (t < 200 || k > shots.length) return
   if (k == shots.length) { if (phase == 0) { console.info('PREVIEW_DONE'); mc.stop() } return }
-  let kind = shots[k][0], g = shots[k][1], q = shots[k][2], name = shots[k][3]
-  if (phase == 0) NH.CHANNEL.sendToServer(kind == 'group' ? new OpenGroup(g) : new OpenQuest(g, q))
-  if (phase == 50) Screenshot.grab(mc.gameDirectory, name + '.png', mc.getMainRenderTarget(), m => {})
+  if (phase == 0) CQF.openBookToQuestObject(JLong.parseLong(shots[k][0], 16))
+  if (phase == 50) Screenshot.grab(mc.gameDirectory, shots[k][1] + '.png', mc.getMainRenderTarget(), m => {})
 })
 JS
 

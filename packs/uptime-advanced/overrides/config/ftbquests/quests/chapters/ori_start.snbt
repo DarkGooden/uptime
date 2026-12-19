@@ -1,0 +1,231 @@
+{
+	id: "635C55333B506375"
+	group: "359466736F402E9A"
+	order_index: 15
+	filename: "ori_start"
+	icon: {
+		id: "oritech:atomic_forge_block"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "43ED9AC73B44A4A2"
+			x: -4.375d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "oritech:basic_generator_block"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "1C5DD329F2B6ADD2"
+					type: "item"
+					item: {
+						id: "oritech:basic_generator_block"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "532F1E3B20444D05"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "78ACB1F87FD880F8"
+			x: -2.625d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "oritech:pulverizer_block"
+				count: 1
+			}
+			dependencies: [
+				"43ED9AC73B44A4A2"
+			]
+			tasks: [
+				{
+					id: "28F0C2CC183FAED4"
+					type: "item"
+					item: {
+						id: "oritech:pulverizer_block"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "48D7C748EC43BF71"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "5BD4669EFB92C003"
+			x: -0.875d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "oritech:foundry_block"
+				count: 1
+			}
+			dependencies: [
+				"78ACB1F87FD880F8"
+			]
+			tasks: [
+				{
+					id: "21E6B84291CD3086"
+					type: "item"
+					item: {
+						id: "oritech:foundry_block"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "560015F8816B13EE"
+					type: "item"
+					item: {
+						id: "oritech:electrum_ingot"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "438B2E341248BC0E"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "2910ACAF7D28936B"
+			x: 0.875d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "oritech:assembler_block"
+				count: 1
+			}
+			dependencies: [
+				"5BD4669EFB92C003"
+			]
+			tasks: [
+				{
+					id: "6CC125BF72520499"
+					type: "item"
+					item: {
+						id: "oritech:assembler_block"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "4E11CBB3EEE6E14E"
+					type: "item"
+					item: {
+						id: "oritech:processing_unit"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "6328292A5BB50997"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "51DEB26D9982FEBA"
+			x: 2.625d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "oritech:atomic_forge_block"
+				count: 1
+			}
+			dependencies: [
+				"2910ACAF7D28936B"
+			]
+			tasks: [
+				{
+					id: "73B6A4654B806CB5"
+					type: "item"
+					item: {
+						id: "oritech:atomic_forge_block"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "5F2BFB16F6C6F47C"
+					type: "item"
+					item: {
+						id: "oritech:laser_arm_block"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "738C8A0FD2C8316A"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+		}
+		{
+			id: "026A9B6F6BC71567"
+			x: 4.375d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "oritech:advanced_computing_engine"
+				count: 1
+			}
+			dependencies: [
+				"51DEB26D9982FEBA"
+				"20635EB2A25685B7"
+			]
+			tasks: [
+				{
+					id: "76C1BCCD30B2687D"
+					type: "item"
+					item: {
+						id: "oritech:advanced_computing_engine"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7E2485A4A473F88A"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,202 @@
+{
+	id: "460B6C9D4F256CF6"
+	group: "13A8F57D1AB29217"
+	order_index: 7
+	filename: "ie_power"
+	icon: {
+		id: "immersiveengineering:capacitor_lv"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "38C85B6CE732CCF2"
+			x: -2.625d
+			y: 0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "immersiveengineering:wirecoil_copper"
+				count: 1
+			}
+			dependencies: [
+				"39824077AD8740D4"
+			]
+			tasks: [
+				{
+					id: "061795DCE2210B58"
+					type: "item"
+					item: {
+						id: "immersiveengineering:wirecoil_copper"
+						count: 1
+					}
+					count: 8L
+				}
+				{
+					id: "7F6086FF8353C71A"
+					type: "item"
+					item: {
+						id: "immersiveengineering:connector_lv"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "383251C82BE8B34C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "0C44C84C56EF28C4"
+			x: -0.875d
+			y: 0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "immersiveengineering:capacitor_lv"
+				count: 1
+			}
+			dependencies: [
+				"38C85B6CE732CCF2"
+			]
+			tasks: [
+				{
+					id: "38E656C8E00132A3"
+					type: "item"
+					item: {
+						id: "immersiveengineering:capacitor_lv"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "3029E0DDFE3B4EE0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "447F4F34FAD1AFCC"
+			x: -0.875d
+			y: -0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "immersiveengineering:windmill"
+				count: 1
+			}
+			dependencies: [
+				"38C85B6CE732CCF2"
+			]
+			tasks: [
+				{
+					id: "744C7D22CA6594B5"
+					type: "item"
+					item: {
+						id: "immersiveengineering:windmill"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "393DDB8C132A5210"
+					type: "item"
+					item: {
+						id: "immersiveengineering:dynamo"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4BD38C1AE8B32B3D"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "6D8C4DAD1396158A"
+			x: 2.625d
+			y: 0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "immersiveengineering:thermoelectric_generator"
+				count: 1
+			}
+			dependencies: [
+				"447F4F34FAD1AFCC"
+				"2F3E8FA8E0FD9082"
+			]
+			tasks: [
+				{
+					id: "4BE736ED1A790E31"
+					type: "item"
+					item: {
+						id: "immersiveengineering:thermoelectric_generator"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "15140C793FA0A19C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "2F3E8FA8E0FD9082"
+			x: 0.875d
+			y: 0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "immersiveengineering:ingot_constantan"
+				count: 1
+			}
+			dependencies: [
+				"0C44C84C56EF28C4"
+			]
+			tasks: [
+				{
+					id: "1BBC48ADBA9F8B26"
+					type: "item"
+					item: {
+						id: "immersiveengineering:alloybrick"
+						count: 1
+					}
+					count: 4L
+				}
+				{
+					id: "3A027701E31011A9"
+					type: "item"
+					item: {
+						id: "immersiveengineering:ingot_constantan"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "0390A16C73406E39"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+	]
+}

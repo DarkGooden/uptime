@@ -1,0 +1,220 @@
+{
+	id: "0DC27BFA74045363"
+	group: "5BB0CD8EDA51BEA8"
+	order_index: 10
+	filename: "create_power"
+	icon: {
+		id: "create_new_age:generator_coil"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7BDDB23E49A1AD00"
+			x: -1.75d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "create_new_age:generator_coil"
+				count: 1
+			}
+			dependencies: [
+				"0E5D215BB2D336EA"
+			]
+			tasks: [
+				{
+					id: "64B499382E41C879"
+					type: "item"
+					item: {
+						id: "create_new_age:generator_coil"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "67CDB033B7722CC9"
+					type: "item"
+					item: {
+						id: "create_new_age:carbon_brushes"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "3F30C78B23340B1C"
+					type: "item"
+					item: {
+						id: "create_new_age:redstone_magnet"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1C4514BA3BCF1132"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "2FD4ACEFE2942063"
+			x: 0.0d
+			y: 0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "create_new_age:electrical_connector"
+				count: 1
+			}
+			dependencies: [
+				"7BDDB23E49A1AD00"
+			]
+			tasks: [
+				{
+					id: "13316A96340C2AF4"
+					type: "item"
+					item: {
+						id: "create_new_age:electrical_connector"
+						count: 1
+					}
+					count: 2L
+				}
+				{
+					id: "5FD53C9BA3A83CAD"
+					type: "item"
+					item: {
+						id: "create_new_age:copper_wire"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "75BAD43597B72684"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "6356AC3BF0D25DC2"
+			x: 0.0d
+			y: -0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "create:steam_engine"
+				count: 1
+			}
+			dependencies: [
+				"7BDDB23E49A1AD00"
+				"06FA3806E6FCB3E5"
+			]
+			tasks: [
+				{
+					id: "577A8A1842CD0C21"
+					type: "item"
+					item: {
+						id: "create:steam_engine"
+						count: 1
+					}
+					count: 2L
+				}
+				{
+					id: "58B0EDC638D06936"
+					type: "item"
+					item: {
+						id: "create:blaze_burner"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4A8DF275FD2B0942"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "24288ECF770CB671"
+			x: 1.75d
+			y: 0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "create_new_age:basic_motor"
+				count: 1
+			}
+			dependencies: [
+				"2FD4ACEFE2942063"
+			]
+			tasks: [
+				{
+					id: "3E06AE8EF1952ED9"
+					type: "item"
+					item: {
+						id: "create_new_age:basic_motor"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "57D11A6D7A3B392B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "57C471753AF6167A"
+			x: 1.75d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "create_new_age:basic_energiser"
+				count: 1
+			}
+			dependencies: [
+				"6356AC3BF0D25DC2"
+			]
+			tasks: [
+				{
+					id: "2D232A936DE76F39"
+					type: "item"
+					item: {
+						id: "create_new_age:basic_energiser"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "2E1D3BC3DFC65E25"
+					type: "item"
+					item: {
+						id: "create_new_age:overcharged_iron"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "212C861E3C36AF00"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+	]
+}

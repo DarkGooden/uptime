@@ -1,0 +1,300 @@
+{
+	id: "6FB51D13AE453242"
+	group: "1A8CF473CCF07CB1"
+	order_index: 1
+	filename: "startup"
+	icon: {
+		id: "datacenter:billing_console"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6B8E94EBCC625B09"
+			x: -2.625d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:billing_console"
+				count: 1
+			}
+			dependencies: [
+				"09392AE1BC2A3931"
+			]
+			tasks: [
+				{
+					id: "41C8B444EC903D5D"
+					type: "item"
+					item: {
+						id: "datacenter:billing_console"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "56886320BA03A1D5"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "3D85CE665E11F5F3"
+			x: -0.875d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:contract_basic"
+				count: 1
+			}
+			dependencies: [
+				"6B8E94EBCC625B09"
+			]
+			tasks: [
+				{
+					id: "1E5C26131F459454"
+					type: "item"
+					item: {
+						id: "datacenter:contract_basic"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5AD72E87F6487345"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 8
+					}
+				}
+			]
+		}
+		{
+			id: "3C4C8FA2BF445895"
+			x: -2.625d
+			y: -1.5d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:storage_array"
+				count: 1
+			}
+			dependencies: [
+				"09392AE1BC2A3931"
+			]
+			tasks: [
+				{
+					id: "58A81EC83227961A"
+					type: "item"
+					item: {
+						id: "datacenter:storage_array"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5568547AB3E5E421"
+					type: "item"
+					item: {
+						id: "datacenter:hdd_drive"
+						count: 2
+					}
+				}
+			]
+		}
+		{
+			id: "44CBF777618C04B6"
+			x: -0.875d
+			y: -1.5d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "datacenter:import_bus"
+				count: 1
+			}
+			dependencies: [
+				"3C4C8FA2BF445895"
+			]
+			tasks: [
+				{
+					id: "0A546E24805A34E0"
+					type: "item"
+					item: {
+						id: "datacenter:import_bus"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "7120174221978AED"
+					type: "item"
+					item: {
+						id: "datacenter:export_bus"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7373253EFBE44D18"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "4AC457398852A1D8"
+			x: 0.875d
+			y: -1.5d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "datacenter:stock_keeper"
+				count: 1
+			}
+			dependencies: [
+				"44CBF777618C04B6"
+			]
+			tasks: [
+				{
+					id: "250E78F5B9AD6A91"
+					type: "advancement"
+					advancement: "datacenter:just_in_time"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "301557879F905FD9"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "2A1FD92535DFA022"
+			x: 2.625d
+			y: -1.5d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:processing_pattern"
+				count: 1
+			}
+			dependencies: [
+				"4AC457398852A1D8"
+			]
+			tasks: [
+				{
+					id: "1E005FC0E54B1F3A"
+					type: "item"
+					item: {
+						id: "datacenter:pattern_provider"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "3DF478DC4302B275"
+					type: "item"
+					item: {
+						id: "datacenter:processing_pattern"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "3ACF876D35AA8E4B"
+					type: "item"
+					item: {
+						id: "datacenter:processing_pattern"
+						count: 4
+					}
+				}
+			]
+		}
+		{
+			id: "2B45DB342DAE7A2C"
+			x: 0.875d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:contract_business"
+				count: 1
+			}
+			dependencies: [
+				"3D85CE665E11F5F3"
+			]
+			tasks: [
+				{
+					id: "3607D13689D57C12"
+					type: "item"
+					item: {
+						id: "datacenter:contract_business"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "23CA9E0BF2C723BA"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 16
+					}
+				}
+			]
+		}
+		{
+			id: "2CA00B5183186403"
+			x: -0.875d
+			y: 1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:battery_bank"
+				count: 1
+			}
+			dependencies: [
+				"6B8E94EBCC625B09"
+			]
+			tasks: [
+				{
+					id: "25430F44CBAF53E5"
+					type: "item"
+					item: {
+						id: "datacenter:battery_bank"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "06F6AAD672B945AD"
+					type: "item"
+					item: {
+						id: "minecraft:coal"
+						count: 32
+					}
+				}
+			]
+		}
+	]
+}

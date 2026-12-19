@@ -1,0 +1,162 @@
+{
+	id: "1D0FB33861381EA3"
+	group: "2723BDF75E6A1A59"
+	order_index: 18
+	filename: "cc"
+	icon: {
+		id: "computercraft:computer_advanced"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1A0FD1C3DE6EC7A3"
+			x: -1.75d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "computercraft:computer_normal"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "415B3196683A2A3A"
+					type: "item"
+					item: {
+						id: "computercraft:computer_normal"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "57EC90E5A8B91391"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "2759308EC7C42DBB"
+			x: 0.0d
+			y: 0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "computercraft:turtle_normal"
+				count: 1
+			}
+			dependencies: [
+				"1A0FD1C3DE6EC7A3"
+			]
+			tasks: [
+				{
+					id: "27C7FA938EB70B71"
+					type: "item"
+					item: {
+						id: "computercraft:turtle_normal"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "59E2E1A2866AA76A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "45C0D2F90D59D501"
+			x: 0.0d
+			y: -0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "computercraft:wired_modem"
+				count: 1
+			}
+			dependencies: [
+				"1A0FD1C3DE6EC7A3"
+			]
+			tasks: [
+				{
+					id: "04B77673A1DE8ACA"
+					type: "item"
+					item: {
+						id: "computercraft:wired_modem"
+						count: 1
+					}
+					count: 2L
+				}
+				{
+					id: "13A1E027F239C2FE"
+					type: "item"
+					item: {
+						id: "computercraft:cable"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "7979EC30C0EA2C44"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "12CAFC84F88A7436"
+			x: 1.75d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "computercraft:computer_advanced"
+				count: 1
+			}
+			dependencies: [
+				"45C0D2F90D59D501"
+				"087F92DA7E45C52C"
+				"5A3C942C0ED0177A"
+			]
+			tasks: [
+				{
+					id: "27253838EE33C9A9"
+					type: "item"
+					item: {
+						id: "computercraft:computer_advanced"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "1D4FEA1506D52F7B"
+					type: "item"
+					item: {
+						id: "computercraft:monitor_advanced"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "34785FEAD7EC5516"
+					type: "item"
+					item: {
+						id: "computercraft:wired_modem"
+						count: 4
+					}
+				}
+			]
+		}
+	]
+}

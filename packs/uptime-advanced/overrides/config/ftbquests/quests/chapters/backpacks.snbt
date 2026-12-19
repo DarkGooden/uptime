@@ -1,0 +1,148 @@
+{
+	id: "24A973B4B673AF35"
+	group: "78721B1463D42BF6"
+	order_index: 24
+	filename: "backpacks"
+	icon: {
+		id: "sophisticatedbackpacks:backpack"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3CFEBE3CDFBA6AB4"
+			x: -1.75d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "3C1C0B6BA38387F5"
+					type: "item"
+					item: {
+						id: "sophisticatedbackpacks:backpack"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2B4CF7578EEBDAAE"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "2AC32A1BB2AF31DA"
+			x: 0.0d
+			y: 0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "sophisticatedbackpacks:pickup_upgrade"
+				count: 1
+			}
+			dependencies: [
+				"3CFEBE3CDFBA6AB4"
+			]
+			tasks: [
+				{
+					id: "369F9FBE59EE2975"
+					type: "item"
+					item: {
+						id: "sophisticatedbackpacks:upgrade_base"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "41BD5F03FF3AA2A2"
+					type: "item"
+					item: {
+						id: "sophisticatedbackpacks:pickup_upgrade"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4483D92633A6D3AC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "7AE2025D5CF5E7E7"
+			x: 0.0d
+			y: -0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "sophisticatedbackpacks:iron_backpack"
+				count: 1
+			}
+			dependencies: [
+				"3CFEBE3CDFBA6AB4"
+			]
+			tasks: [
+				{
+					id: "5C7F2C0EDC87C4F6"
+					type: "item"
+					item: {
+						id: "sophisticatedbackpacks:iron_backpack"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "15998FDE3F95BF7F"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "23E5AFD07058C80F"
+			x: 1.75d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "sophisticatedbackpacks:diamond_backpack"
+				count: 1
+			}
+			dependencies: [
+				"7AE2025D5CF5E7E7"
+			]
+			tasks: [
+				{
+					id: "31227BE0B354F622"
+					type: "item"
+					item: {
+						id: "sophisticatedbackpacks:diamond_backpack"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5EB9881EF9A0F676"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+	]
+}

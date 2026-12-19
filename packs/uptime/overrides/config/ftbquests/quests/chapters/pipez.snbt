@@ -1,0 +1,169 @@
+{
+	id: "204F4A35976C4693"
+	group: "78721B1463D42BF6"
+	order_index: 15
+	filename: "pipez"
+	icon: {
+		id: "pipez:item_pipe"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "074D955F7144D9E4"
+			x: -1.75d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "pipez:item_pipe"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "627DD95A1BE37D15"
+					type: "item"
+					item: {
+						id: "pipez:item_pipe"
+						count: 1
+					}
+					count: 8L
+				}
+				{
+					id: "5C308E58142EF127"
+					type: "item"
+					item: {
+						id: "pipez:wrench"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4B2EB835BD2A5556"
+					type: "item"
+					item: {
+						id: "pipez:item_pipe"
+						count: 8
+					}
+				}
+			]
+		}
+		{
+			id: "3CFF2CBFFD08136B"
+			x: 0.0d
+			y: 0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "pipez:energy_pipe"
+				count: 1
+			}
+			dependencies: [
+				"074D955F7144D9E4"
+			]
+			tasks: [
+				{
+					id: "073439C4E18F6B74"
+					type: "item"
+					item: {
+						id: "pipez:energy_pipe"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "4F56F4068355DA0A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "0CE0E3159D47CCAC"
+			x: 0.0d
+			y: -0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "pipez:improved_upgrade"
+				count: 1
+			}
+			dependencies: [
+				"074D955F7144D9E4"
+			]
+			tasks: [
+				{
+					id: "409DEC3780838CFC"
+					type: "item"
+					item: {
+						id: "pipez:basic_upgrade"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "2095294DEC0BD68E"
+					type: "item"
+					item: {
+						id: "pipez:improved_upgrade"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "32247006B9DFD2AE"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "5C33EA31B83FEB3E"
+			x: 1.75d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "pipez:universal_pipe"
+				count: 1
+			}
+			dependencies: [
+				"0CE0E3159D47CCAC"
+			]
+			tasks: [
+				{
+					id: "2D2ABC472154A4D7"
+					type: "item"
+					item: {
+						id: "pipez:universal_pipe"
+						count: 1
+					}
+					count: 8L
+				}
+				{
+					id: "46937C492054F876"
+					type: "item"
+					item: {
+						id: "pipez:advanced_upgrade"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "3B3E0C66D99FE90D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+	]
+}

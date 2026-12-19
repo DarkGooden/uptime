@@ -1,45 +1,28 @@
-"""Generates the Heracles quest book of each pack into packs/<id>/overrides/config/heracles.
+"""Generates the FTB Quests book of each pack into packs/<id>/overrides/config/ftbquests/quests.
 
-Quests are plain data below: shared chapters (the datacenter progression) plus a power chapter per pack. Titles and
-subtitles are translatable (kubejs/assets/uptime/lang, EN + PT, PT as fallback); Heracles has no translation for
-descriptions, so those are in Portuguese, the pack's main language, with the English (quests_en.py) in a collapsible
-block underneath.
+Quests are plain data: the datacenter's chapters below, the other mods' in quests_mods.py, the building blocks in
+quests_lib.py. Each pack is a list of groups (one per mod, in the side bar) with chapters inside. Titles, subtitles and
+descriptions go in lang/<locale>.snbt: Portuguese (pt_pt, pt_br) and English (en_us, the fallback for every other
+language); English lines not written next to the Portuguese come from quests_en.py.
+
+Ids are fixed: each object's hex id is a hash of its name in this file, so a pack update keeps players' progress.
+Positions come from layout(), from the dependencies alone.
 
 Usage: python quests.py   (build.py runs it too)
+       python quests.py --expected <pack> | --items <pack>   (for test_boot.sh)
 """
-import json, os, shutil, sys
+import hashlib, json, os, re, shutil, sys
 
 from quests_en import EN
+from quests_lib import item, adv, dim, check, give, xp, q, ch, group
+import quests_mods as mods
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 # Layout (see layout()): one column per step of the chapter, the longest chain in a straight line through the middle
-X_STEP, Y_STEP = 56, 40  # pixels between two columns, two rows
+X_STEP, Y_STEP = 1.75, 1.5  # grid units between two columns, two rows
 
-# Quest frames (Heracles' own shapes, recoloured by questbook.py): what kind of step a quest is, at a glance
-SHAPE = {"milestone": "hexagons", "machine": "gears", "main": "rounded_squares", "side": "circles"}
-
-# ---- helpers -----------------------------------------------------------------------------------------------------
-
-def item(id, n=1, consume=False):
-    return {"type": "heracles:item", "item": id, "amount": n, "collection": "CONSUME" if consume else "AUTOMATIC"}
-
-def adv(*ids):
-    return {"type": "heracles:advancement", "advancements": list(ids)}
-
-def dim(to):
-    return {"type": "heracles:changed_dimension", "to": to}
-
-def check():
-    return {"type": "heracles:check"}
-
-def give(id, n=1):
-    return ("item", id, n)
-
-def xp(levels):
-    return ("xp", levels)
-
-def q(id, pos, icon, en, pt, desc, tasks, deps=(), rewards=(), sub=None):
-    return dict(id=id, pos=pos, icon=icon, en=en, pt=pt, desc=desc, tasks=tasks, deps=list(deps), rewards=list(rewards), sub=sub)
+# Quest shapes and sizes (FTB Quests' own shapes, themed by questbook.py): what kind of step a quest is, at a glance
+SHAPE = {"milestone": ("hexagon", 1.5), "machine": ("gear", 1.25), "main": ("rsquare", 1.0), "side": ("circle", 1.0)}
 
 # ---- chapters ----------------------------------------------------------------------------------------------------
 
@@ -66,7 +49,7 @@ def server_quests(hard, pos, deps):
 def garage(hard):
     if hard:
         return garage_hard()
-    return ("1 · Garagem", "datacenter:server_rack", [
+    return ch("garage", "1 · Garagem", "1 · Garage", "datacenter:server_rack", [
         q("welcome", (0, 0), "datacenter:manual", "Welcome to Uptime", "Bem-vindo ao Uptime",
           ["Constróis um **datacenter a sério**: racks, servidores, energia, calor e clientes que pagam.",
            "",
@@ -86,14 +69,14 @@ def garage(hard):
            "Tudo o que ligares a ele com fibra passa a fazer parte do datacenter.",
            "Leva placas de circuito (quartzo do Nether ou, com metade do rendimento, **cobre**) e um **Electron Tube** do Create:",
            "rose quartz polida com lixa e uma iron sheet."],
-          [item("datacenter:controller")], ["power"], [xp(5)]),
+          [item("datacenter:controller")], ["power", "electron_tube"], [xp(5)]),
         q("fiber", (4, 2), "datacenter:fiber_cable", "Fiber", "Fibra",
           ["A **Fibra** liga racks, terminais e buses ao controlador. Acende quando há dados a passar.",
            "Faz-se com vidro, linha e **cobre** (ou cristais de prismarine, que rendem o dobro)."],
           [item("datacenter:fiber_cable", 16)], ["controller"], [give("datacenter:fiber_cable", 16)]),
         q("rack", (6, 0), "datacenter:server_rack", "Server Rack", "Rack de Servidores",
           ["Um **Rack** leva até 8 servidores. Cada servidor precisa de energia e arrefecimento."],
-          [item("datacenter:server_rack")], ["controller"], [xp(5)]),
+          [item("datacenter:server_rack")], ["controller", "press"], [xp(5)]),
         *server_quests(False, (8, 0), ["rack"]),
         q("terminal", (6, 2), "datacenter:terminal", "Single Pane of Glass", "Painel Único",
           ["O **Terminal** mostra tudo o que está guardado nos discos da rede. Pesquisa, tira e põe.",
@@ -117,7 +100,7 @@ def workshop(pos, deps, sub=None):
 
 def garage_hard():
     """REALISTIC recipes: circuit boards come out of the Chemical Reactor, so the machines come before the network."""
-    return ("1 · Garagem", "datacenter:server_rack", [
+    return ch("garage", "1 · Garagem", "1 · Garage", "datacenter:server_rack", [
         q("welcome", (0, 0), "datacenter:manual", "Welcome to Uptime", "Bem-vindo ao Uptime",
           ["Constróis um **datacenter a sério**: racks, servidores, energia, calor e clientes que pagam.",
            "",
@@ -140,8 +123,8 @@ def garage_hard():
           [item("datacenter:circuit_board", 8)], ["assembly"], [give("datacenter:copper_clad_board", 4)]),
         q("controller", (8, 2), "datacenter:controller", "The Controller", "O Controlador",
           ["O **Controlador** é o cérebro da rede: só pode haver um por rede.",
-           "No Uptime Advanced leva aço e circuitos avançados do Mekanism (capítulo 5)."],
-          [item("datacenter:controller")], ["boards", "infuser"], [xp(5)]),
+           "No Uptime Advanced leva aço (Immersive Engineering) e circuitos avançados (Mekanism)."],
+          [item("datacenter:controller")], ["boards", "steel", "circuits"], [xp(5)]),
         q("fiber", (6, 2), "datacenter:fiber_cable", "Fiber", "Fibra",
           ["A **Fibra** liga racks, terminais e buses ao controlador. Acende quando há dados a passar.",
            "Faz-se com vidro, linha e **cobre** (ou cristais de prismarine, que rendem o dobro)."],
@@ -164,7 +147,7 @@ def garage_hard():
 def startup(hard):
     k = 2 if hard else 1
     first = "parts" if hard else "terminal"  # a server with parts, in the garage or (Advanced) in the chip fab
-    return ("2 · Startup", "datacenter:billing_console", [
+    return ch("startup", "2 · Startup", "2 · Startup", "datacenter:billing_console", [
         q("billing", (0, 0), "datacenter:billing_console", "First Customers", "Primeiros Clientes",
           ["A **Consola de Faturação** aceita contratos de alojamento. Os clientes pagam a cada ciclo",
            "enquanto o SLA de uptime for cumprido. Falhas custam dinheiro" + (" e clientes." if hard else "."),
@@ -177,7 +160,7 @@ def startup(hard):
           (["", "O pagamento vai para os LUNs do autocrafting, e no Advanced tens de os mapear numa **Consola SAN**.",
             "Sem isso o cliente fica a dever: não se perde, paga tudo quando mapeares."] if hard else []),
           [item("datacenter:contract_basic")] + ([item("datacenter:san_console")] if hard else []), ["billing"],
-          [give("datacenter:datacoin", 4 // k)]),
+          [give("minecraft:emerald", 8 // k)]),
         q("array", (0, 2), "datacenter:storage_array", "Redundancy", "Redundância",
           ["O **Storage Array** junta discos em RAID. Um disco que morre deixa de ser um desastre."],
           [item("datacenter:storage_array")], [first], [give("datacenter:hdd_drive", 2)]),
@@ -192,16 +175,9 @@ def startup(hard):
            "também de outros mods, com fluidos à entrada e à saída."],
           [item("datacenter:pattern_provider"), item("datacenter:processing_pattern")], ["jit"],
           [give("datacenter:processing_pattern", 4)]),
-        q("crypto", (4, 0), "datacenter:crypto_console", "Proof of Work", "Prova de Trabalho",
-          ["Com GPUs a **Consola Cripto** mina **DataCoin**. Há halvings: quanto mais cedo, melhor.",
-           "A quota de GPU começa a **0 %**: sobe-a na consola para começar a minerar."],
-          [item("datacenter:crypto_console"), item("datacenter:gpu_basic")], ["contract"], [xp(10)]),
-        q("coin", (6, 0), "datacenter:datacoin", "First Coin", "Primeira Moeda",
-          ["Mina a primeira DataCoin. Fica como item ou como saldo da rede."],
-          [adv("datacenter:proof_of_work")], ["crypto"], [give("datacenter:wallet")]),
         q("business", (8, 0), "datacenter:contract_business", "Business Class", "Classe Executiva",
           ["Um contrato **Business** paga mais e exige mais uptime."],
-          [item("datacenter:contract_business")], ["coin"], [give("datacenter:datacoin", 8 // k)]),
+          [item("datacenter:contract_business")], ["contract"], [give("minecraft:emerald", 16 // k)]),
         q("ups", (0, 4), "datacenter:battery_bank", "No Break", "Sem Interrupções",
           ["Uma falha de energia é uma falha de SLA. Quando o carvão acaba, o gerador pára e os clientes notam.",
            "O **Banco de Baterias** guarda 2 M FE e alimenta a rede quando os geradores não chegam:",
@@ -215,7 +191,7 @@ def startup(hard):
 
 def fab(hard):
     first = [] if hard else [workshop((0, 0), [], sub="Opcional no Uptime: as receitas simples também fazem chips")]
-    return ("3 · Fábrica de Chips", "datacenter:silicon_wafer", first + [
+    return ch("fab", "3 · Fábrica de Chips", "3 · Chip Fab", "datacenter:silicon_wafer", first + [
         q("silicon", (2, 0), "datacenter:metallurgical_silicon", "Silicon", "Silício",
           ["O **Forno de Arco** (multibloco) transforma quartzo em silício metalúrgico."],
           [item("datacenter:arc_furnace_controller"), item("datacenter:metallurgical_silicon", 8)],
@@ -241,12 +217,12 @@ def fab(hard):
           [adv("datacenter:euv")], ["tester", "cleanroom"], [xp(30)]),
         q("topbin", (12, 0), "datacenter:cpu_extreme", "Top Bin", "Topo de Gama",
           ["Um **CPU Extreme** ou uma **GPU Pro**: o melhor silício que sabes fazer."],
-          [adv("datacenter:top_bin")], ["euv"], [give("datacenter:datacoin", 4 if hard else 8)]),
+          [adv("datacenter:top_bin")], ["euv"], [give("minecraft:emerald", 8 if hard else 16)]),
     ])
 
 
 def hyperscaler(hard):
-    return ("4 · Hyperscaler", "datacenter:noc_display", [
+    return ch("hyperscaler", "4 · Hyperscaler", "4 · Hyperscaler", "datacenter:noc_display", [
         q("chiller", (0, 0), "datacenter:chiller", "Cold Blooded", "Sangue Frio",
           ["Ventoinhas não chegam para muitos racks. **Chillers**, **tanques de imersão** ou uma",
            "**torre de arrefecimento** levam o calor para fora.",
@@ -270,116 +246,31 @@ def hyperscaler(hard):
         q("noc", (8, 0), "datacenter:noc_display", "Network Operations Center", "Centro de Operações",
           ["O **Ecrã NOC** mostra gráficos em direto, energia, temperatura e PUE."],
           [item("datacenter:noc_display")], ["san"], [xp(20)]),
-        q("computers", (8, 2), "computercraft:computer_advanced", "Automate the Watch", "Automatizar a Vigia",
-          ["Com **CC: Tweaked** e **Advanced Peripherals** podes escrever programas em Lua",
-           "que vigiam os racks e dão alarmes."],
-          [item("computercraft:computer_advanced"), item("computercraft:monitor_advanced", 4)], ["noc"],
-          [give("computercraft:wired_modem", 4)]),
         q("storage_contract", (10, 2), "datacenter:contract_storage", "Storage for Rent", "Armazenamento à Venda",
           ["Clientes de **armazenamento** pagam pelo espaço livre que lhes guardas."],
-          [item("datacenter:contract_storage")], ["noc"], [give("datacenter:datacoin", 4 if hard else 8)]),
+          [item("datacenter:contract_storage")], ["noc"], [give("minecraft:emerald", 8 if hard else 16)]),
         q("burst", (10, 0), "datacenter:contract_burst", "Burst", "Picos de Carga",
           ["Clientes **burst** têm picos de carga. Precisas de núcleos de sobra."],
-          [item("datacenter:contract_burst")], ["noc"], [give("datacenter:datacoin", 4 if hard else 8)]),
+          [item("datacenter:contract_burst")], ["noc"], [give("minecraft:emerald", 8 if hard else 16)]),
         q("enterprise", (12, 0), "datacenter:contract_enterprise", "Enterprise", "Enterprise",
           ["O contrato mais exigente e o que paga melhor. Nada pode falhar."],
           [item("datacenter:contract_enterprise")], ["burst", "storage_contract"],
-          [give("datacenter:datacoin", 8 if hard else 16)]),
+          [give("minecraft:emerald_block", 2 if hard else 4)]),
     ])
 
 
-def power_casual():
-    return ("5 · Energia", "powah:reactor_basic", [
-        q("wheel", (0, 0), "create:water_wheel", "Spin", "Rodar",
-          ["O **Create** dá força mecânica. Uma roda de água é o início."],
-          [item("create:water_wheel"), item("create:andesite_alloy", 16)], [], [give("create:cogwheel", 16)]),
-        q("coil", (2, 0), "create_new_age:generator_coil", "Rotation to FE", "Rotação em FE",
-          ["O **Create: New Age** transforma rotação em FE para o datacenter.",
-           "Põe os **ímanes** num anel à volta da bobina, a **2 blocos do eixo** (encostados não geram); as **escovas de carbono** recolhem o FE.",
-           "Uma roda de água dá ~16 FE/t: são precisas **~5 rodas** por gerador a carvão. Junta várias ou passa ao vapor."],
-          [item("create_new_age:generator_coil"), item("create_new_age:carbon_brushes"),
-           item("create_new_age:redstone_magnet", 4)], ["wheel"], [xp(10)]),
-        q("steam", (4, 0), "create:steam_engine", "Full Steam", "A Todo o Vapor",
-          ["Motores a vapor dão muito mais força: caldeira, queimador de blaze e água."],
-          [item("create:steam_engine", 2), item("create:blaze_burner")], ["coil"], [xp(20)]),
-        q("furnator", (0, 2), "powah:furnator_starter", "Powah!", "Powah!",
-          ["O **Powah** é energia simples: o Furnator queima combustível e dá FE."],
-          [item("powah:furnator_starter")], [], [give("powah:energy_cell_starter")]),
-        q("solar", (2, 2), "powah:solar_panel_basic", "Free Energy", "Energia Grátis",
-          ["Painéis solares não gastam nada, mas param à noite. Junta baterias."],
-          [item("powah:solar_panel_basic", 4), item("datacenter:battery_bank")], ["furnator"], [xp(10)]),
-        q("reactor", (4, 2), "powah:reactor_basic", "Reactor", "Reator",
-          ["O **Reator** do Powah aguenta um datacenter grande. Precisa de urânio e arrefecimento."],
-          [item("powah:reactor_basic", 36)], ["solar"], [give("powah:energy_cell_hardened")]),
-        q("cells", (6, 1), "powah:energy_cell_hardened", "Uninterruptible", "Sem Interrupções",
-          ["Uma falha de energia é uma falha de SLA. Guarda energia para as noites e os picos."],
-          [item("powah:energy_cell_hardened", 2)], ["reactor", "steam"], [xp(20)]),
-    ])
-
-
-def power_hard():
-    return ("5 · Energia a Sério", "mekanismgenerators:fission_reactor_casing", [
-        q("steel", (0, 0), "immersiveengineering:coke_oven", "Steel", "Aço",
-          ["Aço entra nos racks e no controlador. O **Forno de Coque** e o **Alto-Forno** do",
-           "Immersive Engineering são o caminho mais curto."],
-          [item("#c:ingots/steel", 32)], [], [give("immersiveengineering:coke", 16)]),
-        q("infuser", (2, 0), "mekanism:metallurgic_infuser", "Mekanism", "Mekanism",
-          ["O **Infusor Metalúrgico** abre o Mekanism e os circuitos de controlo."],
-          [item("mekanism:metallurgic_infuser"), item("mekanism:basic_control_circuit", 4)], ["steel"], [xp(10)]),
-        q("circuits", (4, 0), "mekanism:advanced_control_circuit", "Better Circuits", "Circuitos Melhores",
-          ["O controlador pede circuitos avançados. A Consola Cripto pede circuitos de elite."],
-          [item("mekanism:advanced_control_circuit", 4), item("mekanism:elite_control_circuit", 2)], ["infuser"],
-          [xp(20)]),
-        q("gas", (2, 2), "mekanismgenerators:gas_burning_generator", "Burn It", "Queimar",
-          ["O **Gerador a Gás** com etileno é a primeira energia a sério."],
-          [item("mekanismgenerators:gas_burning_generator", 2)], ["infuser"], [xp(20)]),
-        q("bigreactor", (4, 2), "bigreactors:basic_reactorcontroller", "Big Reactor", "Grande Reator",
-          ["O **Extreme Reactors** constrói reatores de yellorium do tamanho que quiseres."],
-          [item("bigreactors:basic_reactorcontroller"), item("bigreactors:yellorium_ingot", 16)], ["gas"],
-          [give("bigreactors:yellorium_ingot", 8)]),
-        q("turbine", (6, 2), "mekanismgenerators:turbine_casing", "Turbine", "Turbina",
-          ["Uma **Turbina Industrial** transforma vapor em muito FE."],
-          [item("mekanismgenerators:turbine_casing", 32), item("mekanismgenerators:turbine_rotor", 4)],
-          ["bigreactor"], [xp(30)]),
-        q("fission", (6, 0), "mekanismgenerators:fission_reactor_casing", "Fission", "Fissão",
-          ["O **Reator de Fissão**: imensa energia, imenso risco. Vigia a temperatura."],
-          [item("mekanismgenerators:fission_reactor_casing", 32), item("mekanismgenerators:fission_fuel_assembly", 4)],
-          ["circuits"], [xp(30)]),
-        q("cube", (8, 1), "mekanism:elite_energy_cube", "Uninterruptible", "Sem Interrupções",
-          ["Uma falha de energia é uma falha de SLA. Os cubos de energia seguram os picos."],
-          [item("mekanism:elite_energy_cube", 2)], ["fission", "turbine"], [xp(20)]),
-        q("fusion", (10, 1), "mekanismgenerators:fusion_reactor_controller", "Fusion", "Fusão",
-          ["O **Reator de Fusão**: a energia de uma estrela para o teu datacenter."],
-          [item("mekanismgenerators:fusion_reactor_controller")], ["cube"], [xp(50)]),
-    ])
-
-
-def space(hard):
-    return ("6 · Espaço", "ad_astra:tier_1_rocket", [
-        q("workbench", (0, 0), "ad_astra:nasa_workbench", "Rocket Science", "Ciência de Foguetões",
-          ["A **Bancada da NASA** do Ad Astra faz foguetões. Começa por juntar aço e combustível.",
-           "O foguetão não se faz na mesa de crafting: monta-se na bancada (vê no JEI)."],
-          [item("ad_astra:nasa_workbench"), item("ad_astra:launch_pad")], ["business"], [give("ad_astra:steel_ingot", 8)]),
-        q("suit", (0, 2), "ad_astra:space_suit", "Suit Up", "Fato Espacial",
-          ["Lá fora não há ar. Fato espacial completo e oxigénio."],
-          [item("ad_astra:space_helmet"), item("ad_astra:space_suit")], ["workbench"], [xp(10)]),
-        q("rocket", (2, 0), "ad_astra:tier_1_rocket", "Liftoff", "Descolagem",
-          ["Um foguetão de nível 1 chega à Lua."],
-          [item("ad_astra:tier_1_rocket")], ["workbench"], [xp(20)]),
-        q("moon", (4, 0), "ad_astra:desh_ingot", "One Small Step", "Um Pequeno Passo",
-          ["Aterra na **Lua**."],
-          [dim("ad_astra:moon")], ["rocket", "suit"], [xp(30)]),
+def cloud(hard):
+    """The datacenter's side of space: reach the network from the Moon (Ad Astra group)."""
+    return ch("cloud", "5 · Nuvem", "5 · Cloud", "datacenter:cloud_gateway", [
         q("cloud", (6, 0), "datacenter:cloud_gateway", "Head in the Clouds", "Cabeça nas Nuvens",
           ["O **Cloud Gateway** deixa-te chegar à rede a partir de qualquer dimensão, com latência e custo em FE.",
-           "Monta um posto avançado lunar ligado ao datacenter da Terra."],
-          [item("datacenter:cloud_gateway"), item("datacenter:cloud_terminal")], ["moon"],
+           "Monta um posto avançado lunar ligado ao datacenter da Terra."] +
+          (["No Uptime Advanced leva um núcleo de teletransporte do Mekanism."] if hard else []),
+          [item("datacenter:cloud_gateway"), item("datacenter:cloud_terminal")], ["moon"] + (["teleport"] if hard else []),
           [give("datacenter:cloud_link_card")]),
         q("wireless", (8, 0), "datacenter:wireless_terminal", "Untethered", "Sem Fios",
           ["O **Terminal Sem Fios** leva a rede no bolso."],
           [adv("datacenter:untethered")], ["cloud"], [xp(20)]),
-        q("mars", (6, 2), "ad_astra:tier_2_rocket", "Red Planet", "Planeta Vermelho",
-          ["Um foguetão de nível 2 chega a **Marte**."],
-          [dim("ad_astra:mars")], ["moon"], [xp(40)]),
     ])
 
 
@@ -388,16 +279,17 @@ def endgame(hard):
     tasks = [item("datacenter:server_rack", 16 * m), item("datacenter:cpu_extreme", 8 * m)]
     if hard:
         tasks.append(item("mekanism:pellet_antimatter"))
-    return ("7 · Fim de Jogo", "datacenter:cpu_extreme", [
+    return ch("endgame", "6 · Fim de Jogo", "6 · Endgame", "datacenter:cpu_extreme", [
         q("five_nines", (0, 0), "datacenter:contract_enterprise", "Five Nines", "Cinco Noves",
           ["99,999% de uptime: cinco minutos de falha por ano. Três contratos Enterprise ao mesmo tempo."],
-          [item("datacenter:contract_enterprise", 3)], ["enterprise"], [give("datacenter:datacoin", 16 * m)]),
-        q("treasury", (2, 0), "datacenter:wallet", "Treasury", "Tesouraria",
-          ["Junta DataCoin a sério. O mercado sobe e desce: vende na altura certa."],
-          [item("datacenter:datacoin", 64 * m)], ["five_nines"], [xp(50)]),
+          [item("datacenter:contract_enterprise", 3)], ["enterprise"], [give("minecraft:emerald_block", 4 * m)]),
+        q("treasury", (2, 0), "minecraft:emerald_block", "Treasury", "Tesouraria",
+          [("Os clientes pagam em esmeraldas: junta uma reserva a sério para os meses maus.",
+            "Customers pay in emeralds: build up a real reserve for the bad months.")],
+          [item("minecraft:emerald_block", 32 * m)], ["five_nines"], [xp(50)]),
         q("hyperscale", (4, 0), "datacenter:server_rack", "Hyperscaler", "Hyperscaler",
           ["Uma sala cheia de racks topo de gama" + (" e antimatéria a sobrar." if hard else ".")],
-          tasks, ["treasury"], [xp(100)]),
+          tasks, ["treasury"] + (["antimatter"] if hard else []), [xp(100)]),
         q("legend", (6, 0), "datacenter:noc_display", "Uptime", "Uptime",
           ["Todas as conquistas do datacenter. Parabéns: o teu datacenter é lenda."],
           [adv("datacenter:top_bin", "datacenter:untethered", "datacenter:recipe_book", "datacenter:cold_storage",
@@ -407,34 +299,92 @@ def endgame(hard):
 
 
 PACKS = {
-    "uptime": [garage(False), startup(False), fab(False), hyperscaler(False), power_casual(), space(False),
-               endgame(False)],
-    "uptime-advanced": [garage(True), startup(True), fab(True), hyperscaler(True), power_hard(), space(True),
-                        endgame(True)],
+    "uptime": [
+        group("datacenter", "Advanced Datacenter", "Advanced Datacenter", "datacenter:server_rack",
+              [garage(False), startup(False), fab(False), hyperscaler(False), cloud(False), endgame(False)]),
+        mods.create(), mods.powah(), mods.space(), mods.logistics(False),
+    ],
+    "uptime-advanced": [
+        group("datacenter", "Advanced Datacenter", "Advanced Datacenter", "datacenter:server_rack",
+              [garage(True), startup(True), fab(True), hyperscaler(True), cloud(True), endgame(True)]),
+        mods.immersive(), mods.mekanism(), mods.modern(), mods.oritech(), mods.reactors(), mods.computers(True),
+        mods.space(), mods.logistics(True),
+    ],
 }
 
 # ---- writer ------------------------------------------------------------------------------------------------------
 
-def text(key, fallback):
-    return json.dumps({"translate": key, "fallback": fallback}, ensure_ascii=False)
+def hexid(name):
+    """A stable FTB Quests id (16 hex digits, positive, never 0) for an object of this file."""
+    n = int(hashlib.sha1(name.encode()).hexdigest()[:16], 16) & 0x7FFFFFFFFFFFFFFF
+    return f"{n or 1:016X}"
 
-def reward_json(r):
-    if r[0] == "item":
-        return {"type": "heracles:item", "item": {"id": r[1], "count": r[2]}}
-    return {"type": "heracles:xp", "xptype": "LEVEL", "amount": r[1]}
+def snbt(v, ind=0):
+    """FTB Quests' SNBT: tabs, one key per line, doubles as 1.5d, longs as 8L."""
+    t = "\t" * ind
+    if isinstance(v, dict):
+        if not v:
+            return "{ }"
+        return "{\n" + "".join(f"{t}\t{k}: {snbt(x, ind + 1)}\n" for k, x in v.items()) + t + "}"
+    if isinstance(v, list):
+        if not v:
+            return "[ ]"
+        if all(not isinstance(x, (dict, list)) for x in v):
+            return "[" + ", ".join(snbt(x) for x in v) + "]" if len(v) < 4 and all(not isinstance(x, str) for x in v) \
+                else "[\n" + "".join(f"{t}\t{snbt(x, ind + 1)}\n" for x in v) + t + "]"
+        return "[\n" + "".join(f"{t}\t{snbt(x, ind + 1)}\n" for x in v) + t + "]"
+    if isinstance(v, bool):
+        return "true" if v else "false"
+    if isinstance(v, Long):
+        return f"{int(v)}L"
+    if isinstance(v, int):
+        return str(v)
+    if isinstance(v, float):
+        return f"{v}d"
+    return json.dumps(v, ensure_ascii=False)
 
-def english(line):
-    if not line:
-        return line
-    assert line in EN, f"quests_en.py has no English for: {line}"
-    return EN[line]
+class Long(int):
+    pass
 
-def description(lines):
-    """Portuguese, then the English in a <details> block (blank lines around the markdown so it is still parsed)."""
-    return lines + ["", "<details><summary>English</summary>", ""] + [english(l) for l in lines] + ["", "</details>"]
+def fmt(line):
+    """quests_lib's **highlight** in FTB colour codes (&b aqua, &r reset); & on its own is escaped."""
+    line = line.replace("&", "\\&")
+    return re.sub(r"\*\*(.+?)\*\*", r"&b\1&r", line)
+
+def lines(desc):
+    """(pt, en) lines of a description, the English of a plain Portuguese line from quests_en.py."""
+    out = []
+    for l in desc:
+        if isinstance(l, tuple):
+            out.append(l)
+        elif not l:
+            out.append(("", ""))
+        else:
+            assert l in EN, f"quests_en.py has no English for: {l}"
+            out.append((l, EN[l]))
+    return out
+
+def tasks_of(qd):
+    """quests_lib tasks as FTB Quests tasks: an advancement task per advancement."""
+    out = []
+    for t in qd["tasks"]:
+        if t["type"] == "advancement":
+            out += [{"type": "advancement", "advancement": a, "criterion": ""} for a in t["advancements"]]
+        elif t["type"] == "item":
+            x = {"type": "item", "item": {"id": t["item"], "count": 1}, "count": Long(t["count"])}
+            if t["consume"]:
+                x["consume_items"] = True
+            out.append(x)
+        else:
+            out.append(dict(t))
+    return out
+
+def rewards_of(qd):
+    return [{"type": "item", "item": {"id": r[1], "count": r[2]}} if r[0] == "item" else
+            {"type": "xp_levels", "xp_levels": r[1]} for r in qd["rewards"]]
 
 def layout(quests):
-    """Positions and kinds for one chapter, from the dependencies alone (the hand-set pos only breaks ties).
+    """Grid positions and kinds for one chapter, from the dependencies alone (the hand-set pos only breaks ties).
 
     Column = 1 + the deepest dependency inside the chapter. The longest chain runs straight along y = 0; every other
     quest takes the free row nearest the average of its parents, so branches fan out above and below the main line.
@@ -449,7 +399,6 @@ def layout(quests):
         return col[i]
     for i in ids:
         column(i)
-    # longest chain (ties: the one ending at the quest listed last, the chapter's goal)
     best = {}
     def chain(i):
         if i not in best:
@@ -457,107 +406,134 @@ def layout(quests):
         return best[i]
     main = max((chain(i) for i in ids), key=lambda c: (len(c), ids.index(c[-1])))
     order = {qd["id"]: (qd["pos"][1], qd["pos"][0]) for qd in quests}
-    y = {}
+    row = {}
     for c in range(max(col.values()) + 1):
         layer = sorted((i for i in ids if col[i] == c), key=lambda i: order[i])
         taken = set()
         for i in layer:
             if i in main:
-                y[i] = 0
+                row[i] = 0
                 taken.add(0)
         for i in layer:
             if i in main:
                 continue
-            want = sum(y[d] for d in deps[i]) / len(deps[i]) if deps[i] else 0
+            want = sum(row[d] for d in deps[i]) / len(deps[i]) if deps[i] else 0
             # a branch that feeds the main line goes above it, any other branch on the emptier side (below on a tie),
             # so lines into the main line and lines out of it do not cross
             if any(i in deps[o] for o in main):
                 up = True
             else:
-                placed = [v for v in y.values() if v]
+                placed = [v for v in row.values() if v]
                 up = sum(v < 0 for v in placed) < sum(v > 0 for v in placed)
             slot = min((r for r in range(-8, 9) if r not in taken and (r != 0 or 0 not in taken and not deps[i])),
-                       key=lambda r: (abs(r * Y_STEP - want), (r > 0) if up else (r < 0)))
-            y[i] = slot * Y_STEP
+                       key=lambda r: (abs(r - want), (r > 0) if up else (r < 0)))
+            row[i] = slot
             taken.add(slot)
     kinds = {}
     for qd in quests:
         i = qd["id"]
         if i in (main[0], main[-1]):
             kinds[i] = "milestone"
-        elif any(t.get("item", "").endswith("_controller") for t in qd["tasks"]):
+        elif any(t.get("item", "").endswith("_controller") or t.get("item", "").endswith("controller")
+                 for t in qd["tasks"] if t["type"] == "item"):
             kinds[i] = "machine"
         else:
             kinds[i] = "main" if i in main else "side"
-    # Heracles 2.0.3 opens a chapter scrolled by (max - min) / 2 + 100 on each axis (its OffsetBounds.center has the sign
-    # wrong; it should be -(max + min) / 2), so the chapter's far corner sits at (0, 0) and the middle lands in the middle
-    w, top, bottom = max(col.values()) * X_STEP, min(y.values()), max(y.values())
-    return {i: (col[i] * X_STEP - w - 100, y[i] - bottom - 100) for i in ids}, kinds
+    # centred on (0, 0): FTB Quests opens a chapter at its middle
+    w, top, bottom = max(col.values()), min(row.values()), max(row.values())
+    return {i: (round((col[i] - w / 2) * X_STEP, 3), round((row[i] - (top + bottom) / 2) * Y_STEP, 3)) for i in ids}, kinds
+
+
+def all_quests(pack_id):
+    return [qd for g in PACKS[pack_id] for c in g["chapters"] for qd in c["quests"]]
 
 
 def write(pack_id):
-    out = os.path.join(HERE, "packs", pack_id, "overrides", "config", "heracles")
+    out = os.path.join(HERE, "packs", pack_id, "overrides", "config", "ftbquests", "quests")
     shutil.rmtree(out, ignore_errors=True)
-    en, pt, groups, seen = {}, {}, [], set()
-    for group, _icon, quests in PACKS[pack_id]:
-        groups.append(group)
-        # One flat folder: a quest that moves to another chapter keeps its file, so a pack update
-        # (which only adds and overwrites files) never leaves a stale copy with the same id behind
-        folder = os.path.join(out, "quests")
-        os.makedirs(folder, exist_ok=True)
-        pos, kinds = layout(quests)
-        for qd in quests:
-            assert qd["id"] not in seen, qd["id"]
-            seen.add(qd["id"])
-            key = f"quest.uptime.{qd['id']}"
-            en[key], pt[key] = qd["en"], qd["pt"]
-            display = {"icon": {"type": "heracles:item", "item": {"id": qd["icon"], "count": 1}} if not qd["icon"].startswith("#")
-                       else {"type": "heracles:item", "item": qd["icon"]},
-                       "icon_background": f"heracles:textures/gui/quest_backgrounds/{SHAPE[kinds[qd['id']]]}.png",
-                       "title": text(key, qd["pt"]), "description": description(qd["desc"]),
-                       "groups": {group: {"position": list(pos[qd["id"]])}}}
-            if qd["sub"]:
-                en[key + ".sub"], pt[key + ".sub"] = english(qd["sub"]), qd["sub"]
-                display["subtitle"] = text(key + ".sub", qd["sub"])
-            quest = {"display": display,
-                     # the whole chapter shows from the start, locked quests greyed out, so you see where it leads
-                     "settings": {"hidden": "DEPENDENCIES_VISIBLE", "unlockNotification": True},
-                     "dependencies": qd["deps"],
-                     "tasks": {f"t{i}": t for i, t in enumerate(qd["tasks"])},
-                     "rewards": {f"r{i}": reward_json(r) for i, r in enumerate(qd["rewards"])}}
-            with open(os.path.join(folder, qd["id"] + ".json"), "w", encoding="utf-8", newline="\n") as f:
-                json.dump(quest, f, ensure_ascii=False, indent=2)
-    for _g, _i, quests in PACKS[pack_id]:  # a quest may depend on one in a later chapter
-        for qd in quests:
-            for d in qd["deps"]:
-                assert d in seen, f"{qd['id']} depends on unknown {d}"
-    with open(os.path.join(out, "groups.txt"), "w", encoding="utf-8", newline="\n") as f:
-        f.write("\n".join(groups))
-    lang = os.path.join(HERE, "packs", pack_id, "overrides", "kubejs", "assets", "uptime", "lang")
-    os.makedirs(lang, exist_ok=True)
-    for name, data in (("en_us", en), ("pt_pt", pt), ("pt_br", pt)):
-        with open(os.path.join(lang, name + ".json"), "w", encoding="utf-8", newline="\n") as f:
-            json.dump(data, f, ensure_ascii=False, indent=1, sort_keys=True)
-    print(f"{pack_id}: {len(seen)} quests in {len(groups)} chapters")
+    os.makedirs(os.path.join(out, "chapters"))
+    os.makedirs(os.path.join(out, "lang"))
+    shutil.rmtree(os.path.join(HERE, "packs", pack_id, "overrides", "config", "heracles"), ignore_errors=True)
+    ids = {qd["id"]: hexid(f"quest:{qd['id']}") for qd in all_quests(pack_id)}
+    assert len(ids) == len(all_quests(pack_id)), "two quests with the same id"
+    en, pt = {}, {}
+    def tr(kind, oid, key, p, e):
+        k = f"{kind}.{oid}.{key}"
+        pt[k], en[k] = p, e
+    file_id = "0000000000000001"
+    tr("file", file_id, "title", "Uptime", "Uptime")
+    groups, order = [], 0
+    for g in PACKS[pack_id]:
+        gid = hexid(f"group:{g['key']}")
+        groups.append({"id": gid})
+        tr("chapter_group", gid, "title", g["pt"], g["en"])
+        for c in g["chapters"]:
+            cid = hexid(f"chapter:{c['key']}")
+            tr("chapter", cid, "title", c["pt"], c["en"])
+            if c["sub"]:
+                pt[f"chapter.{cid}.chapter_subtitle"], en[f"chapter.{cid}.chapter_subtitle"] = [c["sub"][0]], [c["sub"][1]]
+            pos, kinds = layout(c["quests"])
+            quests = []
+            for qd in c["quests"]:
+                for d in qd["deps"]:
+                    assert d in ids, f"{qd['id']} depends on unknown {d}"
+                qid = ids[qd["id"]]
+                shape, size = SHAPE[kinds[qd["id"]]]
+                quest = {"id": qid, "x": float(pos[qd["id"]][0]), "y": float(pos[qd["id"]][1]), "shape": shape,
+                         "size": float(size), "icon": {"id": qd["icon"], "count": 1}}
+                if qd["deps"]:
+                    quest["dependencies"] = [ids[d] for d in qd["deps"]]
+                quest["tasks"] = [{"id": hexid(f"task:{qd['id']}:{n}"), **t} for n, t in enumerate(tasks_of(qd))]
+                if qd["rewards"]:
+                    quest["rewards"] = [{"id": hexid(f"reward:{qd['id']}:{n}"), **r} for n, r in enumerate(rewards_of(qd))]
+                quests.append(quest)
+                tr("quest", qid, "title", qd["pt"], qd["en"])
+                if qd["sub"]:
+                    tr("quest", qid, "quest_subtitle", qd["sub"], EN[qd["sub"]] if qd["sub"] in EN else qd["sub"])
+                desc = lines(qd["desc"])
+                pt[f"quest.{qid}.quest_desc"] = [fmt(p) for p, _ in desc]
+                en[f"quest.{qid}.quest_desc"] = [fmt(e) for _, e in desc]
+            chapter = {"id": cid, "group": gid, "order_index": order, "filename": c["key"],
+                       "icon": {"id": c["icon"], "count": 1}, "default_quest_shape": "", "quest_links": [],
+                       "quests": quests}
+            order += 1
+            with open(os.path.join(out, "chapters", c["key"] + ".snbt"), "w", encoding="utf-8", newline="\n") as f:
+                f.write(snbt(chapter) + "\n")
+    with open(os.path.join(out, "chapter_groups.snbt"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(snbt({"chapter_groups": groups}) + "\n")
+    data = {"version": 13, "id": file_id, "default_reward_team": False, "default_consume_items": False,
+            "default_autoclaim_rewards": "disabled", "default_quest_shape": "circle", "default_quest_disable_jei": False,
+            "emergency_items_cooldown": 300, "drop_loot_crates": False, "disable_gui": False, "grid_scale": 0.5,
+            "pause_game": False, "lock_message": "", "progression_mode": "linear", "detection_delay": 20,
+            "show_lock_icons": True, "drop_book_on_death": False, "fallback_locale": "en_us",
+            "icon": {"id": "datacenter:server_rack", "count": 1}}
+    with open(os.path.join(out, "data.snbt"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(snbt(data) + "\n")
+    for name, table in (("en_us", en), ("pt_pt", pt), ("pt_br", pt)):
+        with open(os.path.join(out, "lang", name + ".snbt"), "w", encoding="utf-8", newline="\n") as f:
+            f.write(snbt(dict(sorted(table.items()))) + "\n")
+    n_ch = sum(len(g["chapters"]) for g in PACKS[pack_id])
+    print(f"{pack_id}: {len(ids)} quests in {n_ch} chapters, {len(groups)} groups")
 
 
 def items_used(pack_id):
     """Every item id the pack's quests use (tasks, rewards, icons), for a check against the registry."""
-    ids = set()
-    for _g, icon, quests in PACKS[pack_id]:
-        ids.add(icon)
-        for qd in quests:
-            ids.add(qd["icon"])
-            ids.update(t["item"] for t in qd["tasks"] if t["type"] == "heracles:item" and not t["item"].startswith("#"))
-            ids.update(r[1] for r in qd["rewards"] if r[0] == "item")
-    return sorted(i for i in ids if not i.startswith("#"))
+    found = set()
+    for g in PACKS[pack_id]:
+        found.add(g["icon"])
+        for c in g["chapters"]:
+            found.add(c["icon"])
+            for qd in c["quests"]:
+                found.add(qd["icon"])
+                found.update(t["item"] for t in qd["tasks"] if t["type"] == "item")
+                found.update(r[1] for r in qd["rewards"] if r[0] == "item")
+    return sorted(found)
 
 
 def expected(pack_id):
-    """One line per quest, as test_boot.sh's quest check prints what Heracles loaded: Heracles drops a task or reward it
-    cannot read without an error, so the boot test compares counts."""
-    return sorted(f"{qd['id']} tasks={len(qd['tasks'])} rewards={len(qd['rewards'])} deps={len(qd['deps'])}"
-                  for _g, _i, quests in PACKS[pack_id] for qd in quests)
+    """One line per quest, as test_boot.sh's quest check prints what FTB Quests loaded (hex id, counts)."""
+    return sorted(f"{hexid('quest:' + qd['id'])} tasks={len(tasks_of(qd))} rewards={len(qd['rewards'])} deps={len(qd['deps'])}"
+                  for qd in all_quests(pack_id))
 
 
 if __name__ == "__main__":

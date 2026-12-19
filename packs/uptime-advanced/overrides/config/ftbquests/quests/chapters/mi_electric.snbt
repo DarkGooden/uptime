@@ -1,0 +1,193 @@
+{
+	id: "3F76245506FC8E76"
+	group: "2CDB4444BF7296FD"
+	order_index: 14
+	filename: "mi_electric"
+	icon: {
+		id: "modern_industrialization:assembler"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6B02F1926E737FF1"
+			x: -2.625d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "modern_industrialization:analog_circuit"
+				count: 1
+			}
+			dependencies: [
+				"0A600549BE0CDBE0"
+			]
+			tasks: [
+				{
+					id: "30A32282E35EB78D"
+					type: "item"
+					item: {
+						id: "modern_industrialization:analog_circuit"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "020C321FA3FE6EEF"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "28CDDDF41046DBD3"
+			x: -0.875d
+			y: 0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "modern_industrialization:lv_steam_turbine"
+				count: 1
+			}
+			dependencies: [
+				"6B02F1926E737FF1"
+			]
+			tasks: [
+				{
+					id: "5A069A31A325C190"
+					type: "item"
+					item: {
+						id: "modern_industrialization:lv_steam_turbine"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "71E7744170CF691A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "744DCCFC40160583"
+			x: -0.875d
+			y: -0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "modern_industrialization:electric_blast_furnace"
+				count: 1
+			}
+			dependencies: [
+				"6B02F1926E737FF1"
+			]
+			tasks: [
+				{
+					id: "47545B0724F6E574"
+					type: "item"
+					item: {
+						id: "modern_industrialization:electric_blast_furnace"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "13D76F5A7DCACDBE"
+					type: "item"
+					item: {
+						id: "modern_industrialization:cupronickel_coil"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "5422636D9276BEA6"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "2B4270F6F4061F8F"
+			x: 0.875d
+			y: -0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "modern_industrialization:assembler"
+				count: 1
+			}
+			dependencies: [
+				"744DCCFC40160583"
+			]
+			tasks: [
+				{
+					id: "081BE37877D26EF9"
+					type: "item"
+					item: {
+						id: "modern_industrialization:assembler"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "4D82E70EA04A7934"
+					type: "item"
+					item: {
+						id: "modern_industrialization:electronic_circuit"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "099BD5FF992FD175"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "4D23F40EEE4AEABA"
+			x: 2.625d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "modern_industrialization:processing_unit"
+				count: 1
+			}
+			dependencies: [
+				"2B4270F6F4061F8F"
+				"79269E3B3C5F4B0A"
+			]
+			tasks: [
+				{
+					id: "2A015FB18A3FD0D8"
+					type: "item"
+					item: {
+						id: "modern_industrialization:processing_unit"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7CD70063FF91EEF5"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,208 @@
+{
+	id: "007E8A83DF34AC3E"
+	group: "5AE310D5B2FB2E69"
+	order_index: 9
+	filename: "mek_start"
+	icon: {
+		id: "mekanism:metallurgic_infuser"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "046FA3E4948EBEC0"
+			x: -1.75d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "mekanism:ingot_osmium"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "4E0DFFF84473DBD5"
+					type: "item"
+					item: {
+						id: "mekanism:ingot_osmium"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "360A79D50D9AC233"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "4353B5470EE8F298"
+			x: 0.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "mekanism:metallurgic_infuser"
+				count: 1
+			}
+			dependencies: [
+				"046FA3E4948EBEC0"
+				"085716E91923B183"
+			]
+			tasks: [
+				{
+					id: "51E9ECC3DF910AE4"
+					type: "item"
+					item: {
+						id: "mekanism:metallurgic_infuser"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "46912E9FC2F2C04C"
+					type: "item"
+					item: {
+						id: "mekanism:basic_control_circuit"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "76B5021F5A2294A8"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "42675C9BB372D117"
+			x: 1.75d
+			y: -1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "mekanism:steel_casing"
+				count: 1
+			}
+			dependencies: [
+				"4353B5470EE8F298"
+			]
+			tasks: [
+				{
+					id: "72A48DA5AAC692D1"
+					type: "item"
+					item: {
+						id: "mekanism:steel_casing"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "2F4C4D8F88AFA133"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "62F3011C8E378DE3"
+			x: 1.75d
+			y: 1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "mekanism:advanced_control_circuit"
+				count: 1
+			}
+			dependencies: [
+				"4353B5470EE8F298"
+			]
+			tasks: [
+				{
+					id: "666D9B0F957A013B"
+					type: "item"
+					item: {
+						id: "mekanism:advanced_control_circuit"
+						count: 1
+					}
+					count: 4L
+				}
+				{
+					id: "18311DBEE46E94C5"
+					type: "item"
+					item: {
+						id: "mekanism:elite_control_circuit"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "7BCC308680F22ACF"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "61B8AC12A7664667"
+			x: 1.75d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "mekanism:basic_universal_cable"
+				count: 1
+			}
+			dependencies: [
+				"4353B5470EE8F298"
+			]
+			tasks: [
+				{
+					id: "17699D136EBAE781"
+					type: "item"
+					item: {
+						id: "mekanism:basic_universal_cable"
+						count: 1
+					}
+					count: 8L
+				}
+				{
+					id: "76E949B760A8A9DB"
+					type: "item"
+					item: {
+						id: "mekanism:basic_logistical_transporter"
+						count: 1
+					}
+					count: 8L
+				}
+				{
+					id: "20D163CE5A56108B"
+					type: "item"
+					item: {
+						id: "mekanism:basic_mechanical_pipe"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "580085B1388249AF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+	]
+}

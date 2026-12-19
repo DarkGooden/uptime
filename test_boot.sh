@@ -8,25 +8,26 @@ cd "$(dirname "$0")"
 PACK=$1
 PLAYTEST=${2:-}
 DIR=$(pwd)/test/$PACK
-rm -rf "$DIR/config/heracles"   # quests come only from the pack
+rm -rf "$DIR/config/heracles" "$DIR/config/ftbquests"   # quests come only from the pack
 python build.py "$PACK" --download "$DIR" >/dev/null || exit 1
 rm -f "$DIR"/mods/advanced-datacenter-*.jar   # the dev environment loads the mod from source
 rm -rf "$DIR/world" "$DIR/logs"
-# Heracles drops a task or reward it cannot read without an error: log what it loaded, compared below with quests.py
+# log what FTB Quests loaded (tasks, rewards, dependencies, an English title), compared below with quests.py
 mkdir -p "$DIR/kubejs/server_scripts"
 { printf 'const QUEST_ITEMS = %s\n' "$(python quests.py --items "$PACK" | tr -d '\r')"; cat <<'JS'
 ServerEvents.loaded(event => {
-  // Heracles turns an unknown reward item into air and an unknown icon into a map, silently
   const ITEMS = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM
   const RL = Java.loadClass('net.minecraft.resources.ResourceLocation')
   QUEST_ITEMS.forEach(id => { if (!ITEMS.containsKey(RL.parse(id))) console.warn(`QUESTITEM missing ${id}`) })
-  const QH = Java.loadClass('earth.terrarium.heracles.common.handlers.quests.QuestHandler')
-  const it = QH.quests().entrySet().iterator()
-  while (it.hasNext()) {
-    let e = it.next()
-    let q = e.getValue()
-    console.info(`QUESTCHECK ${e.getKey()} tasks=${q.tasks().size()} rewards=${q.rewards().size()} deps=${q.dependencies().size()}`)
-  }
+  event.server.scheduleInTicks(40, () => {
+    const SQF = Java.loadClass('dev.ftb.mods.ftbquests.quest.ServerQuestFile')
+    let file = SQF.INSTANCE
+    console.info(`QUESTFILE chapters=${file.getAllChapters().size()} groups=${file.getChapterGroups().size()}`)
+    file.forAllQuests(q => {
+      console.info(`QUESTCHECK ${q.getCodeString()} tasks=${q.getTasks().size()} rewards=${q.getRewards().size()} deps=${q.streamDependencies().count()}`)
+      console.info(`QUESTTITLE ${q.getCodeString()} ${q.getTitle().getString()}`)
+    })
+  })
 })
 JS
 } > "$DIR/kubejs/server_scripts/zz_questcheck.js"
@@ -66,6 +67,9 @@ else
   echo "QUESTS DIFFER (expected < > loaded):"; head -20 "$DIR/quests.diff"
 fi
 grep -hoE "QUESTITEM .*" "$DIR"/logs/kubejs/server.log 2>/dev/null || echo "QUEST ITEMS OK: every item id exists"
+grep -hoE "QUESTFILE .*" "$DIR"/logs/kubejs/server.log 2>/dev/null
+grep -hoE "QUESTTITLE .*" "$DIR"/logs/kubejs/server.log 2>/dev/null | head -3
+echo "--- ftbquests"; grep -iE "ftbquests|FTB Quests" "$LOG" | grep -iE "error|warn|fail|invalid|unknown" | cut -c1-260 | head -15
 echo "--- kubejs"; grep -hE "ERROR|WARN|\[Uptime" "$DIR"/logs/kubejs/server.log 2>/dev/null | cut -c1-260 | head -20
 if [ "$PLAYTEST" = "--playtest" ]; then
   echo "--- playtest"; grep -hoE "PLAYTEST .*" "$DIR"/logs/kubejs/server.log; grep -hE "Sprint completed" "$LOG" | sed 's/^.*\]: //'

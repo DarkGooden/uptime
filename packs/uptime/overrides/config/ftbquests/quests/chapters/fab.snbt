@@ -1,0 +1,346 @@
+{
+	id: "09EA1A16294D0BFB"
+	group: "1A8CF473CCF07CB1"
+	order_index: 2
+	filename: "fab"
+	icon: {
+		id: "datacenter:silicon_wafer"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1C8AFDB574ADD798"
+			x: -5.25d
+			y: 0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:crusher"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "000BCA51D249D201"
+					type: "item"
+					item: {
+						id: "datacenter:crusher"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "4B4E8263FBEFF5F2"
+					type: "item"
+					item: {
+						id: "datacenter:alloy_furnace"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "2BC865C1C242FB98"
+					type: "item"
+					item: {
+						id: "datacenter:metal_press"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "22535C13AED61A75"
+					type: "item"
+					item: {
+						id: "datacenter:wiremill"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "6E358DEF9E3CC403"
+					type: "item"
+					item: {
+						id: "datacenter:copper_plate"
+						count: 16
+					}
+				}
+			]
+		}
+		{
+			id: "1BEEFBA59E4CFEBF"
+			x: -3.5d
+			y: 0.75d
+			shape: "gear"
+			size: 1.25d
+			icon: {
+				id: "datacenter:metallurgical_silicon"
+				count: 1
+			}
+			dependencies: [
+				"1C8AFDB574ADD798"
+			]
+			tasks: [
+				{
+					id: "142D6098568F5107"
+					type: "item"
+					item: {
+						id: "datacenter:arc_furnace_controller"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "1610BA39B1D45322"
+					type: "item"
+					item: {
+						id: "datacenter:metallurgical_silicon"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "7601285AA6D453C1"
+					type: "item"
+					item: {
+						id: "datacenter:graphite_electrode"
+						count: 2
+					}
+				}
+			]
+		}
+		{
+			id: "20635EB2A25685B7"
+			x: -1.75d
+			y: 0.75d
+			shape: "gear"
+			size: 1.25d
+			icon: {
+				id: "datacenter:silicon_wafer"
+				count: 1
+			}
+			dependencies: [
+				"1BEEFBA59E4CFEBF"
+			]
+			tasks: [
+				{
+					id: "529BD7983A4FC3B0"
+					type: "item"
+					item: {
+						id: "datacenter:crystal_puller_controller"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "116B8720FC44C3EE"
+					type: "item"
+					item: {
+						id: "datacenter:silicon_wafer"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "2096520CD55D7CDC"
+					type: "item"
+					item: {
+						id: "datacenter:quartz_crucible"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5ADBB87C7C1B6E90"
+			x: 0.0d
+			y: 0.75d
+			shape: "gear"
+			size: 1.25d
+			icon: {
+				id: "datacenter:lithography_controller"
+				count: 1
+			}
+			dependencies: [
+				"20635EB2A25685B7"
+			]
+			tasks: [
+				{
+					id: "612B8FC890C9D434"
+					type: "item"
+					item: {
+						id: "datacenter:lithography_controller"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "2A265915E0438A27"
+					type: "advancement"
+					advancement: "datacenter:fab"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D64B53AF2404028"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "5209D5AAB405558B"
+			x: 1.75d
+			y: -0.75d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:cleanroom_casing"
+				count: 1
+			}
+			dependencies: [
+				"5ADBB87C7C1B6E90"
+			]
+			tasks: [
+				{
+					id: "2106336E4F3D3746"
+					type: "item"
+					item: {
+						id: "datacenter:cleanroom_casing"
+						count: 1
+					}
+					count: 16L
+				}
+				{
+					id: "2D9C7DAE3DC6CDBC"
+					type: "item"
+					item: {
+						id: "datacenter:hepa_filter"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "7CA3B935E5D62B9E"
+					type: "item"
+					item: {
+						id: "datacenter:cleanroom_glass"
+						count: 8
+					}
+				}
+			]
+		}
+		{
+			id: "79269E3B3C5F4B0A"
+			x: 1.75d
+			y: 0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "datacenter:chip_tester"
+				count: 1
+			}
+			dependencies: [
+				"5ADBB87C7C1B6E90"
+			]
+			tasks: [
+				{
+					id: "30E1EEC0D333A3A4"
+					type: "item"
+					item: {
+						id: "datacenter:chip_tester"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "1518C5429D030A00"
+					type: "item"
+					item: {
+						id: "datacenter:cpu_pro"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1ACD226D0E51539F"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "52ACB5700A62A107"
+			x: 3.5d
+			y: 0.75d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "datacenter:euv_lens"
+				count: 1
+			}
+			dependencies: [
+				"79269E3B3C5F4B0A"
+				"5209D5AAB405558B"
+			]
+			tasks: [
+				{
+					id: "020064417355BC7D"
+					type: "advancement"
+					advancement: "datacenter:euv"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "233043E46C4F08D2"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+		}
+		{
+			id: "4F1F1C6B8EDA7B02"
+			x: 5.25d
+			y: 0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:cpu_extreme"
+				count: 1
+			}
+			dependencies: [
+				"52ACB5700A62A107"
+			]
+			tasks: [
+				{
+					id: "6F1D2B6CF22B5060"
+					type: "advancement"
+					advancement: "datacenter:top_bin"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3D38278CBA5BDAAB"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 16
+					}
+				}
+			]
+		}
+	]
+}
