@@ -295,6 +295,18 @@ def endgame(hard):
           [adv("datacenter:top_bin", "datacenter:untethered", "datacenter:recipe_book", "datacenter:cold_storage",
                "datacenter:keep_cool", "datacenter:uptime")], ["hyperscale"],
           [give("minecraft:nether_star"), xp(100)]),
+        q("mainframe", (8, 0), "datacenter:exascale_mainframe", "Exascale", "Exascale",
+          [("O supercomputador: 4 racks, 2 CPUs extremos, 2 GPUs Pro e " + ("um pellet de antimatéria" if hard else "um lingote de netherite")
+            + ". Liga-o à rede com fibra: fica online com os núcleos dos contratos e mais 256.",
+            "The supercomputer: 4 racks, 2 extreme CPUs, 2 Pro GPUs and " + ("an antimatter pellet" if hard else "a netherite ingot")
+            + ". Wire it to the network with fiber: it goes online with the contracts' cores plus 256 more.")],
+          [adv("datacenter:exascale")], ["legend"], [give("minecraft:emerald_block", 8 * m), xp(100)]),
+        q("forever", (10, 0), "datacenter:uptime_award", "Five Nines, For Real", "Cinco Noves a Sério",
+          [("O objetivo final. Três contratos Enterprise, o Mainframe online e nem um segundo em baixo durante um dia inteiro "
+            "(20 minutos seguidos). Usa o Mainframe para ver a contagem. Uma falha recomeça do zero.",
+            "The final goal. Three Enterprise contracts, the Mainframe online and not one second of downtime for a whole day "
+            "(20 minutes in a row). Use the Mainframe to see the count. One outage starts over.")],
+          [adv("datacenter:five_nines_day")], ["mainframe"], [give("datacenter:uptime_award"), xp(200)]),
     ])
 
 
@@ -343,6 +355,11 @@ STAGES = {
         stage("hyperscaler", "Hyperscaler", "Hyperscaler",
               ("Um datacenter a sério, na Terra e na nuvem.", "A real datacenter, on Earth and in the cloud."),
               ["enterprise", "hypervisor", "cloud", "five_nines", "hyperscale"], [give("minecraft:emerald_block", 8), xp(50)]),
+
+        stage("exascale", "Exascale", "Exascale",
+              ("O supercomputador e cinco noves durante um dia inteiro: o fim do jogo.",
+               "The supercomputer, and five nines for a whole day: the end of the game."),
+              ["legend", "mainframe", "forever"], [give("minecraft:nether_star"), xp(100)]),
     ],
     "uptime-advanced": [
         stage("steam", "Vapor e Aço", "Steam and Steel",
@@ -369,6 +386,11 @@ STAGES = {
         stage("frontier", "Última Fronteira", "Final Frontier",
               ("Espaço, fusão, antimatéria e a nuvem.", "Space, fusion, antimatter and the cloud."),
               ["moon", "fusion", "antimatter", "cloud", "five_nines", "hyperscale"], [give("minecraft:emerald_block", 8), xp(50)]),
+
+        stage("exascale", "Exascale", "Exascale",
+              ("O supercomputador e cinco noves durante um dia inteiro: o fim do jogo.",
+               "The supercomputer, and five nines for a whole day: the end of the game."),
+              ["legend", "mainframe", "forever"], [give("minecraft:nether_star"), xp(100)]),
     ],
 }
 STAGE_DX, STAGE_TOP, LINK_DY = 2.5, -2.5, 1.25

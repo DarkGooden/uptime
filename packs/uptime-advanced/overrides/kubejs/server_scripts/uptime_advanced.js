@@ -14,6 +14,8 @@ const UPTIME_TIES = [
   ['bigreactors:reinforced_turbinecomputerport', '#c:storage_blocks/gold', 'datacenter:controller_chip'],
   ['mekanism:qio_drive_base', 'mekanism:ultimate_control_circuit', 'datacenter:nand_chip'],
   ['mekanism:antiprotonic_nucleosynthesizer', '#c:circuits/ultimate', 'datacenter:cpu_extreme'],
+  // the end goal needs the end of Mekanism
+  ['datacenter:exascale_mainframe', 'minecraft:netherite_ingot', 'mekanism:pellet_antimatter'],
   ['modern_industrialization:processing_unit', 'modern_industrialization:arithmetic_logic_unit', 'datacenter:cpu_pro'],
 ]
 

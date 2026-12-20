@@ -168,6 +168,15 @@
 		"There's no air out there. A full space suit and oxygen."
 	]
 	quest.17AE0484C4A14A1D.title: "Suit Up"
+	quest.1825484D2A1EF64F.quest_desc: [
+		"The supercomputer, and five nines for a whole day: the end of the game."
+		"- Uptime"
+		"- Exascale"
+		"- Five Nines, For Real"
+		"When you are done, check this quest to open the next chapters."
+	]
+	quest.1825484D2A1EF64F.quest_subtitle: "Stage 7"
+	quest.1825484D2A1EF64F.title: "Exascale"
 	quest.184F33C51139525D.quest_desc: [
 		"The &bDeployer&r uses items like a player: assembles, sands and places blocks."
 	]
@@ -287,6 +296,14 @@
 		"The &bcompacting drawer&r keeps ingots, nuggets and blocks together and converts between them."
 	]
 	quest.2DA69AD9B05D97A0.title: "Compacting"
+	quest.2ED5F4485A709A6E.quest_desc: [
+		"The supercomputer: 4 racks, 2 extreme CPUs, 2 Pro GPUs and a netherite ingot. Wire it to the network with fiber: it goes online with the contracts' cores plus 256 more."
+	]
+	quest.2ED5F4485A709A6E.title: "Exascale"
+	quest.2F0D422237E97513.quest_desc: [
+		"The final goal. Three Enterprise contracts, the Mainframe online and not one second of downtime for a whole day (20 minutes in a row). Use the Mainframe to see the count. One outage starts over."
+	]
+	quest.2F0D422237E97513.title: "Five Nines, For Real"
 	quest.2F582937C956176D.quest_desc: [
 		"Ad Astra's &bNASA Workbench&r builds rockets. Start by gathering steel and fuel."
 		"The rocket is not made on a crafting table: it is assembled on the workbench (see JEI)."

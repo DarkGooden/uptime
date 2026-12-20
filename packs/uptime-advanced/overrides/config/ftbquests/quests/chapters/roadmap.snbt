@@ -12,7 +12,7 @@
 		{
 			id: "5FBD296BB037625B"
 			linked_quest: "4CCDA49060A81CA3"
-			x: -7.5d
+			x: -8.75d
 			y: -0.75d
 			shape: ""
 			size: 1.0d
@@ -21,7 +21,7 @@
 		{
 			id: "58D37D8AE0EC7962"
 			linked_quest: "1355E2177E3F6A9D"
-			x: -7.5d
+			x: -8.75d
 			y: 0.5d
 			shape: ""
 			size: 1.0d
@@ -30,7 +30,7 @@
 		{
 			id: "3539FE1D6870D40A"
 			linked_quest: "76E2CEA3156F4B0C"
-			x: -7.5d
+			x: -8.75d
 			y: 1.75d
 			shape: ""
 			size: 1.0d
@@ -39,7 +39,7 @@
 		{
 			id: "609F0072D3A5248C"
 			linked_quest: "085716E91923B183"
-			x: -7.5d
+			x: -8.75d
 			y: 3.0d
 			shape: ""
 			size: 1.0d
@@ -48,7 +48,7 @@
 		{
 			id: "22FC603DB39888FB"
 			linked_quest: "26CB1992A45CFEF6"
-			x: -7.5d
+			x: -8.75d
 			y: 4.25d
 			shape: ""
 			size: 1.0d
@@ -57,7 +57,7 @@
 		{
 			id: "77EACBFF89CEE522"
 			linked_quest: "046FA3E4948EBEC0"
-			x: -7.5d
+			x: -8.75d
 			y: 5.5d
 			shape: ""
 			size: 1.0d
@@ -66,7 +66,7 @@
 		{
 			id: "5878A23F3B802175"
 			linked_quest: "39ED11BDE7EFC0D3"
-			x: -5.0d
+			x: -6.25d
 			y: -0.75d
 			shape: ""
 			size: 1.0d
@@ -75,7 +75,7 @@
 		{
 			id: "451C3E74F74F25AF"
 			linked_quest: "38C85B6CE732CCF2"
-			x: -5.0d
+			x: -6.25d
 			y: 0.5d
 			shape: ""
 			size: 1.0d
@@ -84,7 +84,7 @@
 		{
 			id: "3EB8215D2ACAAAAD"
 			linked_quest: "447F4F34FAD1AFCC"
-			x: -5.0d
+			x: -6.25d
 			y: 1.75d
 			shape: ""
 			size: 1.0d
@@ -93,7 +93,7 @@
 		{
 			id: "71873EE6A08C5E1C"
 			linked_quest: "4353B5470EE8F298"
-			x: -5.0d
+			x: -6.25d
 			y: 3.0d
 			shape: ""
 			size: 1.0d
@@ -102,7 +102,7 @@
 		{
 			id: "6953D67E8549A701"
 			linked_quest: "62F3011C8E378DE3"
-			x: -5.0d
+			x: -6.25d
 			y: 4.25d
 			shape: ""
 			size: 1.0d
@@ -111,7 +111,7 @@
 		{
 			id: "67C889DCB59A0C4E"
 			linked_quest: "0A600549BE0CDBE0"
-			x: -5.0d
+			x: -6.25d
 			y: 5.5d
 			shape: ""
 			size: 1.0d
@@ -120,7 +120,7 @@
 		{
 			id: "3362DE4AD6601A39"
 			linked_quest: "1C8AFDB574ADD798"
-			x: -2.5d
+			x: -3.75d
 			y: -0.75d
 			shape: ""
 			size: 1.0d
@@ -129,7 +129,7 @@
 		{
 			id: "4A250B061C4A9A1F"
 			linked_quest: "2D4EE80BA090837F"
-			x: -2.5d
+			x: -3.75d
 			y: 0.5d
 			shape: ""
 			size: 1.0d
@@ -138,7 +138,7 @@
 		{
 			id: "05D4EA8FBDA06AC0"
 			linked_quest: "45F934E151630E67"
-			x: -2.5d
+			x: -3.75d
 			y: 1.75d
 			shape: ""
 			size: 1.0d
@@ -147,7 +147,7 @@
 		{
 			id: "3169AABCF303EA31"
 			linked_quest: "7311006C33AC0C9E"
-			x: -2.5d
+			x: -3.75d
 			y: 3.0d
 			shape: ""
 			size: 1.0d
@@ -156,7 +156,7 @@
 		{
 			id: "40D88FBEC72DE657"
 			linked_quest: "4C95D7FB96C09DBB"
-			x: -2.5d
+			x: -3.75d
 			y: 4.25d
 			shape: ""
 			size: 1.0d
@@ -165,7 +165,7 @@
 		{
 			id: "58915645BD38B1C3"
 			linked_quest: "7F1D087E13BE94E8"
-			x: -2.5d
+			x: -3.75d
 			y: 5.5d
 			shape: ""
 			size: 1.0d
@@ -174,7 +174,7 @@
 		{
 			id: "79D7AE0B624A5D8A"
 			linked_quest: "1BEEFBA59E4CFEBF"
-			x: 0.0d
+			x: -1.25d
 			y: -0.75d
 			shape: ""
 			size: 1.0d
@@ -183,7 +183,7 @@
 		{
 			id: "309416FEEBCD2367"
 			linked_quest: "5ADBB87C7C1B6E90"
-			x: 0.0d
+			x: -1.25d
 			y: 0.5d
 			shape: ""
 			size: 1.0d
@@ -192,7 +192,7 @@
 		{
 			id: "28B1EC0804268BCA"
 			linked_quest: "79269E3B3C5F4B0A"
-			x: 0.0d
+			x: -1.25d
 			y: 1.75d
 			shape: ""
 			size: 1.0d
@@ -201,7 +201,7 @@
 		{
 			id: "1E70807DF90257BC"
 			linked_quest: "43E7DFB78563428A"
-			x: 0.0d
+			x: -1.25d
 			y: 3.0d
 			shape: ""
 			size: 1.0d
@@ -210,7 +210,7 @@
 		{
 			id: "781F2CBCA44FBD40"
 			linked_quest: "5A3C942C0ED0177A"
-			x: 0.0d
+			x: -1.25d
 			y: 4.25d
 			shape: ""
 			size: 1.0d
@@ -219,7 +219,7 @@
 		{
 			id: "28310724EA346E23"
 			linked_quest: "6B8E94EBCC625B09"
-			x: 2.5d
+			x: 1.25d
 			y: -0.75d
 			shape: ""
 			size: 1.0d
@@ -228,7 +228,7 @@
 		{
 			id: "27B941C62E2358C3"
 			linked_quest: "3D85CE665E11F5F3"
-			x: 2.5d
+			x: 1.25d
 			y: 0.5d
 			shape: ""
 			size: 1.0d
@@ -237,7 +237,7 @@
 		{
 			id: "7BF1BB9B8D940D97"
 			linked_quest: "2A1FD92535DFA022"
-			x: 2.5d
+			x: 1.25d
 			y: 1.75d
 			shape: ""
 			size: 1.0d
@@ -246,7 +246,7 @@
 		{
 			id: "3745819A3AEB306F"
 			linked_quest: "2B45DB342DAE7A2C"
-			x: 2.5d
+			x: 1.25d
 			y: 3.0d
 			shape: ""
 			size: 1.0d
@@ -255,7 +255,7 @@
 		{
 			id: "1B535433ABC7B8A4"
 			linked_quest: "76A12B2B23211A4F"
-			x: 2.5d
+			x: 1.25d
 			y: 4.25d
 			shape: ""
 			size: 1.0d
@@ -264,7 +264,7 @@
 		{
 			id: "0CF108830171895E"
 			linked_quest: "45C0D2F90D59D501"
-			x: 2.5d
+			x: 1.25d
 			y: 5.5d
 			shape: ""
 			size: 1.0d
@@ -273,7 +273,7 @@
 		{
 			id: "4870EFEC36BDFD0B"
 			linked_quest: "4F1F1C6B8EDA7B02"
-			x: 5.0d
+			x: 3.75d
 			y: -0.75d
 			shape: ""
 			size: 1.0d
@@ -282,7 +282,7 @@
 		{
 			id: "3010197A544A59FE"
 			linked_quest: "6B1A6A16BD40D79D"
-			x: 5.0d
+			x: 3.75d
 			y: 0.5d
 			shape: ""
 			size: 1.0d
@@ -291,7 +291,7 @@
 		{
 			id: "0B338FE3944C83D1"
 			linked_quest: "5668810059F4FC31"
-			x: 5.0d
+			x: 3.75d
 			y: 1.75d
 			shape: ""
 			size: 1.0d
@@ -300,7 +300,7 @@
 		{
 			id: "37FF9CB1B1ED6D8C"
 			linked_quest: "20A13DCE691C55BC"
-			x: 5.0d
+			x: 3.75d
 			y: 3.0d
 			shape: ""
 			size: 1.0d
@@ -309,7 +309,7 @@
 		{
 			id: "2484ACD377D4B4C1"
 			linked_quest: "3B150625926B541A"
-			x: 5.0d
+			x: 3.75d
 			y: 4.25d
 			shape: ""
 			size: 1.0d
@@ -318,7 +318,7 @@
 		{
 			id: "3A4179DC23126799"
 			linked_quest: "1770E41554DFD071"
-			x: 7.5d
+			x: 6.25d
 			y: -0.75d
 			shape: ""
 			size: 1.0d
@@ -327,7 +327,7 @@
 		{
 			id: "68B01A37E47F7F48"
 			linked_quest: "48665BE18BC63169"
-			x: 7.5d
+			x: 6.25d
 			y: 0.5d
 			shape: ""
 			size: 1.0d
@@ -336,7 +336,7 @@
 		{
 			id: "329FD4EC0B2ED4BE"
 			linked_quest: "0A74DA0F44903D46"
-			x: 7.5d
+			x: 6.25d
 			y: 1.75d
 			shape: ""
 			size: 1.0d
@@ -345,7 +345,7 @@
 		{
 			id: "77BD7AB729883BB5"
 			linked_quest: "622A5B10C8538EF3"
-			x: 7.5d
+			x: 6.25d
 			y: 3.0d
 			shape: ""
 			size: 1.0d
@@ -354,7 +354,7 @@
 		{
 			id: "5FD60D51C1377457"
 			linked_quest: "4FE559E43F5228C6"
-			x: 7.5d
+			x: 6.25d
 			y: 4.25d
 			shape: ""
 			size: 1.0d
@@ -363,8 +363,35 @@
 		{
 			id: "4D7C7254750BDB50"
 			linked_quest: "7C06C279D086E22C"
-			x: 7.5d
+			x: 6.25d
 			y: 5.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1F7F67D0F07B0B14"
+			linked_quest: "4CD50573E3BC722D"
+			x: 8.75d
+			y: -0.75d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "15AC6CE909186796"
+			linked_quest: "2ED5F4485A709A6E"
+			x: 8.75d
+			y: 0.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "76C183A47C26B7AC"
+			linked_quest: "2F0D422237E97513"
+			x: 8.75d
+			y: 1.75d
 			shape: ""
 			size: 1.0d
 			hide_dependency_lines: true
@@ -373,7 +400,7 @@
 	quests: [
 		{
 			id: "49C9DD1BA3BB640F"
-			x: -7.5d
+			x: -8.75d
 			y: -2.5d
 			shape: "hexagon"
 			size: 1.5d
@@ -413,7 +440,7 @@
 		}
 		{
 			id: "677016C39973D9A1"
-			x: -5.0d
+			x: -6.25d
 			y: -2.5d
 			shape: "hexagon"
 			size: 1.5d
@@ -454,7 +481,7 @@
 		}
 		{
 			id: "2FAE5ED70F19B947"
-			x: -2.5d
+			x: -3.75d
 			y: -2.5d
 			shape: "hexagon"
 			size: 1.5d
@@ -495,7 +522,7 @@
 		}
 		{
 			id: "173DF65C6E56DC7E"
-			x: 0.0d
+			x: -1.25d
 			y: -2.5d
 			shape: "hexagon"
 			size: 1.5d
@@ -535,7 +562,7 @@
 		}
 		{
 			id: "6DB60C30A50DA458"
-			x: 2.5d
+			x: 1.25d
 			y: -2.5d
 			shape: "hexagon"
 			size: 1.5d
@@ -576,7 +603,7 @@
 		}
 		{
 			id: "08728365F6EA47DB"
-			x: 5.0d
+			x: 3.75d
 			y: -2.5d
 			shape: "hexagon"
 			size: 1.5d
@@ -616,7 +643,7 @@
 		}
 		{
 			id: "6BB1F33476BDE5C5"
-			x: 7.5d
+			x: 6.25d
 			y: -2.5d
 			shape: "hexagon"
 			size: 1.5d
@@ -652,6 +679,44 @@
 					id: "3FEBC52CD5DC304C"
 					type: "xp_levels"
 					xp_levels: 50
+				}
+			]
+		}
+		{
+			id: "1825484D2A1EF64F"
+			x: 8.75d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:uptime_award"
+				count: 1
+			}
+			dependencies: [
+				"4CD50573E3BC722D"
+				"2ED5F4485A709A6E"
+				"2F0D422237E97513"
+				"6BB1F33476BDE5C5"
+			]
+			tasks: [
+				{
+					id: "6EE6D8C4E66C35A8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2999FF9FB731ADBD"
+					type: "item"
+					item: {
+						id: "minecraft:nether_star"
+						count: 1
+					}
+				}
+				{
+					id: "1E5B4EB1CAF245BE"
+					type: "xp_levels"
+					xp_levels: 100
 				}
 			]
 		}

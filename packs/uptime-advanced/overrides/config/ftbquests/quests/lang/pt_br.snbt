@@ -202,6 +202,15 @@
 		"Lá fora não há ar. Fato espacial completo e oxigénio."
 	]
 	quest.17AE0484C4A14A1D.title: "Fato Espacial"
+	quest.1825484D2A1EF64F.quest_desc: [
+		"O supercomputador e cinco noves durante um dia inteiro: o fim do jogo."
+		"- Uptime"
+		"- Exascale"
+		"- Cinco Noves a Sério"
+		"Quando acabares, confirma esta quest para abrir os capítulos seguintes."
+	]
+	quest.1825484D2A1EF64F.quest_subtitle: "Estágio 8"
+	quest.1825484D2A1EF64F.title: "Exascale"
 	quest.1A0FD1C3DE6EC7A3.quest_desc: [
 		"Os &bcomputadores&r correm programas em Lua. Um programa chamado `startup` arranca sozinho."
 	]
@@ -324,6 +333,14 @@
 		"A &bgaveta compactadora&r guarda lingotes, pepitas e blocos juntos e converte entre eles."
 	]
 	quest.2DA69AD9B05D97A0.title: "Compactar"
+	quest.2ED5F4485A709A6E.quest_desc: [
+		"O supercomputador: 4 racks, 2 CPUs extremos, 2 GPUs Pro e um pellet de antimatéria. Liga-o à rede com fibra: fica online com os núcleos dos contratos e mais 256."
+	]
+	quest.2ED5F4485A709A6E.title: "Exascale"
+	quest.2F0D422237E97513.quest_desc: [
+		"O objetivo final. Três contratos Enterprise, o Mainframe online e nem um segundo em baixo durante um dia inteiro (20 minutos seguidos). Usa o Mainframe para ver a contagem. Uma falha recomeça do zero."
+	]
+	quest.2F0D422237E97513.title: "Cinco Noves a Sério"
 	quest.2F3E8FA8E0FD9082.quest_desc: [
 		"Cobre e níquel no &bForno de Liga&r (tijolos de liga) dão constantan."
 	]

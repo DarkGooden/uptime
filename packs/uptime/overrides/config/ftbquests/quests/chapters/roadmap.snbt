@@ -12,7 +12,7 @@
 		{
 			id: "5FBD296BB037625B"
 			linked_quest: "4CCDA49060A81CA3"
-			x: -6.25d
+			x: -7.5d
 			y: -0.75d
 			shape: ""
 			size: 1.0d
@@ -21,7 +21,7 @@
 		{
 			id: "53F9FD0028A39820"
 			linked_quest: "343B6CA597AEA0DD"
-			x: -6.25d
+			x: -7.5d
 			y: 0.5d
 			shape: ""
 			size: 1.0d
@@ -30,7 +30,7 @@
 		{
 			id: "27D74229167E7BA6"
 			linked_quest: "0E5D215BB2D336EA"
-			x: -6.25d
+			x: -7.5d
 			y: 1.75d
 			shape: ""
 			size: 1.0d
@@ -39,7 +39,7 @@
 		{
 			id: "3395EC53F209B67E"
 			linked_quest: "46A24390F82ABD8C"
-			x: -6.25d
+			x: -7.5d
 			y: 3.0d
 			shape: ""
 			size: 1.0d
@@ -48,7 +48,7 @@
 		{
 			id: "17F96A9FB2A1E21C"
 			linked_quest: "44D13D28293ADB9A"
-			x: -6.25d
+			x: -7.5d
 			y: 4.25d
 			shape: ""
 			size: 1.0d
@@ -57,7 +57,7 @@
 		{
 			id: "5878A23F3B802175"
 			linked_quest: "39ED11BDE7EFC0D3"
-			x: -3.75d
+			x: -5.0d
 			y: -0.75d
 			shape: ""
 			size: 1.0d
@@ -66,7 +66,7 @@
 		{
 			id: "70015E60B28C0D41"
 			linked_quest: "6B36AC547F6E04C3"
-			x: -3.75d
+			x: -5.0d
 			y: 0.5d
 			shape: ""
 			size: 1.0d
@@ -75,7 +75,7 @@
 		{
 			id: "52A1D0197C2A7ED6"
 			linked_quest: "542F4F6916343D21"
-			x: -3.75d
+			x: -5.0d
 			y: 1.75d
 			shape: ""
 			size: 1.0d
@@ -84,7 +84,7 @@
 		{
 			id: "3186FA5ADE49E9A8"
 			linked_quest: "53014D7DE37B5236"
-			x: -3.75d
+			x: -5.0d
 			y: 3.0d
 			shape: ""
 			size: 1.0d
@@ -93,7 +93,7 @@
 		{
 			id: "59C01636EC10E0F3"
 			linked_quest: "5752333354EF5504"
-			x: -3.75d
+			x: -5.0d
 			y: 4.25d
 			shape: ""
 			size: 1.0d
@@ -102,7 +102,7 @@
 		{
 			id: "32E80A94770A30C4"
 			linked_quest: "6356AC3BF0D25DC2"
-			x: -3.75d
+			x: -5.0d
 			y: 5.5d
 			shape: ""
 			size: 1.0d
@@ -111,7 +111,7 @@
 		{
 			id: "3169AABCF303EA31"
 			linked_quest: "7311006C33AC0C9E"
-			x: -1.25d
+			x: -2.5d
 			y: -0.75d
 			shape: ""
 			size: 1.0d
@@ -120,7 +120,7 @@
 		{
 			id: "40D88FBEC72DE657"
 			linked_quest: "4C95D7FB96C09DBB"
-			x: -1.25d
+			x: -2.5d
 			y: 0.5d
 			shape: ""
 			size: 1.0d
@@ -129,7 +129,7 @@
 		{
 			id: "1E70807DF90257BC"
 			linked_quest: "43E7DFB78563428A"
-			x: -1.25d
+			x: -2.5d
 			y: 1.75d
 			shape: ""
 			size: 1.0d
@@ -138,7 +138,7 @@
 		{
 			id: "181DA5526A3D0F3D"
 			linked_quest: "09392AE1BC2A3931"
-			x: -1.25d
+			x: -2.5d
 			y: 3.0d
 			shape: ""
 			size: 1.0d
@@ -147,7 +147,7 @@
 		{
 			id: "58915645BD38B1C3"
 			linked_quest: "7F1D087E13BE94E8"
-			x: -1.25d
+			x: -2.5d
 			y: 4.25d
 			shape: ""
 			size: 1.0d
@@ -156,7 +156,7 @@
 		{
 			id: "28310724EA346E23"
 			linked_quest: "6B8E94EBCC625B09"
-			x: 1.25d
+			x: 0.0d
 			y: -0.75d
 			shape: ""
 			size: 1.0d
@@ -165,7 +165,7 @@
 		{
 			id: "27B941C62E2358C3"
 			linked_quest: "3D85CE665E11F5F3"
-			x: 1.25d
+			x: 0.0d
 			y: 0.5d
 			shape: ""
 			size: 1.0d
@@ -174,7 +174,7 @@
 		{
 			id: "7BF1BB9B8D940D97"
 			linked_quest: "2A1FD92535DFA022"
-			x: 1.25d
+			x: 0.0d
 			y: 1.75d
 			shape: ""
 			size: 1.0d
@@ -183,7 +183,7 @@
 		{
 			id: "3745819A3AEB306F"
 			linked_quest: "2B45DB342DAE7A2C"
-			x: 1.25d
+			x: 0.0d
 			y: 3.0d
 			shape: ""
 			size: 1.0d
@@ -192,7 +192,7 @@
 		{
 			id: "53FEE9C53557C63B"
 			linked_quest: "2CA00B5183186403"
-			x: 1.25d
+			x: 0.0d
 			y: 4.25d
 			shape: ""
 			size: 1.0d
@@ -201,7 +201,7 @@
 		{
 			id: "4870EFEC36BDFD0B"
 			linked_quest: "4F1F1C6B8EDA7B02"
-			x: 3.75d
+			x: 2.5d
 			y: -0.75d
 			shape: ""
 			size: 1.0d
@@ -210,7 +210,7 @@
 		{
 			id: "537A42CCA3673967"
 			linked_quest: "24E76213A198AD5A"
-			x: 3.75d
+			x: 2.5d
 			y: 0.5d
 			shape: ""
 			size: 1.0d
@@ -219,7 +219,7 @@
 		{
 			id: "62C4846D7E100808"
 			linked_quest: "1D6FD8F6A0632604"
-			x: 3.75d
+			x: 2.5d
 			y: 1.75d
 			shape: ""
 			size: 1.0d
@@ -228,7 +228,7 @@
 		{
 			id: "3A4179DC23126799"
 			linked_quest: "1770E41554DFD071"
-			x: 3.75d
+			x: 2.5d
 			y: 3.0d
 			shape: ""
 			size: 1.0d
@@ -237,7 +237,7 @@
 		{
 			id: "2484ACD377D4B4C1"
 			linked_quest: "3B150625926B541A"
-			x: 6.25d
+			x: 5.0d
 			y: -0.75d
 			shape: ""
 			size: 1.0d
@@ -246,7 +246,7 @@
 		{
 			id: "4348FDFF00D3F05B"
 			linked_quest: "36D14FC551A7A7F7"
-			x: 6.25d
+			x: 5.0d
 			y: 0.5d
 			shape: ""
 			size: 1.0d
@@ -255,7 +255,7 @@
 		{
 			id: "77BD7AB729883BB5"
 			linked_quest: "622A5B10C8538EF3"
-			x: 6.25d
+			x: 5.0d
 			y: 1.75d
 			shape: ""
 			size: 1.0d
@@ -264,7 +264,7 @@
 		{
 			id: "5FD60D51C1377457"
 			linked_quest: "4FE559E43F5228C6"
-			x: 6.25d
+			x: 5.0d
 			y: 3.0d
 			shape: ""
 			size: 1.0d
@@ -273,8 +273,35 @@
 		{
 			id: "4D7C7254750BDB50"
 			linked_quest: "7C06C279D086E22C"
-			x: 6.25d
+			x: 5.0d
 			y: 4.25d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1F7F67D0F07B0B14"
+			linked_quest: "4CD50573E3BC722D"
+			x: 7.5d
+			y: -0.75d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "15AC6CE909186796"
+			linked_quest: "2ED5F4485A709A6E"
+			x: 7.5d
+			y: 0.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "76C183A47C26B7AC"
+			linked_quest: "2F0D422237E97513"
+			x: 7.5d
+			y: 1.75d
 			shape: ""
 			size: 1.0d
 			hide_dependency_lines: true
@@ -283,7 +310,7 @@
 	quests: [
 		{
 			id: "16295B5730F0EC4A"
-			x: -6.25d
+			x: -7.5d
 			y: -2.5d
 			shape: "hexagon"
 			size: 1.5d
@@ -322,7 +349,7 @@
 		}
 		{
 			id: "677016C39973D9A1"
-			x: -3.75d
+			x: -5.0d
 			y: -2.5d
 			shape: "hexagon"
 			size: 1.5d
@@ -363,7 +390,7 @@
 		}
 		{
 			id: "2FAE5ED70F19B947"
-			x: -1.25d
+			x: -2.5d
 			y: -2.5d
 			shape: "hexagon"
 			size: 1.5d
@@ -403,7 +430,7 @@
 		}
 		{
 			id: "6DB60C30A50DA458"
-			x: 1.25d
+			x: 0.0d
 			y: -2.5d
 			shape: "hexagon"
 			size: 1.5d
@@ -443,7 +470,7 @@
 		}
 		{
 			id: "173DF65C6E56DC7E"
-			x: 3.75d
+			x: 2.5d
 			y: -2.5d
 			shape: "hexagon"
 			size: 1.5d
@@ -482,7 +509,7 @@
 		}
 		{
 			id: "08CD48A06D44E052"
-			x: 6.25d
+			x: 5.0d
 			y: -2.5d
 			shape: "hexagon"
 			size: 1.5d
@@ -517,6 +544,44 @@
 					id: "61AA5542B250294C"
 					type: "xp_levels"
 					xp_levels: 50
+				}
+			]
+		}
+		{
+			id: "1825484D2A1EF64F"
+			x: 7.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:uptime_award"
+				count: 1
+			}
+			dependencies: [
+				"4CD50573E3BC722D"
+				"2ED5F4485A709A6E"
+				"2F0D422237E97513"
+				"08CD48A06D44E052"
+			]
+			tasks: [
+				{
+					id: "6EE6D8C4E66C35A8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2999FF9FB731ADBD"
+					type: "item"
+					item: {
+						id: "minecraft:nether_star"
+						count: 1
+					}
+				}
+				{
+					id: "1E5B4EB1CAF245BE"
+					type: "xp_levels"
+					xp_levels: 100
 				}
 			]
 		}

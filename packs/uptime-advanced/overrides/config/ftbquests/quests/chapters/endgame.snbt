@@ -12,7 +12,7 @@
 	quests: [
 		{
 			id: "4FE559E43F5228C6"
-			x: -2.625d
+			x: -4.375d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
@@ -48,7 +48,7 @@
 		}
 		{
 			id: "1B3ED3CBC6342078"
-			x: -0.875d
+			x: -2.625d
 			y: 0.0d
 			shape: "rsquare"
 			size: 1.0d
@@ -81,7 +81,7 @@
 		}
 		{
 			id: "7C06C279D086E22C"
-			x: 0.875d
+			x: -0.875d
 			y: 0.0d
 			shape: "rsquare"
 			size: 1.0d
@@ -133,10 +133,10 @@
 		}
 		{
 			id: "4CD50573E3BC722D"
-			x: 2.625d
+			x: 0.875d
 			y: 0.0d
-			shape: "hexagon"
-			size: 1.5d
+			shape: "rsquare"
+			size: 1.0d
 			icon: {
 				id: "datacenter:noc_display"
 				count: 1
@@ -196,6 +196,82 @@
 					id: "67959CF05E777A66"
 					type: "xp_levels"
 					xp_levels: 100
+				}
+			]
+		}
+		{
+			id: "2ED5F4485A709A6E"
+			x: 2.625d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			icon: {
+				id: "datacenter:exascale_mainframe"
+				count: 1
+			}
+			dependencies: [
+				"4CD50573E3BC722D"
+			]
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					id: "58C97843616B8F8F"
+					type: "advancement"
+					advancement: "datacenter:exascale"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "78A7A4C07C0DCC30"
+					type: "item"
+					item: {
+						id: "minecraft:emerald_block"
+						count: 16
+					}
+				}
+				{
+					id: "09142C5A7B3CADDC"
+					type: "xp_levels"
+					xp_levels: 100
+				}
+			]
+		}
+		{
+			id: "2F0D422237E97513"
+			x: 4.375d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:uptime_award"
+				count: 1
+			}
+			dependencies: [
+				"2ED5F4485A709A6E"
+			]
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					id: "61962F267EE29388"
+					type: "advancement"
+					advancement: "datacenter:five_nines_day"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "233FA4B806738D01"
+					type: "item"
+					item: {
+						id: "datacenter:uptime_award"
+						count: 1
+					}
+				}
+				{
+					id: "70CD656AD9FEF1D3"
+					type: "xp_levels"
+					xp_levels: 200
 				}
 			]
 		}
