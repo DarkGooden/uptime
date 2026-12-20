@@ -1,7 +1,7 @@
 {
 	id: "06881F78801D48BA"
 	group: "5AE310D5B2FB2E69"
-	order_index: 12
+	order_index: 13
 	filename: "mek_datacenter"
 	icon: {
 		id: "mekanism:qio_drive_array"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"62F3011C8E378DE3"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "7E01798848E31A7E"
@@ -56,6 +57,7 @@
 				"1DD3714E879D8DF3"
 				"5ADBB87C7C1B6E90"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "4FD2707C77367803"
@@ -89,6 +91,7 @@
 				"0D8A7976AD643754"
 				"79269E3B3C5F4B0A"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "0153F2456332CBB7"
@@ -131,6 +134,7 @@
 				"1DD3714E879D8DF3"
 				"79269E3B3C5F4B0A"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "5FFEE84423964053"
@@ -164,6 +168,7 @@
 				"20A13DCE691C55BC"
 				"4F1F1C6B8EDA7B02"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "7CFB69EA460401E5"

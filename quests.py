@@ -312,6 +312,114 @@ PACKS = {
     ],
 }
 
+# ---- stages -------------------------------------------------------------------------------------------------------
+# The Roadmap chapter sits above the groups: one column per stage, showing (as links) the key quests of every mod
+# for that stage, under a stage quest that depends on them. Chapters open as you go: a chapter's first quests stay
+# hidden until their dependencies are done, and the rest of the chapter shows with them. A first quest with no
+# dependencies at all is either open from the start or listed under the stage that opens it ("opens").
+
+def stage(key, pt, en, intro, links, rewards, opens=()):
+    return dict(key=key, pt=pt, en=en, intro=intro, links=links, rewards=rewards, opens=list(opens))
+
+
+STAGES = {
+    "uptime": [
+        stage("mechanical", "Era Mecânica", "Mechanical Age",
+              ("Rodas, eixos e prensas: o Create põe tudo a mexer.", "Wheels, shafts and presses: Create gets everything moving."),
+              ["welcome", "andesite", "wheel", "press", "belt"], [give("minecraft:emerald", 8), xp(5)], opens=["paste"]),
+        stage("power", "Eletricidade", "Electricity",
+              ("A primeira energia a sério, e as válvulas que o datacenter vai pedir.",
+               "Real power at last, and the vacuum tubes the datacenter will ask for."),
+              ["power", "electron_tube", "brass", "furnator", "energized_steel", "steam"], [give("minecraft:emerald", 16), xp(10)]),
+        stage("garage", "Garagem", "Garage",
+              ("O primeiro rack, ligado e arrefecido.", "Your first rack, wired and cooled."),
+              ["controller", "rack", "server", "terminal", "cooling"], [give("minecraft:emerald", 24), xp(15)], opens=["machines"]),
+        stage("startup", "Startup", "Startup",
+              ("Os primeiros clientes e o autocrafting.", "Your first customers, and autocrafting."),
+              ["billing", "contract", "patterns", "business", "ups"], [give("minecraft:emerald", 32), xp(20)]),
+        stage("fab", "Fábrica e Espaço", "Fab and Space",
+              ("Chips feitos por ti, um reator e o primeiro foguetão.", "Chips of your own, a reactor and your first rocket."),
+              ["topbin", "reactor", "rocket", "moon"], [give("minecraft:emerald_block", 4), xp(30)]),
+        stage("hyperscaler", "Hyperscaler", "Hyperscaler",
+              ("Um datacenter a sério, na Terra e na nuvem.", "A real datacenter, on Earth and in the cloud."),
+              ["enterprise", "hypervisor", "cloud", "five_nines", "hyperscale"], [give("minecraft:emerald_block", 8), xp(50)]),
+    ],
+    "uptime-advanced": [
+        stage("steam", "Vapor e Aço", "Steam and Steel",
+              ("Martelo, coque e altos-fornos: o aço vem antes de tudo.", "Hammer, coke and blast furnaces: steel comes first."),
+              ["welcome", "hammer", "coke", "steel", "bronze", "osmium"], [give("minecraft:emerald", 8), xp(5)]),
+        stage("power", "Energia", "Power",
+              ("Fios, geradores e os primeiros circuitos.", "Wires, generators and the first circuits."),
+              ["power", "ie_wires", "windmill", "infuser", "circuits", "mi_steel"], [give("minecraft:emerald", 12), xp(10)],
+              opens=["ori_generator"]),
+        stage("garage", "Garagem", "Garage",
+              ("As máquinas do datacenter, a primeira placa e o rack.", "The datacenter's machines, the first board and the rack."),
+              ["machines", "assembly", "boards", "controller", "rack", "cooling"], [give("minecraft:emerald", 16), xp(15)]),
+        stage("fab", "Fábrica de Chips", "Chip Fab",
+              ("Silício, litografia e o primeiro servidor.", "Silicon, lithography and your first server."),
+              ["silicon", "litho", "tester", "server", "parts"], [give("minecraft:emerald", 24), xp(20)],
+              opens=["yellorium", "graphite", "cc_computer"]),
+        stage("startup", "Startup", "Startup",
+              ("Os primeiros clientes, autocrafting, um reator grande e computadores.",
+               "Your first customers, autocrafting, a big reactor and computers."),
+              ["billing", "contract", "patterns", "business", "bigreactor", "modem"], [give("minecraft:emerald", 32), xp(25)]),
+        stage("industry", "Indústria Pesada", "Heavy Industry",
+              ("Chips de topo, fissão, turbinas e o QIO.", "Top-bin chips, fission, turbines and QIO."),
+              ["topbin", "fission", "turbine", "qio_array", "enterprise"], [give("minecraft:emerald_block", 4), xp(35)]),
+        stage("frontier", "Última Fronteira", "Final Frontier",
+              ("Espaço, fusão, antimatéria e a nuvem.", "Space, fusion, antimatter and the cloud."),
+              ["moon", "fusion", "antimatter", "cloud", "five_nines", "hyperscale"], [give("minecraft:emerald_block", 8), xp(50)]),
+    ],
+}
+STAGE_DX, STAGE_TOP, LINK_DY = 2.5, -2.5, 1.25
+
+
+def roadmap(pack_id):
+    """Build the Roadmap chapter and add the stage dependencies to the chapters' first quests."""
+    byid = {qd["id"]: qd for g in PACKS[pack_id] for c in g["chapters"] for qd in c["quests"]}
+    stages, quests, links = STAGES[pack_id], [], []
+    n = len(stages)
+    for i, st in enumerate(stages):
+        x = round((i - (n - 1) / 2) * STAGE_DX, 3)
+        desc = [st["intro"]] + [(f"- {byid[l]['pt']}", f"- {byid[l]['en']}") for l in st["links"]]
+        desc.append(("Quando acabares, confirma esta quest para abrir os capítulos seguintes.",
+                     "When you are done, check this quest to open the next chapters."))
+        deps = list(st["links"]) + ([f"stage_{stages[i - 1]['key']}"] if i else [])
+        sq = q(f"stage_{st['key']}", (x, STAGE_TOP), byid[st["links"][-1]]["icon"], st["en"], st["pt"], desc,
+               [check()], deps, st["rewards"], sub=(f"Estágio {i + 1}", f"Stage {i + 1}"))
+        quests.append(sq)
+        for j, l in enumerate(st["links"]):
+            assert l in byid, f"stage {st['key']} links unknown quest {l}"
+            links.append({"quest": l, "x": x, "y": round(STAGE_TOP + 1.75 + j * LINK_DY, 3)})
+        for r in st["opens"]:
+            assert not byid[r]["deps"], f"{r} already has dependencies"
+            byid[r]["deps"].append(sq["id"])
+    c = ch("roadmap", "Roteiro", "Roadmap", "minecraft:compass", quests,
+           sub=("O caminho de todo o pack, estágio a estágio.", "The whole pack's path, stage by stage."))
+    c["links"] = links
+    return dict(key=None, pt="", en="", icon="minecraft:compass", chapters=[c])
+
+
+for _p in PACKS:
+    PACKS[_p].insert(0, roadmap(_p))
+
+
+def check_cycles(pack_id):
+    deps = {qd["id"]: qd["deps"] for qd in all_quests(pack_id)}
+    state = {}
+    def visit(i, path):
+        if state.get(i) == 1:
+            raise AssertionError(f"{pack_id}: dependency cycle {' -> '.join(path + [i])}")
+        if state.get(i) == 2:
+            return
+        state[i] = 1
+        for d in deps[i]:
+            visit(d, path + [i])
+        state[i] = 2
+    for i in deps:
+        visit(i, [])
+
+
 # ---- writer ------------------------------------------------------------------------------------------------------
 
 def hexid(name):
@@ -461,18 +569,28 @@ def write(pack_id):
         k = f"{kind}.{oid}.{key}"
         pt[k], en[k] = p, e
     file_id = "0000000000000001"
-    tr("file", file_id, "title", "Uptime", "Uptime")
+    name = "Uptime Advanced" if pack_id == "uptime-advanced" else "Uptime"
+    tr("file", file_id, "title", name, name)
     groups, order = [], 0
+    check_cycles(pack_id)
     for g in PACKS[pack_id]:
-        gid = hexid(f"group:{g['key']}")
-        groups.append({"id": gid})
-        tr("chapter_group", gid, "title", g["pt"], g["en"])
+        if g["key"] is None:   # chapters above the groups
+            gid = ""
+        else:
+            gid = hexid(f"group:{g['key']}")
+            groups.append({"id": gid})
+            tr("chapter_group", gid, "title", g["pt"], g["en"])
         for c in g["chapters"]:
             cid = hexid(f"chapter:{c['key']}")
             tr("chapter", cid, "title", c["pt"], c["en"])
             if c["sub"]:
                 pt[f"chapter.{cid}.chapter_subtitle"], en[f"chapter.{cid}.chapter_subtitle"] = [c["sub"][0]], [c["sub"][1]]
-            pos, kinds = layout(c["quests"])
+            fixed = "links" in c
+            if fixed:
+                pos, kinds = {qd["id"]: qd["pos"] for qd in c["quests"]}, {qd["id"]: "milestone" for qd in c["quests"]}
+            else:
+                pos, kinds = layout(c["quests"])
+            here = {qd["id"] for qd in c["quests"]}
             quests = []
             for qd in c["quests"]:
                 for d in qd["deps"]:
@@ -483,18 +601,29 @@ def write(pack_id):
                          "size": float(size), "icon": {"id": qd["icon"], "count": 1}}
                 if qd["deps"]:
                     quest["dependencies"] = [ids[d] for d in qd["deps"]]
+                    if not fixed:   # chapters open as you go
+                        if any(d in here for d in qd["deps"]):
+                            quest["hide_until_deps_visible"] = True
+                        else:
+                            quest["hide_until_deps_complete"] = True
                 quest["tasks"] = [{"id": hexid(f"task:{qd['id']}:{n}"), **t} for n, t in enumerate(tasks_of(qd))]
                 if qd["rewards"]:
                     quest["rewards"] = [{"id": hexid(f"reward:{qd['id']}:{n}"), **r} for n, r in enumerate(rewards_of(qd))]
                 quests.append(quest)
                 tr("quest", qid, "title", qd["pt"], qd["en"])
-                if qd["sub"]:
+                if isinstance(qd["sub"], tuple):
+                    tr("quest", qid, "quest_subtitle", *qd["sub"])
+                elif qd["sub"]:
                     tr("quest", qid, "quest_subtitle", qd["sub"], EN[qd["sub"]] if qd["sub"] in EN else qd["sub"])
                 desc = lines(qd["desc"])
                 pt[f"quest.{qid}.quest_desc"] = [fmt(p) for p, _ in desc]
                 en[f"quest.{qid}.quest_desc"] = [fmt(e) for _, e in desc]
             chapter = {"id": cid, "group": gid, "order_index": order, "filename": c["key"],
-                       "icon": {"id": c["icon"], "count": 1}, "default_quest_shape": "", "quest_links": [],
+                       "icon": {"id": c["icon"], "count": 1}, "default_quest_shape": "",
+                       "quest_links": [{"id": hexid(f"link:{c['key']}:{l['quest']}"), "linked_quest": ids[l["quest"]],
+                                        "x": float(l["x"]), "y": float(l["y"]), "shape": "", "size": 1.0,
+                                        "hide_dependency_lines": True}
+                                       for l in c.get("links", [])],
                        "quests": quests}
             order += 1
             with open(os.path.join(out, "chapters", c["key"] + ".snbt"), "w", encoding="utf-8", newline="\n") as f:

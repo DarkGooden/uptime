@@ -1,7 +1,7 @@
 {
 	id: "635C55333B506375"
 	group: "359466736F402E9A"
-	order_index: 15
+	order_index: 16
 	filename: "ori_start"
 	icon: {
 		id: "oritech:atomic_forge_block"
@@ -20,6 +20,10 @@
 				id: "oritech:basic_generator_block"
 				count: 1
 			}
+			dependencies: [
+				"677016C39973D9A1"
+			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "1C5DD329F2B6ADD2"
@@ -52,6 +56,7 @@
 			dependencies: [
 				"43ED9AC73B44A4A2"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "28F0C2CC183FAED4"
@@ -84,6 +89,7 @@
 			dependencies: [
 				"78ACB1F87FD880F8"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "21E6B84291CD3086"
@@ -125,6 +131,7 @@
 			dependencies: [
 				"5BD4669EFB92C003"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "6CC125BF72520499"
@@ -166,6 +173,7 @@
 			dependencies: [
 				"2910ACAF7D28936B"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "73B6A4654B806CB5"
@@ -208,6 +216,7 @@
 				"51DEB26D9982FEBA"
 				"20635EB2A25685B7"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "76C1BCCD30B2687D"

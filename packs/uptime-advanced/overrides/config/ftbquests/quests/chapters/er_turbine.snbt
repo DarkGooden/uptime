@@ -1,7 +1,7 @@
 {
 	id: "0A89726661716E38"
 	group: "34B43C3F58073AE5"
-	order_index: 17
+	order_index: 18
 	filename: "er_turbine"
 	icon: {
 		id: "bigreactors:reinforced_turbinecontroller"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"76A12B2B23211A4F"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "4A0F3C879525982C"
@@ -64,6 +65,7 @@
 			dependencies: [
 				"5E1B4C1C69909D2B"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "110B33CFC69A7DAF"
@@ -107,6 +109,7 @@
 				"79269E3B3C5F4B0A"
 				"1A0FD1C3DE6EC7A3"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "42184041D60E0414"

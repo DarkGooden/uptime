@@ -1,7 +1,7 @@
 {
 	id: "057E394F7CAB95FC"
 	group: "13A8F57D1AB29217"
-	order_index: 6
+	order_index: 7
 	filename: "ie_start"
 	icon: {
 		id: "immersiveengineering:ingot_steel"
@@ -55,6 +55,7 @@
 			dependencies: [
 				"1355E2177E3F6A9D"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "6BE2981AC6E5051D"
@@ -99,6 +100,7 @@
 			dependencies: [
 				"76E2CEA3156F4B0C"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "1F643FA79AD98AE7"
@@ -131,6 +133,7 @@
 			dependencies: [
 				"385A09548B6BD21A"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "3BB53CDA3802073A"
@@ -166,6 +169,7 @@
 			dependencies: [
 				"1355E2177E3F6A9D"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "113D7724D0506946"

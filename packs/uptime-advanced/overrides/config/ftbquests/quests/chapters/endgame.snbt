@@ -1,7 +1,7 @@
 {
 	id: "3E743DE62AEEA8CF"
 	group: "1A8CF473CCF07CB1"
-	order_index: 5
+	order_index: 6
 	filename: "endgame"
 	icon: {
 		id: "datacenter:cpu_extreme"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"3B150625926B541A"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "67337DBF4B08DEB9"
@@ -58,6 +59,7 @@
 			dependencies: [
 				"4FE559E43F5228C6"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "48F91012C1D6327E"
@@ -91,6 +93,7 @@
 				"1B3ED3CBC6342078"
 				"0A74DA0F44903D46"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "43A7EED6824B187E"
@@ -141,6 +144,7 @@
 			dependencies: [
 				"7C06C279D086E22C"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "1D602EFB29316685"

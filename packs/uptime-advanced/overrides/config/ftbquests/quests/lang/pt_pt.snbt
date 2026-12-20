@@ -38,6 +38,10 @@
 		"Mais espaço no inventário."
 	]
 	chapter.24A973B4B673AF35.title: "Sophisticated Backpacks"
+	chapter.273264674C61AEF4.chapter_subtitle: [
+		"O caminho de todo o pack, estágio a estágio."
+	]
+	chapter.273264674C61AEF4.title: "Roteiro"
 	chapter.3E743DE62AEEA8CF.title: "6 · Fim de Jogo"
 	chapter.3F76245506FC8E76.chapter_subtitle: [
 		"Circuitos e as máquinas elétricas."
@@ -90,7 +94,7 @@
 	chapter_group.5AE310D5B2FB2E69.title: "Mekanism"
 	chapter_group.64A4C84C41F65FB9.title: "Ad Astra"
 	chapter_group.78721B1463D42BF6.title: "Logística"
-	file.0000000000000001.title: "Uptime"
+	file.0000000000000001.title: "Uptime Advanced"
 	quest.026A9B6F6BC71567.quest_desc: [
 		"No Uptime Advanced o &bMotor de Computação Avançada&r leva &bwafers de silício&r do datacenter."
 	]
@@ -112,6 +116,17 @@
 		"Immersive Engineering são o caminho mais curto."
 	]
 	quest.085716E91923B183.title: "Aço"
+	quest.08728365F6EA47DB.quest_desc: [
+		"Chips de topo, fissão, turbinas e o QIO."
+		"- Topo de Gama"
+		"- Fissão"
+		"- Turbina"
+		"- QIO"
+		"- Enterprise"
+		"Quando acabares, confirma esta quest para abrir os capítulos seguintes."
+	]
+	quest.08728365F6EA47DB.quest_subtitle: "Estágio 6"
+	quest.08728365F6EA47DB.title: "Indústria Pesada"
 	quest.087F92DA7E45C52C.quest_desc: [
 		"O &bEcrã NOC&r mostra gráficos em direto, energia, temperatura e PUE."
 	]
@@ -168,6 +183,17 @@
 		"Uma falha de energia é uma falha de SLA. Os cubos de energia seguram os picos."
 	]
 	quest.1646CF4AE55D4F29.title: "Sem Interrupções"
+	quest.173DF65C6E56DC7E.quest_desc: [
+		"Silício, litografia e o primeiro servidor."
+		"- Silício"
+		"- Vida de Fábrica"
+		"- Binning"
+		"- Bare Metal"
+		"- Peças"
+		"Quando acabares, confirma esta quest para abrir os capítulos seguintes."
+	]
+	quest.173DF65C6E56DC7E.quest_subtitle: "Estágio 4"
+	quest.173DF65C6E56DC7E.title: "Fábrica de Chips"
 	quest.1770E41554DFD071.quest_desc: [
 		"Aterra na &bLua&r."
 	]
@@ -307,6 +333,18 @@
 		"O foguetão não se faz na mesa de crafting: monta-se na bancada (vê no JEI)."
 	]
 	quest.2F582937C956176D.title: "Ciência de Foguetões"
+	quest.2FAE5ED70F19B947.quest_desc: [
+		"As máquinas do datacenter, a primeira placa e o rack."
+		"- Oficina"
+		"- Linha de Montagem"
+		"- Circuitos Impressos"
+		"- O Controlador"
+		"- Rack de Servidores"
+		"- Mantém-no a Funcionar"
+		"Quando acabares, confirma esta quest para abrir os capítulos seguintes."
+	]
+	quest.2FAE5ED70F19B947.quest_subtitle: "Estágio 3"
+	quest.2FAE5ED70F19B947.title: "Garagem"
 	quest.34D5B08C59B63A56.quest_desc: [
 		"&bTapetes rolantes&r levam os itens entre as máquinas."
 	]
@@ -423,6 +461,18 @@
 		"&bTriturador&r e &bcompressor&r de bronze: mais pó por minério e chapas em série."
 	]
 	quest.48EC1DE5914D5733.title: "Máquinas a Vapor"
+	quest.49C9DD1BA3BB640F.quest_desc: [
+		"Martelo, coque e altos-fornos: o aço vem antes de tudo."
+		"- Bem-vindo ao Uptime"
+		"- Martelo de Engenheiro"
+		"- Coque"
+		"- Aço"
+		"- Bronze"
+		"- Ósmio"
+		"Quando acabares, confirma esta quest para abrir os capítulos seguintes."
+	]
+	quest.49C9DD1BA3BB640F.quest_subtitle: "Estágio 1"
+	quest.49C9DD1BA3BB640F.title: "Vapor e Aço"
 	quest.4AC457398852A1D8.quest_desc: [
 		"O &bStock Keeper&r mantém quantidades e o &bLevel Emitter&r dá redstone quando há pouco."
 	]
@@ -574,6 +624,18 @@
 		"A &bCaldeira de Bronze&r queima combustível e faz vapor para as máquinas de bronze."
 	]
 	quest.64C18F9BF387363D.title: "Caldeira"
+	quest.677016C39973D9A1.quest_desc: [
+		"Fios, geradores e os primeiros circuitos."
+		"- Primeira Energia"
+		"- Puxar Fios"
+		"- Vento e Água"
+		"- Mekanism"
+		"- Circuitos Melhores"
+		"- Idade do Aço"
+		"Quando acabares, confirma esta quest para abrir os capítulos seguintes."
+	]
+	quest.677016C39973D9A1.quest_subtitle: "Estágio 2"
+	quest.677016C39973D9A1.title: "Energia"
 	quest.6967D9A53D1F4318.quest_desc: [
 		"A &bCarcaça de Periférico&r é a base dos sensores do Advanced Peripherals."
 	]
@@ -592,10 +654,34 @@
 		"Pagam em &besmeraldas&r: procura minério de esmeralda nas &bmontanhas&r."
 	]
 	quest.6B8E94EBCC625B09.title: "Primeiros Clientes"
+	quest.6BB1F33476BDE5C5.quest_desc: [
+		"Espaço, fusão, antimatéria e a nuvem."
+		"- Um Pequeno Passo"
+		"- Fusão"
+		"- Antimatéria"
+		"- Cabeça nas Nuvens"
+		"- Cinco Noves"
+		"- Hyperscaler"
+		"Quando acabares, confirma esta quest para abrir os capítulos seguintes."
+	]
+	quest.6BB1F33476BDE5C5.quest_subtitle: "Estágio 7"
+	quest.6BB1F33476BDE5C5.title: "Última Fronteira"
 	quest.6D8C4DAD1396158A.quest_desc: [
 		"O &bGerador Termoelétrico&r dá FE com calor de um lado e frio do outro (lava e gelo, por exemplo)."
 	]
 	quest.6D8C4DAD1396158A.title: "Quente e Frio"
+	quest.6DB60C30A50DA458.quest_desc: [
+		"Os primeiros clientes, autocrafting, um reator grande e computadores."
+		"- Primeiros Clientes"
+		"- Assinado"
+		"- Ensinar as Máquinas"
+		"- Classe Executiva"
+		"- Grande Reator"
+		"- Em Rede"
+		"Quando acabares, confirma esta quest para abrir os capítulos seguintes."
+	]
+	quest.6DB60C30A50DA458.quest_subtitle: "Estágio 5"
+	quest.6DB60C30A50DA458.title: "Startup"
 	quest.7311006C33AC0C9E.quest_desc: [
 		"O &bControlador&r é o cérebro da rede: só pode haver um por rede."
 		"No Uptime Advanced leva aço (Immersive Engineering) e circuitos avançados (Mekanism)."

@@ -1,7 +1,7 @@
 {
 	id: "7735B8FAC00CD4DA"
 	group: "2CDB4444BF7296FD"
-	order_index: 13
+	order_index: 14
 	filename: "mi_steam"
 	icon: {
 		id: "modern_industrialization:bronze_boiler"
@@ -52,6 +52,7 @@
 			dependencies: [
 				"09EF4B7636DF1002"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "731FF05804A3848A"
@@ -84,6 +85,7 @@
 			dependencies: [
 				"26CB1992A45CFEF6"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "6FCB97B74142FB8E"
@@ -116,6 +118,7 @@
 			dependencies: [
 				"64C18F9BF387363D"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "5A9DCEF83182FA2E"
@@ -157,6 +160,7 @@
 			dependencies: [
 				"64C18F9BF387363D"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "2D51C403765D1A03"
@@ -199,6 +203,7 @@
 				"48EC1DE5914D5733"
 				"3ABD6205837EAD75"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "09FD95D86B394600"

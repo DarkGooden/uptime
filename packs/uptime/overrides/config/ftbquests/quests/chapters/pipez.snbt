@@ -1,7 +1,7 @@
 {
 	id: "204F4A35976C4693"
 	group: "78721B1463D42BF6"
-	order_index: 15
+	order_index: 16
 	filename: "pipez"
 	icon: {
 		id: "pipez:item_pipe"
@@ -64,6 +64,7 @@
 			dependencies: [
 				"074D955F7144D9E4"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "073439C4E18F6B74"
@@ -96,6 +97,7 @@
 			dependencies: [
 				"074D955F7144D9E4"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "409DEC3780838CFC"
@@ -137,6 +139,7 @@
 			dependencies: [
 				"0CE0E3159D47CCAC"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "2D2ABC472154A4D7"

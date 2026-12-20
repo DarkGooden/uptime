@@ -1,7 +1,7 @@
 {
 	id: "7A776C0CD65AF3C1"
 	group: "78721B1463D42BF6"
-	order_index: 23
+	order_index: 24
 	filename: "drawers"
 	icon: {
 		id: "storagedrawers:controller"
@@ -52,6 +52,7 @@
 			dependencies: [
 				"471754B498FB0AD5"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "6E55E860C807BB53"
@@ -93,6 +94,7 @@
 			dependencies: [
 				"471754B498FB0AD5"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "4EE9C2A6E7715295"
@@ -126,6 +128,7 @@
 				"2DA69AD9B05D97A0"
 				"2038EEE6D641AF5C"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "72F05D991937C150"

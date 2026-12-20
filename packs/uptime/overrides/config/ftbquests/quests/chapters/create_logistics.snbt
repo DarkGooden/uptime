@@ -1,7 +1,7 @@
 {
 	id: "64B471C3069018BB"
 	group: "5BB0CD8EDA51BEA8"
-	order_index: 9
+	order_index: 10
 	filename: "create_logistics"
 	icon: {
 		id: "create:belt_connector"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"32C6C2480F5C8B56"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "3BA19D20C88DFA73"
@@ -58,6 +59,7 @@
 			dependencies: [
 				"44D13D28293ADB9A"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "7D0144492572AE92"
@@ -100,6 +102,7 @@
 				"78257D65C424CD45"
 				"542F4F6916343D21"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "42D068408D6723AE"
@@ -132,6 +135,7 @@
 			dependencies: [
 				"32C6C2480F5C8B56"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "446D6C1C2AE69242"

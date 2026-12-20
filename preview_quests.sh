@@ -3,7 +3,9 @@
 # Datacenter dev environment in ../datacenter) in a copy of the boot test's world, completes a few quests so every state
 # shows, opens each chapter and a few quests, saves the screenshots in test/<pack>-client/screenshots and quits.
 # Usage: JAVA_HOME=<jdk21> ./preview_quests.sh <pack id> [quest ...]   (quests to open; default: welcome rack)
-#   LANG_CODE=en_us for the English book (default pt_pt)
+#   LANG_CODE=pt_pt for the Portuguese book (default en_us)
+#   STAGES_DONE=N: instead of a third of each chapter, finish the Roadmap's first N stages (and everything they need),
+#   as a player would, so the chapters that are still closed stay hidden
 set -uo pipefail
 cd "$(dirname "$0")"
 PACK=$1; shift
@@ -26,9 +28,19 @@ read -r CHAPTERS DONE OPEN < <(python -c "
 import json, sys, quests
 P = quests.PACKS[sys.argv[1]]
 chapters = [quests.hexid('chapter:' + c['key']) for g in P for c in g['chapters']]
-done = [quests.hexid('quest:' + q['id']) for g in P for c in g['chapters'] for q in c['quests'][:max(1, len(c['quests']) // 3)]]
-opened = [quests.hexid('quest:' + q) for q in sys.argv[2:]]
-print(json.dumps(chapters, separators=(',', ':')), json.dumps(done, separators=(',', ':')), json.dumps(opened, separators=(',', ':')))" "$PACK" $QUESTS | tr -d '\r')
+n = int(sys.argv[2])
+if n < 0:
+    done = [quests.hexid('quest:' + q['id']) for g in P for c in g['chapters'] for q in c['quests'][:max(1, len(c['quests']) // 3)]]
+else:
+    deps = {q['id']: q['deps'] for g in P for c in g['chapters'] for q in c['quests']}
+    want, todo = set(), ['stage_' + st['key'] for st in quests.STAGES[sys.argv[1]][:n]]
+    while todo:
+        i = todo.pop()
+        if i not in want:
+            want.add(i); todo += deps[i]
+    done = [quests.hexid('quest:' + i) for i in want]
+opened = [quests.hexid('quest:' + q) for q in sys.argv[3:]]
+print(json.dumps(chapters, separators=(',', ':')), json.dumps(done, separators=(',', ':')), json.dumps(opened, separators=(',', ':')))" "$PACK" "${STAGES_DONE:--1}" $QUESTS | tr -d '\r')
 cat > "$DIR/kubejs/client_scripts/zz_preview.js" <<JS
 const CHAPTERS = $CHAPTERS
 const DONE = $DONE

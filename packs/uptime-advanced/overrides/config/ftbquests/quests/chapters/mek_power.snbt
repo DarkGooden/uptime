@@ -1,7 +1,7 @@
 {
 	id: "422EB1D3BE521CEA"
 	group: "5AE310D5B2FB2E69"
-	order_index: 11
+	order_index: 12
 	filename: "mek_power"
 	icon: {
 		id: "mekanismgenerators:fission_reactor_casing"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"4353B5470EE8F298"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "57BFE046D4A3D040"
@@ -55,6 +56,7 @@
 			dependencies: [
 				"0A5D69BF6A274334"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "0E7DAED29A3E5718"
@@ -88,6 +90,7 @@
 				"554BD3F25D9EA7DE"
 				"76A12B2B23211A4F"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "12A47E4B1725E458"
@@ -130,6 +133,7 @@
 				"554BD3F25D9EA7DE"
 				"62F3011C8E378DE3"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "2DB72164E99FF90F"
@@ -172,6 +176,7 @@
 				"6B1A6A16BD40D79D"
 				"5668810059F4FC31"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "181AD97009DBDA72"
@@ -204,6 +209,7 @@
 			dependencies: [
 				"1646CF4AE55D4F29"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "4CDDDB9761B5BB39"

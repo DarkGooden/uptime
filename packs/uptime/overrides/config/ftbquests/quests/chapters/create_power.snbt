@@ -1,7 +1,7 @@
 {
 	id: "0DC27BFA74045363"
 	group: "5BB0CD8EDA51BEA8"
-	order_index: 10
+	order_index: 11
 	filename: "create_power"
 	icon: {
 		id: "create_new_age:generator_coil"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"0E5D215BB2D336EA"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "64B499382E41C879"
@@ -73,6 +74,7 @@
 			dependencies: [
 				"7BDDB23E49A1AD00"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "13316A96340C2AF4"
@@ -115,6 +117,7 @@
 				"7BDDB23E49A1AD00"
 				"06FA3806E6FCB3E5"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "577A8A1842CD0C21"
@@ -156,6 +159,7 @@
 			dependencies: [
 				"2FD4ACEFE2942063"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "3E06AE8EF1952ED9"
@@ -188,6 +192,7 @@
 			dependencies: [
 				"6356AC3BF0D25DC2"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "2D232A936DE76F39"

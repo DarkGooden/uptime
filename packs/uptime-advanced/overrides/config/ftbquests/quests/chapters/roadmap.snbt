@@ -1,0 +1,659 @@
+{
+	id: "273264674C61AEF4"
+	group: ""
+	order_index: 0
+	filename: "roadmap"
+	icon: {
+		id: "minecraft:compass"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [
+		{
+			id: "5FBD296BB037625B"
+			linked_quest: "4CCDA49060A81CA3"
+			x: -7.5d
+			y: -0.75d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "58D37D8AE0EC7962"
+			linked_quest: "1355E2177E3F6A9D"
+			x: -7.5d
+			y: 0.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3539FE1D6870D40A"
+			linked_quest: "76E2CEA3156F4B0C"
+			x: -7.5d
+			y: 1.75d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "609F0072D3A5248C"
+			linked_quest: "085716E91923B183"
+			x: -7.5d
+			y: 3.0d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "22FC603DB39888FB"
+			linked_quest: "26CB1992A45CFEF6"
+			x: -7.5d
+			y: 4.25d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "77EACBFF89CEE522"
+			linked_quest: "046FA3E4948EBEC0"
+			x: -7.5d
+			y: 5.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5878A23F3B802175"
+			linked_quest: "39ED11BDE7EFC0D3"
+			x: -5.0d
+			y: -0.75d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "451C3E74F74F25AF"
+			linked_quest: "38C85B6CE732CCF2"
+			x: -5.0d
+			y: 0.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3EB8215D2ACAAAAD"
+			linked_quest: "447F4F34FAD1AFCC"
+			x: -5.0d
+			y: 1.75d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "71873EE6A08C5E1C"
+			linked_quest: "4353B5470EE8F298"
+			x: -5.0d
+			y: 3.0d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6953D67E8549A701"
+			linked_quest: "62F3011C8E378DE3"
+			x: -5.0d
+			y: 4.25d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "67C889DCB59A0C4E"
+			linked_quest: "0A600549BE0CDBE0"
+			x: -5.0d
+			y: 5.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3362DE4AD6601A39"
+			linked_quest: "1C8AFDB574ADD798"
+			x: -2.5d
+			y: -0.75d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4A250B061C4A9A1F"
+			linked_quest: "2D4EE80BA090837F"
+			x: -2.5d
+			y: 0.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "05D4EA8FBDA06AC0"
+			linked_quest: "45F934E151630E67"
+			x: -2.5d
+			y: 1.75d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3169AABCF303EA31"
+			linked_quest: "7311006C33AC0C9E"
+			x: -2.5d
+			y: 3.0d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "40D88FBEC72DE657"
+			linked_quest: "4C95D7FB96C09DBB"
+			x: -2.5d
+			y: 4.25d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "58915645BD38B1C3"
+			linked_quest: "7F1D087E13BE94E8"
+			x: -2.5d
+			y: 5.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "79D7AE0B624A5D8A"
+			linked_quest: "1BEEFBA59E4CFEBF"
+			x: 0.0d
+			y: -0.75d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "309416FEEBCD2367"
+			linked_quest: "5ADBB87C7C1B6E90"
+			x: 0.0d
+			y: 0.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "28B1EC0804268BCA"
+			linked_quest: "79269E3B3C5F4B0A"
+			x: 0.0d
+			y: 1.75d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1E70807DF90257BC"
+			linked_quest: "43E7DFB78563428A"
+			x: 0.0d
+			y: 3.0d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "781F2CBCA44FBD40"
+			linked_quest: "5A3C942C0ED0177A"
+			x: 0.0d
+			y: 4.25d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "28310724EA346E23"
+			linked_quest: "6B8E94EBCC625B09"
+			x: 2.5d
+			y: -0.75d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "27B941C62E2358C3"
+			linked_quest: "3D85CE665E11F5F3"
+			x: 2.5d
+			y: 0.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7BF1BB9B8D940D97"
+			linked_quest: "2A1FD92535DFA022"
+			x: 2.5d
+			y: 1.75d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3745819A3AEB306F"
+			linked_quest: "2B45DB342DAE7A2C"
+			x: 2.5d
+			y: 3.0d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1B535433ABC7B8A4"
+			linked_quest: "76A12B2B23211A4F"
+			x: 2.5d
+			y: 4.25d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "0CF108830171895E"
+			linked_quest: "45C0D2F90D59D501"
+			x: 2.5d
+			y: 5.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4870EFEC36BDFD0B"
+			linked_quest: "4F1F1C6B8EDA7B02"
+			x: 5.0d
+			y: -0.75d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3010197A544A59FE"
+			linked_quest: "6B1A6A16BD40D79D"
+			x: 5.0d
+			y: 0.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "0B338FE3944C83D1"
+			linked_quest: "5668810059F4FC31"
+			x: 5.0d
+			y: 1.75d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "37FF9CB1B1ED6D8C"
+			linked_quest: "20A13DCE691C55BC"
+			x: 5.0d
+			y: 3.0d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2484ACD377D4B4C1"
+			linked_quest: "3B150625926B541A"
+			x: 5.0d
+			y: 4.25d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3A4179DC23126799"
+			linked_quest: "1770E41554DFD071"
+			x: 7.5d
+			y: -0.75d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "68B01A37E47F7F48"
+			linked_quest: "48665BE18BC63169"
+			x: 7.5d
+			y: 0.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "329FD4EC0B2ED4BE"
+			linked_quest: "0A74DA0F44903D46"
+			x: 7.5d
+			y: 1.75d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "77BD7AB729883BB5"
+			linked_quest: "622A5B10C8538EF3"
+			x: 7.5d
+			y: 3.0d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5FD60D51C1377457"
+			linked_quest: "4FE559E43F5228C6"
+			x: 7.5d
+			y: 4.25d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4D7C7254750BDB50"
+			linked_quest: "7C06C279D086E22C"
+			x: 7.5d
+			y: 5.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "49C9DD1BA3BB640F"
+			x: -7.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "mekanism:ingot_osmium"
+				count: 1
+			}
+			dependencies: [
+				"4CCDA49060A81CA3"
+				"1355E2177E3F6A9D"
+				"76E2CEA3156F4B0C"
+				"085716E91923B183"
+				"26CB1992A45CFEF6"
+				"046FA3E4948EBEC0"
+			]
+			tasks: [
+				{
+					id: "11D6CC114FFB7662"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "34F51AB1CA9CE7E2"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 8
+					}
+				}
+				{
+					id: "05EAA632D5530D3E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "677016C39973D9A1"
+			x: -5.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "modern_industrialization:steel_ingot"
+				count: 1
+			}
+			dependencies: [
+				"39ED11BDE7EFC0D3"
+				"38C85B6CE732CCF2"
+				"447F4F34FAD1AFCC"
+				"4353B5470EE8F298"
+				"62F3011C8E378DE3"
+				"0A600549BE0CDBE0"
+				"49C9DD1BA3BB640F"
+			]
+			tasks: [
+				{
+					id: "2B0D144E11E10DDA"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "31521AF89E8B2B3E"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 12
+					}
+				}
+				{
+					id: "687F38685FC784B8"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+		}
+		{
+			id: "2FAE5ED70F19B947"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:cooling_fan"
+				count: 1
+			}
+			dependencies: [
+				"1C8AFDB574ADD798"
+				"2D4EE80BA090837F"
+				"45F934E151630E67"
+				"7311006C33AC0C9E"
+				"4C95D7FB96C09DBB"
+				"7F1D087E13BE94E8"
+				"677016C39973D9A1"
+			]
+			tasks: [
+				{
+					id: "11D3DC255C3A6277"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "543FA6C2F9B8B912"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 16
+					}
+				}
+				{
+					id: "6D0A8163EF8839F2"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+		}
+		{
+			id: "173DF65C6E56DC7E"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:cpu_basic"
+				count: 1
+			}
+			dependencies: [
+				"1BEEFBA59E4CFEBF"
+				"5ADBB87C7C1B6E90"
+				"79269E3B3C5F4B0A"
+				"43E7DFB78563428A"
+				"5A3C942C0ED0177A"
+				"2FAE5ED70F19B947"
+			]
+			tasks: [
+				{
+					id: "37856562573E197E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "355F1BB80E072688"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 24
+					}
+				}
+				{
+					id: "489EE9AF13CE0776"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "6DB60C30A50DA458"
+			x: 2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "computercraft:wired_modem"
+				count: 1
+			}
+			dependencies: [
+				"6B8E94EBCC625B09"
+				"3D85CE665E11F5F3"
+				"2A1FD92535DFA022"
+				"2B45DB342DAE7A2C"
+				"76A12B2B23211A4F"
+				"45C0D2F90D59D501"
+				"173DF65C6E56DC7E"
+			]
+			tasks: [
+				{
+					id: "1879C3A7CF9F9060"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "75C8861F0BA56106"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 32
+					}
+				}
+				{
+					id: "4DC3250281AF3937"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+		}
+		{
+			id: "08728365F6EA47DB"
+			x: 5.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:contract_enterprise"
+				count: 1
+			}
+			dependencies: [
+				"4F1F1C6B8EDA7B02"
+				"6B1A6A16BD40D79D"
+				"5668810059F4FC31"
+				"20A13DCE691C55BC"
+				"3B150625926B541A"
+				"6DB60C30A50DA458"
+			]
+			tasks: [
+				{
+					id: "652C2C7EA27FFCEC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3F615DDC9BFA069F"
+					type: "item"
+					item: {
+						id: "minecraft:emerald_block"
+						count: 4
+					}
+				}
+				{
+					id: "50C16271574C8C8B"
+					type: "xp_levels"
+					xp_levels: 35
+				}
+			]
+		}
+		{
+			id: "6BB1F33476BDE5C5"
+			x: 7.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:server_rack"
+				count: 1
+			}
+			dependencies: [
+				"1770E41554DFD071"
+				"48665BE18BC63169"
+				"0A74DA0F44903D46"
+				"622A5B10C8538EF3"
+				"4FE559E43F5228C6"
+				"7C06C279D086E22C"
+				"08728365F6EA47DB"
+			]
+			tasks: [
+				{
+					id: "54D91AF53BD0B98B"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1A5C61C08916D706"
+					type: "item"
+					item: {
+						id: "minecraft:emerald_block"
+						count: 8
+					}
+				}
+				{
+					id: "3FEBC52CD5DC304C"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+			]
+		}
+	]
+}

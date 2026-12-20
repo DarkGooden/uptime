@@ -1,7 +1,7 @@
 {
 	id: "70294D325F656F7F"
 	group: "5BB0CD8EDA51BEA8"
-	order_index: 8
+	order_index: 9
 	filename: "create_processing"
 	icon: {
 		id: "create:crushing_wheel"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"32C6C2480F5C8B56"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "45407764A1554462"
@@ -55,6 +56,7 @@
 			dependencies: [
 				"5101210367294D7B"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "7F913A5C15985074"
@@ -87,6 +89,7 @@
 			dependencies: [
 				"32C6C2480F5C8B56"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "55200A39537F540E"
@@ -120,6 +123,7 @@
 				"111A9B7B343CA457"
 				"149221361E259C6B"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "0C71A4227E405D7F"
@@ -152,6 +156,7 @@
 			dependencies: [
 				"35DB3DB9B82613B7"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "67BC283286498ADE"

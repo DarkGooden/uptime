@@ -1,7 +1,7 @@
 {
 	id: "24A973B4B673AF35"
 	group: "78721B1463D42BF6"
-	order_index: 24
+	order_index: 25
 	filename: "backpacks"
 	icon: {
 		id: "sophisticatedbackpacks:backpack"
@@ -52,6 +52,7 @@
 			dependencies: [
 				"3CFEBE3CDFBA6AB4"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "369F9FBE59EE2975"
@@ -93,6 +94,7 @@
 			dependencies: [
 				"3CFEBE3CDFBA6AB4"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "5C7F2C0EDC87C4F6"
@@ -125,6 +127,7 @@
 			dependencies: [
 				"7AE2025D5CF5E7E7"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "31227BE0B354F622"

@@ -1,7 +1,7 @@
 {
 	id: "601319E0389E245D"
 	group: "34B43C3F58073AE5"
-	order_index: 16
+	order_index: 17
 	filename: "er_reactor"
 	icon: {
 		id: "bigreactors:basic_reactorcontroller"
@@ -20,6 +20,10 @@
 				id: "bigreactors:yellorium_ingot"
 				count: 1
 			}
+			dependencies: [
+				"173DF65C6E56DC7E"
+			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "5E3D60A8E00A9852"
@@ -49,6 +53,10 @@
 				id: "bigreactors:graphite_ingot"
 				count: 1
 			}
+			dependencies: [
+				"173DF65C6E56DC7E"
+			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "2E589FC23230BFEF"
@@ -82,6 +90,7 @@
 				"0EEC9EC21753C37F"
 				"36653DB7FD7E33DB"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "25A1875FEB6BDB38"
@@ -126,6 +135,7 @@
 			dependencies: [
 				"76A12B2B23211A4F"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "044334DBE6A37430"

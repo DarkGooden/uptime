@@ -1,7 +1,7 @@
 {
 	id: "046E6776C99E7FBA"
 	group: "5AE310D5B2FB2E69"
-	order_index: 10
+	order_index: 11
 	filename: "mek_ore"
 	icon: {
 		id: "mekanism:purification_chamber"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"42675C9BB372D117"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "6CE4D962E8D6A0F7"
@@ -56,6 +57,7 @@
 				"5FCF7BD62B558955"
 				"0A5D69BF6A274334"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "46B6C46CBAE8AD27"
@@ -88,6 +90,7 @@
 			dependencies: [
 				"62F3011C8E378DE3"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "4F559EA731E80632"
@@ -120,6 +123,7 @@
 			dependencies: [
 				"52D0913013F6E8CB"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "0D437988C2A131D2"

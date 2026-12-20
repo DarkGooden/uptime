@@ -1,7 +1,7 @@
 {
 	id: "460B6C9D4F256CF6"
 	group: "13A8F57D1AB29217"
-	order_index: 7
+	order_index: 8
 	filename: "ie_power"
 	icon: {
 		id: "immersiveengineering:capacitor_lv"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"39824077AD8740D4"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "061795DCE2210B58"
@@ -64,6 +65,7 @@
 			dependencies: [
 				"38C85B6CE732CCF2"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "38E656C8E00132A3"
@@ -96,6 +98,7 @@
 			dependencies: [
 				"38C85B6CE732CCF2"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "744C7D22CA6594B5"
@@ -138,6 +141,7 @@
 				"447F4F34FAD1AFCC"
 				"2F3E8FA8E0FD9082"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "4BE736ED1A790E31"
@@ -170,6 +174,7 @@
 			dependencies: [
 				"0C44C84C56EF28C4"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "1BBC48ADBA9F8B26"

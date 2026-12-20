@@ -23,6 +23,9 @@ ServerEvents.loaded(event => {
     const SQF = Java.loadClass('dev.ftb.mods.ftbquests.quest.ServerQuestFile')
     let file = SQF.INSTANCE
     console.info(`QUESTFILE chapters=${file.getAllChapters().size()} groups=${file.getChapterGroups().size()}`)
+    let links = 0
+    file.getAllChapters().forEach(c => { links += c.getQuestLinks().size() })
+    console.info(`QUESTLINKS ${links}`)
     file.forAllQuests(q => {
       console.info(`QUESTCHECK ${q.getCodeString()} tasks=${q.getTasks().size()} rewards=${q.getRewards().size()} deps=${q.streamDependencies().count()}`)
       console.info(`QUESTTITLE ${q.getCodeString()} ${q.getTitle().getString()}`)
@@ -67,7 +70,7 @@ else
   echo "QUESTS DIFFER (expected < > loaded):"; head -20 "$DIR/quests.diff"
 fi
 grep -hoE "QUESTITEM .*" "$DIR"/logs/kubejs/server.log 2>/dev/null || echo "QUEST ITEMS OK: every item id exists"
-grep -hoE "QUESTFILE .*" "$DIR"/logs/kubejs/server.log 2>/dev/null
+grep -hoE "QUESTFILE .*|QUESTLINKS .*" "$DIR"/logs/kubejs/server.log 2>/dev/null
 grep -hoE "QUESTTITLE .*" "$DIR"/logs/kubejs/server.log 2>/dev/null | head -3
 echo "--- ftbquests"; grep -iE "ftbquests|FTB Quests" "$LOG" | grep -iE "error|warn|fail|invalid|unknown" | cut -c1-260 | head -15
 echo "--- kubejs"; grep -hE "ERROR|WARN|\[Uptime" "$DIR"/logs/kubejs/server.log 2>/dev/null | cut -c1-260 | head -20

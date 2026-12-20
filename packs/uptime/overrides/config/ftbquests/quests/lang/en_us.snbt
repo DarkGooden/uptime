@@ -30,6 +30,10 @@
 		"More inventory room."
 	]
 	chapter.24A973B4B673AF35.title: "Sophisticated Backpacks"
+	chapter.273264674C61AEF4.chapter_subtitle: [
+		"The whole pack's path, stage by stage."
+	]
+	chapter.273264674C61AEF4.title: "Roadmap"
 	chapter.3E743DE62AEEA8CF.title: "6 · Endgame"
 	chapter.444AA28C4A7AB516.chapter_subtitle: [
 		"Paste, orb and crystals."
@@ -83,6 +87,17 @@
 		"The &bNOC Display&r shows live graphs, power, temperature and PUE."
 	]
 	quest.087F92DA7E45C52C.title: "Network Operations Center"
+	quest.08CD48A06D44E052.quest_desc: [
+		"A real datacenter, on Earth and in the cloud."
+		"- Enterprise"
+		"- Virtualization"
+		"- Head in the Clouds"
+		"- Five Nines"
+		"- Hyperscaler"
+		"When you are done, check this quest to open the next chapters."
+	]
+	quest.08CD48A06D44E052.quest_subtitle: "Stage 6"
+	quest.08CD48A06D44E052.title: "Hyperscaler"
 	quest.09392AE1BC2A3931.quest_desc: [
 		"The &bTerminal&r shows everything stored on the network's disks. Search, take and insert."
 		"It only works with compute cores on the network (a server with the compute OS)."
@@ -120,10 +135,31 @@
 		"&bBrass Casing&r is the base of the smarter logistics machines."
 	]
 	quest.149221361E259C6B.title: "Brass Casing"
+	quest.16295B5730F0EC4A.quest_desc: [
+		"Wheels, shafts and presses: Create gets everything moving."
+		"- Welcome to Uptime"
+		"- Andesite Alloy"
+		"- Spin"
+		"- Sheet Metal"
+		"- Conveyor"
+		"When you are done, check this quest to open the next chapters."
+	]
+	quest.16295B5730F0EC4A.quest_subtitle: "Stage 1"
+	quest.16295B5730F0EC4A.title: "Mechanical Age"
 	quest.170C2D974AEEFCE0.quest_desc: [
 		"Powah's &benergy cables&r link generators, cells and the datacenter."
 	]
 	quest.170C2D974AEEFCE0.title: "Wired"
+	quest.173DF65C6E56DC7E.quest_desc: [
+		"Chips of your own, a reactor and your first rocket."
+		"- Top Bin"
+		"- Reactor"
+		"- Liftoff"
+		"- One Small Step"
+		"When you are done, check this quest to open the next chapters."
+	]
+	quest.173DF65C6E56DC7E.quest_subtitle: "Stage 5"
+	quest.173DF65C6E56DC7E.title: "Fab and Space"
 	quest.1770E41554DFD071.quest_desc: [
 		"Land on the &bMoon&r."
 	]
@@ -256,6 +292,17 @@
 		"The rocket is not made on a crafting table: it is assembled on the workbench (see JEI)."
 	]
 	quest.2F582937C956176D.title: "Rocket Science"
+	quest.2FAE5ED70F19B947.quest_desc: [
+		"Your first rack, wired and cooled."
+		"- The Controller"
+		"- Server Rack"
+		"- Bare Metal"
+		"- Single Pane of Glass"
+		"- Keep It Running"
+		"When you are done, check this quest to open the next chapters."
+	]
+	quest.2FAE5ED70F19B947.quest_subtitle: "Stage 3"
+	quest.2FAE5ED70F19B947.title: "Garage"
 	quest.2FD4ACEFE2942063.quest_desc: [
 		"&bConnectors&r and &bcopper wire&r carry New Age FE far away, with no cables on the ground."
 	]
@@ -464,6 +511,18 @@
 		"&bWaystones&r appear in villages or can be crafted. Activate them and travel between them."
 	]
 	quest.642CAFC271AFF41B.title: "Waystone"
+	quest.677016C39973D9A1.quest_desc: [
+		"Real power at last, and the vacuum tubes the datacenter will ask for."
+		"- First Power"
+		"- Vacuum Tube"
+		"- Brass"
+		"- Powah!"
+		"- Energized Steel"
+		"- Full Steam"
+		"When you are done, check this quest to open the next chapters."
+	]
+	quest.677016C39973D9A1.quest_subtitle: "Stage 2"
+	quest.677016C39973D9A1.title: "Electricity"
 	quest.6B36AC547F6E04C3.quest_desc: [
 		"The &bElectron Tube&r (polished rose quartz and an iron sheet) makes Create's finer machines."
 		"In Uptime the datacenter's &bController&r needs one too."
@@ -475,6 +534,17 @@
 		"They pay in &bemeralds&r: look for emerald ore in the &bmountains&r."
 	]
 	quest.6B8E94EBCC625B09.title: "First Customers"
+	quest.6DB60C30A50DA458.quest_desc: [
+		"Your first customers, and autocrafting."
+		"- First Customers"
+		"- Signed"
+		"- Teaching Machines"
+		"- Business Class"
+		"- No Break"
+		"When you are done, check this quest to open the next chapters."
+	]
+	quest.6DB60C30A50DA458.quest_subtitle: "Stage 4"
+	quest.6DB60C30A50DA458.title: "Startup"
 	quest.7029D50056F1B829.quest_desc: [
 		"The &bThermo Generator&r makes FE from the heat below it (lava, magma) and uses water."
 	]

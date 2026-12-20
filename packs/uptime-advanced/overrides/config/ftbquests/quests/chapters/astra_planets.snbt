@@ -1,7 +1,7 @@
 {
 	id: "6DA11BF59729D7A8"
 	group: "64A4C84C41F65FB9"
-	order_index: 22
+	order_index: 23
 	filename: "astra_planets"
 	icon: {
 		id: "ad_astra:desh_ingot"
@@ -24,6 +24,7 @@
 				"1D6FD8F6A0632604"
 				"17AE0484C4A14A1D"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "1345AABBA800B313"
@@ -52,6 +53,7 @@
 			dependencies: [
 				"1770E41554DFD071"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "39B1D6EC304B658B"
@@ -84,6 +86,7 @@
 			dependencies: [
 				"1770E41554DFD071"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "52DE5F9FA31AF1F7"
@@ -116,6 +119,7 @@
 			dependencies: [
 				"4CE17CDFCDD65E98"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "51F2C9802993E5A8"
@@ -144,6 +148,7 @@
 			dependencies: [
 				"37F903956C71876F"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "1FB0A174B8A7A958"

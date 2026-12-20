@@ -1,7 +1,7 @@
 {
 	id: "444AA28C4A7AB516"
 	group: "1BA372C42AA7442D"
-	order_index: 11
+	order_index: 12
 	filename: "powah_basics"
 	icon: {
 		id: "powah:energizing_orb"
@@ -20,6 +20,10 @@
 				id: "powah:dielectric_paste"
 				count: 1
 			}
+			dependencies: [
+				"16295B5730F0EC4A"
+			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "247248F68B9210F4"
@@ -55,6 +59,7 @@
 			dependencies: [
 				"58D4690DA8DF8908"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "5D5DFABDE9BE2174"
@@ -90,6 +95,7 @@
 			dependencies: [
 				"58D4690DA8DF8908"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "362FB854E58CC108"
@@ -122,6 +128,7 @@
 			dependencies: [
 				"53014D7DE37B5236"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "2F299105AFB49234"
@@ -163,6 +170,7 @@
 			dependencies: [
 				"3F61884DBAF3684B"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "4A8C837B5894F08F"
@@ -195,6 +203,7 @@
 			dependencies: [
 				"5752333354EF5504"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "1A85E3FACCFF2622"

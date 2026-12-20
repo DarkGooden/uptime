@@ -1,7 +1,7 @@
 {
 	id: "007E8A83DF34AC3E"
 	group: "5AE310D5B2FB2E69"
-	order_index: 9
+	order_index: 10
 	filename: "mek_start"
 	icon: {
 		id: "mekanism:metallurgic_infuser"
@@ -53,6 +53,7 @@
 				"046FA3E4948EBEC0"
 				"085716E91923B183"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "51E9ECC3DF910AE4"
@@ -94,6 +95,7 @@
 			dependencies: [
 				"4353B5470EE8F298"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "72A48DA5AAC692D1"
@@ -126,6 +128,7 @@
 			dependencies: [
 				"4353B5470EE8F298"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "666D9B0F957A013B"
@@ -167,6 +170,7 @@
 			dependencies: [
 				"4353B5470EE8F298"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "17699D136EBAE781"

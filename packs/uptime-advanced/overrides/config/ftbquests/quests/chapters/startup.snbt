@@ -1,7 +1,7 @@
 {
 	id: "6FB51D13AE453242"
 	group: "1A8CF473CCF07CB1"
-	order_index: 1
+	order_index: 2
 	filename: "startup"
 	icon: {
 		id: "datacenter:billing_console"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"5A3C942C0ED0177A"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "41C8B444EC903D5D"
@@ -55,6 +56,7 @@
 			dependencies: [
 				"6B8E94EBCC625B09"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "1E5C26131F459454"
@@ -99,6 +101,7 @@
 			dependencies: [
 				"5A3C942C0ED0177A"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "58A81EC83227961A"
@@ -134,6 +137,7 @@
 			dependencies: [
 				"3C4C8FA2BF445895"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "0A546E24805A34E0"
@@ -175,6 +179,7 @@
 			dependencies: [
 				"44CBF777618C04B6"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "250E78F5B9AD6A91"
@@ -204,6 +209,7 @@
 			dependencies: [
 				"4AC457398852A1D8"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "1E005FC0E54B1F3A"
@@ -248,6 +254,7 @@
 			dependencies: [
 				"3D85CE665E11F5F3"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "3607D13689D57C12"
@@ -283,6 +290,7 @@
 			dependencies: [
 				"6B8E94EBCC625B09"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "25430F44CBAF53E5"

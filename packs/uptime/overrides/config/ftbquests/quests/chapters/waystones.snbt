@@ -1,7 +1,7 @@
 {
 	id: "0DC6243E5F3D91B1"
 	group: "78721B1463D42BF6"
-	order_index: 18
+	order_index: 19
 	filename: "waystones"
 	icon: {
 		id: "waystones:waystone"
@@ -52,6 +52,7 @@
 			dependencies: [
 				"642CAFC271AFF41B"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "2479B9A5183571A7"
@@ -84,6 +85,7 @@
 			dependencies: [
 				"642CAFC271AFF41B"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "2873E457C253756D"

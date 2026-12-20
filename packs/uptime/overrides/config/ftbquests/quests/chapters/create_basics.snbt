@@ -1,7 +1,7 @@
 {
 	id: "21BBC45EE0D67D01"
 	group: "5BB0CD8EDA51BEA8"
-	order_index: 6
+	order_index: 7
 	filename: "create_basics"
 	icon: {
 		id: "create:cogwheel"
@@ -52,6 +52,7 @@
 			dependencies: [
 				"343B6CA597AEA0DD"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "4F0CCC85C97A2B57"
@@ -96,6 +97,7 @@
 			dependencies: [
 				"32C6C2480F5C8B56"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "357F35A4641F85ED"
@@ -140,6 +142,7 @@
 			dependencies: [
 				"343B6CA597AEA0DD"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "579F6F9AED590A92"
@@ -173,6 +176,7 @@
 				"0E5D215BB2D336EA"
 				"0BBE7B568D7743EB"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "56EE9B7921D5C216"
@@ -217,6 +221,7 @@
 			dependencies: [
 				"46A24390F82ABD8C"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "680112C9EA30D425"

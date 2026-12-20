@@ -1,7 +1,7 @@
 {
 	id: "186E1AB5AFD7175A"
 	group: "1A8CF473CCF07CB1"
-	order_index: 4
+	order_index: 5
 	filename: "cloud"
 	icon: {
 		id: "datacenter:cloud_gateway"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"1770E41554DFD071"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "3F25FA953F3F8F5C"
@@ -67,6 +68,7 @@
 			dependencies: [
 				"622A5B10C8538EF3"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "30FADB3BB95A0C66"

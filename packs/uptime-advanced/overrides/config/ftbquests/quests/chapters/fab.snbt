@@ -1,7 +1,7 @@
 {
 	id: "09EA1A16294D0BFB"
 	group: "1A8CF473CCF07CB1"
-	order_index: 2
+	order_index: 3
 	filename: "fab"
 	icon: {
 		id: "datacenter:silicon_wafer"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"2D4EE80BA090837F"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "142D6098568F5107"
@@ -67,6 +68,7 @@
 			dependencies: [
 				"1BEEFBA59E4CFEBF"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "529BD7983A4FC3B0"
@@ -111,6 +113,7 @@
 			dependencies: [
 				"20635EB2A25685B7"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "612B8FC890C9D434"
@@ -149,6 +152,7 @@
 			dependencies: [
 				"5ADBB87C7C1B6E90"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "2106336E4F3D3746"
@@ -193,6 +197,7 @@
 			dependencies: [
 				"5ADBB87C7C1B6E90"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "30E1EEC0D333A3A4"
@@ -235,6 +240,7 @@
 				"79269E3B3C5F4B0A"
 				"4C95D7FB96C09DBB"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "3CC3988BEC842295"
@@ -270,6 +276,7 @@
 			dependencies: [
 				"43E7DFB78563428A"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "06B72E4C70E46EB7"
@@ -339,6 +346,7 @@
 				"79269E3B3C5F4B0A"
 				"5209D5AAB405558B"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "020064417355BC7D"
@@ -368,6 +376,7 @@
 			dependencies: [
 				"52ACB5700A62A107"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "6F1D2B6CF22B5060"

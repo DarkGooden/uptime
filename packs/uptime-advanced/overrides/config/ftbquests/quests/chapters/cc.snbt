@@ -1,7 +1,7 @@
 {
 	id: "1D0FB33861381EA3"
 	group: "2723BDF75E6A1A59"
-	order_index: 18
+	order_index: 19
 	filename: "cc"
 	icon: {
 		id: "computercraft:computer_advanced"
@@ -20,6 +20,10 @@
 				id: "computercraft:computer_normal"
 				count: 1
 			}
+			dependencies: [
+				"173DF65C6E56DC7E"
+			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "415B3196683A2A3A"
@@ -52,6 +56,7 @@
 			dependencies: [
 				"1A0FD1C3DE6EC7A3"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "27C7FA938EB70B71"
@@ -84,6 +89,7 @@
 			dependencies: [
 				"1A0FD1C3DE6EC7A3"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "04B77673A1DE8ACA"
@@ -127,6 +133,7 @@
 				"087F92DA7E45C52C"
 				"5A3C942C0ED0177A"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "27253838EE33C9A9"

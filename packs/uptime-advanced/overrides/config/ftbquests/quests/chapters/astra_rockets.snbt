@@ -1,7 +1,7 @@
 {
 	id: "58298C42ED557E75"
 	group: "64A4C84C41F65FB9"
-	order_index: 21
+	order_index: 22
 	filename: "astra_rockets"
 	icon: {
 		id: "ad_astra:tier_1_rocket"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"2B45DB342DAE7A2C"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "455FB80FF2FA618E"
@@ -67,6 +68,7 @@
 			dependencies: [
 				"4E7893B4D219D010"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "09F79C8654A63451"
@@ -111,6 +113,7 @@
 			dependencies: [
 				"4E7893B4D219D010"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "612B5676ACB12768"
@@ -152,6 +155,7 @@
 			dependencies: [
 				"2F582937C956176D"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "0439992880F5977D"
@@ -194,6 +198,7 @@
 				"2F582937C956176D"
 				"622BCFB22A81C475"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "54295289CC8C0429"

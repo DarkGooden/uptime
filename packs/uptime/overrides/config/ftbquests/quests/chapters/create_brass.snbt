@@ -1,7 +1,7 @@
 {
 	id: "1DFA41EC6B0511EE"
 	group: "5BB0CD8EDA51BEA8"
-	order_index: 7
+	order_index: 8
 	filename: "create_brass"
 	icon: {
 		id: "create:electron_tube"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"46A24390F82ABD8C"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "5F6DE13B27817F0D"
@@ -58,6 +59,7 @@
 			dependencies: [
 				"18E6CA12B1172EAC"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "21579F24D349D5B5"
@@ -99,6 +101,7 @@
 			dependencies: [
 				"7680C7F3CD0A675B"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "6E2526EBB089990E"
@@ -131,6 +134,7 @@
 			dependencies: [
 				"197DF13E70DA0C06"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "29376073961B9F0F"
@@ -166,6 +170,7 @@
 			dependencies: [
 				"06FA3806E6FCB3E5"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "33EAD7CC73A19CC6"
@@ -202,6 +207,7 @@
 				"542F4F6916343D21"
 				"6B36AC547F6E04C3"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "4A8A0A44297DFE06"
@@ -234,6 +240,7 @@
 			dependencies: [
 				"149221361E259C6B"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "619710A45ED99CA9"
@@ -266,6 +273,7 @@
 			dependencies: [
 				"54548278824F61F1"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "57EE1AAB19959115"

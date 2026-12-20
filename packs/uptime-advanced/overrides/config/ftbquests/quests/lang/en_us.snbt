@@ -38,6 +38,10 @@
 		"More inventory room."
 	]
 	chapter.24A973B4B673AF35.title: "Sophisticated Backpacks"
+	chapter.273264674C61AEF4.chapter_subtitle: [
+		"The whole pack's path, stage by stage."
+	]
+	chapter.273264674C61AEF4.title: "Roadmap"
 	chapter.3E743DE62AEEA8CF.title: "6 · Endgame"
 	chapter.3F76245506FC8E76.chapter_subtitle: [
 		"Circuits and electric machines."
@@ -90,7 +94,7 @@
 	chapter_group.5AE310D5B2FB2E69.title: "Mekanism"
 	chapter_group.64A4C84C41F65FB9.title: "Ad Astra"
 	chapter_group.78721B1463D42BF6.title: "Logistics"
-	file.0000000000000001.title: "Uptime"
+	file.0000000000000001.title: "Uptime Advanced"
 	quest.026A9B6F6BC71567.quest_desc: [
 		"In Uptime Advanced the &bAdvanced Computing Engine&r takes datacenter &bsilicon wafers&r."
 	]
@@ -112,6 +116,17 @@
 		"Immersive Engineering are the shortest path."
 	]
 	quest.085716E91923B183.title: "Steel"
+	quest.08728365F6EA47DB.quest_desc: [
+		"Top-bin chips, fission, turbines and QIO."
+		"- Top Bin"
+		"- Fission"
+		"- Turbine"
+		"- QIO"
+		"- Enterprise"
+		"When you are done, check this quest to open the next chapters."
+	]
+	quest.08728365F6EA47DB.quest_subtitle: "Stage 6"
+	quest.08728365F6EA47DB.title: "Heavy Industry"
 	quest.087F92DA7E45C52C.quest_desc: [
 		"The &bNOC Display&r shows live graphs, power, temperature and PUE."
 	]
@@ -168,6 +183,17 @@
 		"A power outage is an SLA breach. Energy cubes absorb the spikes."
 	]
 	quest.1646CF4AE55D4F29.title: "Uninterruptible"
+	quest.173DF65C6E56DC7E.quest_desc: [
+		"Silicon, lithography and your first server."
+		"- Silicon"
+		"- Life in the Fab"
+		"- Binning"
+		"- Bare Metal"
+		"- Parts"
+		"When you are done, check this quest to open the next chapters."
+	]
+	quest.173DF65C6E56DC7E.quest_subtitle: "Stage 4"
+	quest.173DF65C6E56DC7E.title: "Chip Fab"
 	quest.1770E41554DFD071.quest_desc: [
 		"Land on the &bMoon&r."
 	]
@@ -307,6 +333,18 @@
 		"The rocket is not made on a crafting table: it is assembled on the workbench (see JEI)."
 	]
 	quest.2F582937C956176D.title: "Rocket Science"
+	quest.2FAE5ED70F19B947.quest_desc: [
+		"The datacenter's machines, the first board and the rack."
+		"- Workshop"
+		"- Assembly Line"
+		"- Printed Circuits"
+		"- The Controller"
+		"- Server Rack"
+		"- Keep It Running"
+		"When you are done, check this quest to open the next chapters."
+	]
+	quest.2FAE5ED70F19B947.quest_subtitle: "Stage 3"
+	quest.2FAE5ED70F19B947.title: "Garage"
 	quest.34D5B08C59B63A56.quest_desc: [
 		"&bConveyors&r carry items between machines."
 	]
@@ -423,6 +461,18 @@
 		"Bronze &bmacerator&r and &bcompressor&r: more dust per ore and plates in bulk."
 	]
 	quest.48EC1DE5914D5733.title: "Steam Machines"
+	quest.49C9DD1BA3BB640F.quest_desc: [
+		"Hammer, coke and blast furnaces: steel comes first."
+		"- Welcome to Uptime"
+		"- Engineer's Hammer"
+		"- Coke"
+		"- Steel"
+		"- Bronze"
+		"- Osmium"
+		"When you are done, check this quest to open the next chapters."
+	]
+	quest.49C9DD1BA3BB640F.quest_subtitle: "Stage 1"
+	quest.49C9DD1BA3BB640F.title: "Steam and Steel"
 	quest.4AC457398852A1D8.quest_desc: [
 		"The &bStock Keeper&r keeps quantities up and the &bLevel Emitter&r gives redstone when stock is low."
 	]
@@ -574,6 +624,18 @@
 		"The &bBronze Boiler&r burns fuel and makes steam for the bronze machines."
 	]
 	quest.64C18F9BF387363D.title: "Boiler"
+	quest.677016C39973D9A1.quest_desc: [
+		"Wires, generators and the first circuits."
+		"- First Power"
+		"- Wire It Up"
+		"- Wind and Water"
+		"- Mekanism"
+		"- Better Circuits"
+		"- Steel Age"
+		"When you are done, check this quest to open the next chapters."
+	]
+	quest.677016C39973D9A1.quest_subtitle: "Stage 2"
+	quest.677016C39973D9A1.title: "Power"
 	quest.6967D9A53D1F4318.quest_desc: [
 		"The &bPeripheral Casing&r is the base of Advanced Peripherals' sensors."
 	]
@@ -592,10 +654,34 @@
 		"They pay in &bemeralds&r: look for emerald ore in the &bmountains&r."
 	]
 	quest.6B8E94EBCC625B09.title: "First Customers"
+	quest.6BB1F33476BDE5C5.quest_desc: [
+		"Space, fusion, antimatter and the cloud."
+		"- One Small Step"
+		"- Fusion"
+		"- Antimatter"
+		"- Head in the Clouds"
+		"- Five Nines"
+		"- Hyperscaler"
+		"When you are done, check this quest to open the next chapters."
+	]
+	quest.6BB1F33476BDE5C5.quest_subtitle: "Stage 7"
+	quest.6BB1F33476BDE5C5.title: "Final Frontier"
 	quest.6D8C4DAD1396158A.quest_desc: [
 		"The &bThermoelectric Generator&r makes FE with heat on one side and cold on the other (lava and ice, say)."
 	]
 	quest.6D8C4DAD1396158A.title: "Hot and Cold"
+	quest.6DB60C30A50DA458.quest_desc: [
+		"Your first customers, autocrafting, a big reactor and computers."
+		"- First Customers"
+		"- Signed"
+		"- Teaching Machines"
+		"- Business Class"
+		"- Big Reactor"
+		"- Networked"
+		"When you are done, check this quest to open the next chapters."
+	]
+	quest.6DB60C30A50DA458.quest_subtitle: "Stage 5"
+	quest.6DB60C30A50DA458.title: "Startup"
 	quest.7311006C33AC0C9E.quest_desc: [
 		"The &bController&r is the network's brain: one per network."
 		"In Uptime Advanced it takes steel (Immersive Engineering) and advanced circuits (Mekanism)."

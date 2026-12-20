@@ -1,7 +1,7 @@
 {
 	id: "44414FB670DDA70E"
 	group: "2723BDF75E6A1A59"
-	order_index: 19
+	order_index: 20
 	filename: "ap"
 	icon: {
 		id: "advancedperipherals:energy_detector"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"1A0FD1C3DE6EC7A3"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "04A28333A438D02D"
@@ -55,6 +56,7 @@
 			dependencies: [
 				"6967D9A53D1F4318"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "75B1B27E8B3B274D"
@@ -87,6 +89,7 @@
 			dependencies: [
 				"6967D9A53D1F4318"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "01D21DFB3B52BB9B"
@@ -120,6 +123,7 @@
 				"7B93CC144EF183DC"
 				"12CAFC84F88A7436"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "1B71DEFFA830ABD0"

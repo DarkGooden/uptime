@@ -30,6 +30,10 @@
 		"Mais espaço no inventário."
 	]
 	chapter.24A973B4B673AF35.title: "Sophisticated Backpacks"
+	chapter.273264674C61AEF4.chapter_subtitle: [
+		"O caminho de todo o pack, estágio a estágio."
+	]
+	chapter.273264674C61AEF4.title: "Roteiro"
 	chapter.3E743DE62AEEA8CF.title: "6 · Fim de Jogo"
 	chapter.444AA28C4A7AB516.chapter_subtitle: [
 		"Pasta, orbe e cristais."
@@ -83,6 +87,17 @@
 		"O &bEcrã NOC&r mostra gráficos em direto, energia, temperatura e PUE."
 	]
 	quest.087F92DA7E45C52C.title: "Centro de Operações"
+	quest.08CD48A06D44E052.quest_desc: [
+		"Um datacenter a sério, na Terra e na nuvem."
+		"- Enterprise"
+		"- Virtualização"
+		"- Cabeça nas Nuvens"
+		"- Cinco Noves"
+		"- Hyperscaler"
+		"Quando acabares, confirma esta quest para abrir os capítulos seguintes."
+	]
+	quest.08CD48A06D44E052.quest_subtitle: "Estágio 6"
+	quest.08CD48A06D44E052.title: "Hyperscaler"
 	quest.09392AE1BC2A3931.quest_desc: [
 		"O &bTerminal&r mostra tudo o que está guardado nos discos da rede. Pesquisa, tira e põe."
 		"Só funciona com núcleos de computação na rede (um servidor com o SO de computação)."
@@ -120,10 +135,31 @@
 		"A &bCarcaça de Latão&r é a base das máquinas de logística mais espertas."
 	]
 	quest.149221361E259C6B.title: "Carcaça de Latão"
+	quest.16295B5730F0EC4A.quest_desc: [
+		"Rodas, eixos e prensas: o Create põe tudo a mexer."
+		"- Bem-vindo ao Uptime"
+		"- Liga de Andesito"
+		"- Rodar"
+		"- Chapa"
+		"- Passadeira"
+		"Quando acabares, confirma esta quest para abrir os capítulos seguintes."
+	]
+	quest.16295B5730F0EC4A.quest_subtitle: "Estágio 1"
+	quest.16295B5730F0EC4A.title: "Era Mecânica"
 	quest.170C2D974AEEFCE0.quest_desc: [
 		"Os &bcabos de energia&r do Powah ligam geradores, células e o datacenter."
 	]
 	quest.170C2D974AEEFCE0.title: "Ligado"
+	quest.173DF65C6E56DC7E.quest_desc: [
+		"Chips feitos por ti, um reator e o primeiro foguetão."
+		"- Topo de Gama"
+		"- Reator"
+		"- Descolagem"
+		"- Um Pequeno Passo"
+		"Quando acabares, confirma esta quest para abrir os capítulos seguintes."
+	]
+	quest.173DF65C6E56DC7E.quest_subtitle: "Estágio 5"
+	quest.173DF65C6E56DC7E.title: "Fábrica e Espaço"
 	quest.1770E41554DFD071.quest_desc: [
 		"Aterra na &bLua&r."
 	]
@@ -256,6 +292,17 @@
 		"O foguetão não se faz na mesa de crafting: monta-se na bancada (vê no JEI)."
 	]
 	quest.2F582937C956176D.title: "Ciência de Foguetões"
+	quest.2FAE5ED70F19B947.quest_desc: [
+		"O primeiro rack, ligado e arrefecido."
+		"- O Controlador"
+		"- Rack de Servidores"
+		"- Bare Metal"
+		"- Painel Único"
+		"- Mantém-no a Funcionar"
+		"Quando acabares, confirma esta quest para abrir os capítulos seguintes."
+	]
+	quest.2FAE5ED70F19B947.quest_subtitle: "Estágio 3"
+	quest.2FAE5ED70F19B947.title: "Garagem"
 	quest.2FD4ACEFE2942063.quest_desc: [
 		"&bConectores&r e &bfio de cobre&r levam o FE do New Age para longe, sem cabos no chão."
 	]
@@ -464,6 +511,18 @@
 		"As &bwaystones&r aparecem nas aldeias ou fazem-se. Ativa-as e viaja entre elas."
 	]
 	quest.642CAFC271AFF41B.title: "Waystone"
+	quest.677016C39973D9A1.quest_desc: [
+		"A primeira energia a sério, e as válvulas que o datacenter vai pedir."
+		"- Primeira Energia"
+		"- Válvula"
+		"- Latão"
+		"- Powah!"
+		"- Aço Energizado"
+		"- A Todo o Vapor"
+		"Quando acabares, confirma esta quest para abrir os capítulos seguintes."
+	]
+	quest.677016C39973D9A1.quest_subtitle: "Estágio 2"
+	quest.677016C39973D9A1.title: "Eletricidade"
 	quest.6B36AC547F6E04C3.quest_desc: [
 		"O &bTubo de Eletrões&r (quartzo rosa polido e chapa de ferro) faz as máquinas mais finas do Create."
 		"No Uptime também é preciso para o &bControlador&r do datacenter."
@@ -475,6 +534,17 @@
 		"Pagam em &besmeraldas&r: procura minério de esmeralda nas &bmontanhas&r."
 	]
 	quest.6B8E94EBCC625B09.title: "Primeiros Clientes"
+	quest.6DB60C30A50DA458.quest_desc: [
+		"Os primeiros clientes e o autocrafting."
+		"- Primeiros Clientes"
+		"- Assinado"
+		"- Ensinar as Máquinas"
+		"- Classe Executiva"
+		"- Sem Interrupções"
+		"Quando acabares, confirma esta quest para abrir os capítulos seguintes."
+	]
+	quest.6DB60C30A50DA458.quest_subtitle: "Estágio 4"
+	quest.6DB60C30A50DA458.title: "Startup"
 	quest.7029D50056F1B829.quest_desc: [
 		"O &bGerador Térmico&r tira FE do calor por baixo dele (lava, magma) e gasta água."
 	]

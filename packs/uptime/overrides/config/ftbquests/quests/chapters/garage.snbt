@@ -1,7 +1,7 @@
 {
 	id: "719A41C71BC88746"
 	group: "1A8CF473CCF07CB1"
-	order_index: 0
+	order_index: 1
 	filename: "garage"
 	icon: {
 		id: "datacenter:server_rack"
@@ -50,6 +50,7 @@
 			dependencies: [
 				"4CCDA49060A81CA3"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "66B34322A7816D82"
@@ -95,6 +96,7 @@
 				"39ED11BDE7EFC0D3"
 				"6B36AC547F6E04C3"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "66B62824427D624E"
@@ -127,6 +129,7 @@
 			dependencies: [
 				"7311006C33AC0C9E"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "4CA60EAE4E9F9531"
@@ -163,6 +166,7 @@
 				"7311006C33AC0C9E"
 				"46A24390F82ABD8C"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "234FA54AF9695733"
@@ -195,6 +199,7 @@
 			dependencies: [
 				"4C95D7FB96C09DBB"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "3CC3988BEC842295"
@@ -230,6 +235,7 @@
 			dependencies: [
 				"43E7DFB78563428A"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "06B72E4C70E46EB7"
@@ -299,6 +305,7 @@
 				"5A3C942C0ED0177A"
 				"256E71924ED0AD9E"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "58B58CB9190CD93B"
@@ -334,6 +341,7 @@
 			dependencies: [
 				"43E7DFB78563428A"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "20ECEE5EC013446F"

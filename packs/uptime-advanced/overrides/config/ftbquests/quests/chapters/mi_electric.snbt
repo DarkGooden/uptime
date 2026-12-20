@@ -1,7 +1,7 @@
 {
 	id: "3F76245506FC8E76"
 	group: "2CDB4444BF7296FD"
-	order_index: 14
+	order_index: 15
 	filename: "mi_electric"
 	icon: {
 		id: "modern_industrialization:assembler"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"0A600549BE0CDBE0"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "30A32282E35EB78D"
@@ -55,6 +56,7 @@
 			dependencies: [
 				"6B02F1926E737FF1"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "5A069A31A325C190"
@@ -87,6 +89,7 @@
 			dependencies: [
 				"6B02F1926E737FF1"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "47545B0724F6E574"
@@ -128,6 +131,7 @@
 			dependencies: [
 				"744DCCFC40160583"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "081BE37877D26EF9"
@@ -170,6 +174,7 @@
 				"2B4270F6F4061F8F"
 				"79269E3B3C5F4B0A"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "2A015FB18A3FD0D8"

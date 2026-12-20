@@ -1,7 +1,7 @@
 {
 	id: "066BE92B27F6108C"
 	group: "2723BDF75E6A1A59"
-	order_index: 20
+	order_index: 21
 	filename: "xnet"
 	icon: {
 		id: "xnet:controller"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"1A0FD1C3DE6EC7A3"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "1125264DE4913ECB"
@@ -76,6 +77,7 @@
 			dependencies: [
 				"5C32FE97CA1B09B7"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "4C9FFBCD6FBACF64"
@@ -108,6 +110,7 @@
 			dependencies: [
 				"3B8E8C3403E28A23"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "3311551C684FDBE1"

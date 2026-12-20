@@ -1,7 +1,7 @@
 {
 	id: "210A42643ACFA5F2"
 	group: "1BA372C42AA7442D"
-	order_index: 12
+	order_index: 13
 	filename: "powah_power"
 	icon: {
 		id: "powah:reactor_basic"
@@ -23,6 +23,7 @@
 			dependencies: [
 				"53014D7DE37B5236"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "1F269CA063D1F8A8"
@@ -56,6 +57,7 @@
 				"5752333354EF5504"
 				"2CA00B5183186403"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "43E9313EE3750F2D"
@@ -97,6 +99,7 @@
 			dependencies: [
 				"5F6018EDDA34D1DB"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "1CBB0477522F2076"
@@ -130,6 +133,7 @@
 				"736CF14294A402C1"
 				"083968CE52C8247B"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "25345AFBAE85BC40"
@@ -166,6 +170,7 @@
 				"24E76213A198AD5A"
 				"6356AC3BF0D25DC2"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "3670656F41F554A3"
@@ -198,6 +203,7 @@
 			dependencies: [
 				"2024CFE5DB0F3CBD"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "351A009013687C98"

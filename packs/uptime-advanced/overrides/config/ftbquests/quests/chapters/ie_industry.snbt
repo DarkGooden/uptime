@@ -1,7 +1,7 @@
 {
 	id: "2391D2380235EA43"
 	group: "13A8F57D1AB29217"
-	order_index: 8
+	order_index: 9
 	filename: "ie_industry"
 	icon: {
 		id: "immersiveengineering:heavy_engineering"
@@ -24,6 +24,7 @@
 				"39824077AD8740D4"
 				"085716E91923B183"
 			]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "2D2A4A8FFF99FF26"
@@ -56,6 +57,7 @@
 			dependencies: [
 				"22911306C899B725"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "3F74A7F40CB30B6C"
@@ -88,6 +90,7 @@
 			dependencies: [
 				"22911306C899B725"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "59F11FAA4CE0911E"
@@ -123,6 +126,7 @@
 			dependencies: [
 				"2331E2BE5959AB43"
 			]
+			hide_until_deps_visible: true
 			tasks: [
 				{
 					id: "3A36880E4E6E83E5"
