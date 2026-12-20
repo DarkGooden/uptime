@@ -200,6 +200,7 @@
 	quest.1770E41554DFD071.title: "One Small Step"
 	quest.17AE0484C4A14A1D.quest_desc: [
 		"There's no air out there. A full space suit and oxygen."
+		"Fill the suit at an &bOxygen Loader&r before leaving, and wear the pants and boots too."
 	]
 	quest.17AE0484C4A14A1D.title: "Suit Up"
 	quest.1825484D2A1EF64F.quest_desc: [
@@ -230,6 +231,8 @@
 	quest.1C8AFDB574ADD798.title: "Workshop"
 	quest.1D6FD8F6A0632604.quest_desc: [
 		"A tier 1 rocket reaches the Moon."
+		"Each trip burns &b3000 mB&r. Take a &bLaunch Pad&r and fuel for the way back:"
+		"the rocket can only be placed on, and launch from, a pad."
 	]
 	quest.1D6FD8F6A0632604.title: "Liftoff"
 	quest.1DD3714E879D8DF3.quest_desc: [
@@ -414,6 +417,8 @@
 	quest.3BF452486856976A.title: "Power Tap"
 	quest.3C4C8FA2BF445895.quest_desc: [
 		"The &bStorage Array&r puts disks in RAID. A dead disk is no longer a disaster."
+		"RAID5 needs &b3 drives&r. Drives you add later to a volume that holds data become &bhot spares&r:"
+		"for more space, build another array."
 	]
 	quest.3C4C8FA2BF445895.title: "Redundancy"
 	quest.3CFEBE3CDFBA6AB4.quest_desc: [
@@ -533,6 +538,8 @@
 	quest.4F1F1C6B8EDA7B02.title: "Top Bin"
 	quest.4FE559E43F5228C6.quest_desc: [
 		"99.999% uptime: five minutes of downtime a year. Three Enterprise contracts at once."
+		"Contracts count only the cores of &bCompute&r servers (hypervisors at 75%), added up across the network."
+		"Three Enterprise contracts reserve 384 cores; the Mainframe wants 256 more: plan for &b640&r."
 	]
 	quest.4FE559E43F5228C6.title: "Five Nines"
 	quest.51DEB26D9982FEBA.quest_desc: [
@@ -584,7 +591,8 @@
 	]
 	quest.59C8BBA6AC5D4AA5.title: "Cold Storage"
 	quest.5A3C942C0ED0177A.quest_desc: [
-		"A basic CPU, 16 GB of RAM, the storage and compute OS and an HDD. They come out of the Assembler and the Chip Tester."
+		"A motherboard, a basic CPU, 16 GB of RAM, the storage and compute OS and an HDD. They come out of the Assembler and the Chip Tester."
+		"The &bmotherboard&r goes into the server first (⚙ under the rack slot): without it the CPU and RAM do not fit."
 		"The OS decides what the server does: &bstorage&r, &bcompute&r or &bhypervisor&r."
 		"The storage OS keeps the items but &bgives no cores&r: the terminal and autocrafting"
 		"need at least one server with the &bcompute OS&r."
@@ -631,6 +639,7 @@
 	quest.622A5B10C8538EF3.title: "Head in the Clouds"
 	quest.622BCFB22A81C475.quest_desc: [
 		"The &bFuel Refinery&r turns oil into rocket &bfuel&r."
+		"Oil wells rise in the &bocean&r and the bucket picks up the water first: build a column beside one and fill from above."
 	]
 	quest.622BCFB22A81C475.title: "Rocket Fuel"
 	quest.62F3011C8E378DE3.quest_desc: [
@@ -738,6 +747,8 @@
 	quest.7B93CC144EF183DC.title: "Power Meter"
 	quest.7C06C279D086E22C.quest_desc: [
 		"A room full of top-end racks and antimatter to spare."
+		"Everything burns coal (generators and furnaces): &bmountain peaks&r have exposed veins, and the crusher doubles ore."
+		"Racks full of Extreme CPUs run hot: a chiller and an immersion tank before you boot them."
 	]
 	quest.7C06C279D086E22C.title: "Hyperscaler"
 	quest.7C4084C5701AE631.quest_desc: [

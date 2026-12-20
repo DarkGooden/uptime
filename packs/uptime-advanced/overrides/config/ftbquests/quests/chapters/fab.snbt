@@ -282,7 +282,7 @@
 					id: "06B72E4C70E46EB7"
 					type: "item"
 					item: {
-						id: "datacenter:cpu_basic"
+						id: "datacenter:motherboard_single"
 						count: 1
 					}
 					count: 1L
@@ -291,7 +291,7 @@
 					id: "70B6ADF4F6A6A8CE"
 					type: "item"
 					item: {
-						id: "datacenter:ram_16gb"
+						id: "datacenter:cpu_basic"
 						count: 1
 					}
 					count: 1L
@@ -300,7 +300,7 @@
 					id: "344E1D1B72976A5D"
 					type: "item"
 					item: {
-						id: "datacenter:os_storage"
+						id: "datacenter:ram_16gb"
 						count: 1
 					}
 					count: 1L
@@ -309,13 +309,22 @@
 					id: "32FF4974CEBA0CFA"
 					type: "item"
 					item: {
-						id: "datacenter:os_compute"
+						id: "datacenter:os_storage"
 						count: 1
 					}
 					count: 1L
 				}
 				{
 					id: "2F1F4AE66EA41B74"
+					type: "item"
+					item: {
+						id: "datacenter:os_compute"
+						count: 1
+					}
+					count: 1L
+				}
+				{
+					id: "6E435EECE2EFFE8C"
 					type: "item"
 					item: {
 						id: "datacenter:hdd_drive"

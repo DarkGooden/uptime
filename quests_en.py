@@ -189,6 +189,13 @@ EN = {
         "A room full of top-end racks and antimatter to spare.",
     "Todas as conquistas do datacenter. Parabéns: o teu datacenter é lenda.":
         "Every datacenter advancement. Congratulations: your datacenter is a legend.",
+    # playtest 6
+    'Placa-mãe, CPU básico, 16 GB de RAM, os SO de armazenamento e de computação e um disco HDD.':
+        'A motherboard, a basic CPU, 16 GB of RAM, the storage and compute OS and an HDD.',
+    'Placa-mãe, CPU básico, 16 GB de RAM, os SO de armazenamento e de computação e um disco HDD. Saem da Montadora e do Testador de Chips.':
+        'A motherboard, a basic CPU, 16 GB of RAM, the storage and compute OS and an HDD. They come out of the Assembler and the Chip Tester.',
+    'A **placa-mãe** entra primeiro no servidor (⚙ por baixo do slot do rack): sem ela o CPU e a RAM não encaixam.':
+        'The **motherboard** goes into the server first (⚙ under the rack slot): without it the CPU and RAM do not fit.',
     # playtest 2
     'CPU básico, 16 GB de RAM, os SO de armazenamento e de computação e um disco HDD.':
         'A basic CPU, 16 GB of RAM, the storage and compute OS and an HDD.',

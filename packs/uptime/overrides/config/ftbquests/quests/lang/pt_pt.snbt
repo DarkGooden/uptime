@@ -166,6 +166,7 @@
 	quest.1770E41554DFD071.title: "Um Pequeno Passo"
 	quest.17AE0484C4A14A1D.quest_desc: [
 		"Lá fora não há ar. Fato espacial completo e oxigénio."
+		"Enche o fato num &bOxygen Loader&r antes de partir, e veste também as calças e as botas."
 	]
 	quest.17AE0484C4A14A1D.title: "Fato Espacial"
 	quest.1825484D2A1EF64F.quest_desc: [
@@ -187,6 +188,7 @@
 	quest.18E6CA12B1172EAC.title: "Quartzo Rosa"
 	quest.197DF13E70DA0C06.quest_desc: [
 		"A &bMisturadora&r sobre uma &bbacia&r junta ingredientes: ligas, massas e, com calor, latão."
+		"Precisa de &b30 RPM&r ou mais: a roda de água dá 8. Uma &broda dentada grande&r a engrenar na diagonal com uma pequena duplica a velocidade; dois andares dão 32."
 	]
 	quest.197DF13E70DA0C06.title: "Misturar"
 	quest.1B3ED3CBC6342078.quest_desc: [
@@ -205,6 +207,8 @@
 	quest.1C8AFDB574ADD798.title: "Oficina"
 	quest.1D6FD8F6A0632604.quest_desc: [
 		"Um foguetão de nível 1 chega à Lua."
+		"Cada viagem gasta &b3000 mB&r. Leva uma &bPlataforma de Lançamento&r e combustível para a volta:"
+		"o foguetão só se coloca e só descola numa plataforma."
 	]
 	quest.1D6FD8F6A0632604.title: "Descolagem"
 	quest.2024CFE5DB0F3CBD.quest_desc: [
@@ -357,6 +361,8 @@
 	quest.3B150625926B541A.title: "Enterprise"
 	quest.3C4C8FA2BF445895.quest_desc: [
 		"O &bStorage Array&r junta discos em RAID. Um disco que morre deixa de ser um desastre."
+		"O RAID5 pede &b3 discos&r. Discos que juntas depois a um volume com dados ficam como &bhot spares&r:"
+		"para mais espaço, monta outro array."
 	]
 	quest.3C4C8FA2BF445895.title: "Redundância"
 	quest.3CFEBE3CDFBA6AB4.quest_desc: [
@@ -437,6 +443,8 @@
 	quest.4F1F1C6B8EDA7B02.title: "Topo de Gama"
 	quest.4FE559E43F5228C6.quest_desc: [
 		"99,999% de uptime: cinco minutos de falha por ano. Três contratos Enterprise ao mesmo tempo."
+		"Os contratos só contam núcleos de servidores &bCompute&r (hipervisores a 75%), somados em toda a rede."
+		"Três Enterprise reservam 384 núcleos; o Mainframe pede mais 256: planeia &b640&r."
 	]
 	quest.4FE559E43F5228C6.title: "Cinco Noves"
 	quest.5101210367294D7B.quest_desc: [
@@ -488,7 +496,8 @@
 	]
 	quest.59C8BBA6AC5D4AA5.title: "Armazenamento a Frio"
 	quest.5A3C942C0ED0177A.quest_desc: [
-		"CPU básico, 16 GB de RAM, os SO de armazenamento e de computação e um disco HDD."
+		"Placa-mãe, CPU básico, 16 GB de RAM, os SO de armazenamento e de computação e um disco HDD."
+		"A &bplaca-mãe&r entra primeiro no servidor (⚙ por baixo do slot do rack): sem ela o CPU e a RAM não encaixam."
 		"O SO decide o que o servidor faz: &barmazenamento&r, &bcomputação&r ou &bhipervisor&r."
 		"O SO de armazenamento guarda os itens mas &bnão dá núcleos&r: o terminal e o autocrafting"
 		"precisam de pelo menos um servidor com o &bSO de computação&r."
@@ -518,6 +527,7 @@
 	quest.622A5B10C8538EF3.title: "Cabeça nas Nuvens"
 	quest.622BCFB22A81C475.quest_desc: [
 		"A &bRefinaria&r transforma petróleo em &bcombustível&r de foguetão."
+		"O petróleo brota no &boceano&r e o balde apanha a água primeiro: faz uma coluna de terra ao lado e enche de cima."
 	]
 	quest.622BCFB22A81C475.title: "Combustível"
 	quest.6356AC3BF0D25DC2.quest_desc: [
@@ -605,6 +615,8 @@
 	quest.7BDDB23E49A1AD00.title: "Rotação em FE"
 	quest.7C06C279D086E22C.quest_desc: [
 		"Uma sala cheia de racks topo de gama."
+		"Tudo gasta carvão (geradores e fornalhas): os &bpicos das montanhas&r têm veios à vista, e o triturador duplica o minério."
+		"Racks cheios de CPUs Extreme aquecem muito: chiller e tanque de imersão antes de os ligar."
 	]
 	quest.7C06C279D086E22C.title: "Hyperscaler"
 	quest.7F1D087E13BE94E8.quest_desc: [
