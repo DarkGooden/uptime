@@ -20,7 +20,7 @@ PACKS = {
                "gallery": [("front_day", "shot_front_day.png", "Build a real server hall"),
                            ("hot_aisle", "shot_hot_aisle.png", "Hot aisles and in-row cooling"),
                            ("noc", "shot_noc.png", "Watch it live on the NOC wall"),
-                           ("coin", "shot_array.png", "Mine DataCoin and play the market"),
+                           ("storage", "shot_array.png", "Storage arrays with real RAID"),
                            ("server", "gui_server.png", "Build every server part by part"),
                            ("contracts", "gui_billing.png", "Customers pay as long as you keep the SLA"),
                            ("night", "shot_close_night.png", "A hall that glows at night")]},

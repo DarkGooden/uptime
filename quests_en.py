@@ -83,10 +83,6 @@ EN = {
         "The **Pattern Provider** and **Processing Patterns** let autocrafting use any machine,",
     "também de outros mods, com fluidos à entrada e à saída.":
         "from other mods too, with fluids in and out.",
-    "Com GPUs a **Consola Cripto** mina **DataCoin**. Há halvings: quanto mais cedo, melhor.":
-        "With GPUs the **Crypto Console** mines **DataCoin**. There are halvings: the earlier, the better.",
-    "Mina a primeira DataCoin. Fica como item ou como saldo da rede.":
-        "Mine your first DataCoin. Keep it as an item or as network balance.",
     "Um contrato **Business** paga mais e exige mais uptime.":
         "A **Business** contract pays more and demands more uptime.",
     # 3 · Chip Fab
@@ -154,8 +150,6 @@ EN = {
     "Immersive Engineering são o caminho mais curto.": "Immersive Engineering are the shortest path.",
     "O **Infusor Metalúrgico** abre o Mekanism e os circuitos de controlo.":
         "The **Metallurgic Infuser** opens up Mekanism and its control circuits.",
-    "O controlador pede circuitos avançados. A Consola Cripto pede circuitos de elite.":
-        "The controller takes advanced circuits. The Crypto Console takes elite circuits.",
     "O **Gerador a Gás** com etileno é a primeira energia a sério.":
         "The **Gas-Burning Generator** on ethylene is the first serious power.",
     "O **Extreme Reactors** constrói reatores de yellorium do tamanho que quiseres.":
@@ -182,8 +176,6 @@ EN = {
     # 7 · Endgame
     "99,999% de uptime: cinco minutos de falha por ano. Três contratos Enterprise ao mesmo tempo.":
         "99.999% uptime: five minutes of downtime a year. Three Enterprise contracts at once.",
-    "Junta DataCoin a sério. O mercado sobe e desce: vende na altura certa.":
-        "Stack serious DataCoin. The market goes up and down: sell at the right time.",
     "Uma sala cheia de racks topo de gama.": "A room full of top-end racks.",
     "Uma sala cheia de racks topo de gama e antimatéria a sobrar.":
         "A room full of top-end racks and antimatter to spare.",
@@ -215,8 +207,6 @@ EN = {
         'It takes paper, a feather and an **ink sac** (squid, in rivers and oceans).',
     'Um ciclo falhado é uma falha; um ciclo limpo apaga uma falha antiga.':
         'A failed cycle is a breach; a clean cycle wipes an old breach.',
-    'A quota de GPU começa a **0 %**: sobe-a na consola para começar a minerar.':
-        'The GPU share starts at **0 %**: raise it on the console to start mining.',
     'Uma falha de energia é uma falha de SLA. Quando o carvão acaba, o gerador pára e os clientes notam.':
         'A power outage is an SLA breach. When the coal runs out the generator stops and customers notice.',
     'O **Banco de Baterias** guarda 2 M FE e alimenta a rede quando os geradores não chegam:':

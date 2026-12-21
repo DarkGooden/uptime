@@ -140,7 +140,7 @@ Valores **medidos** com `./test_boot.sh <pack> --playtest`: uma hora de jogo sim
 
 O primeiro teste mostrou que as contas feitas à mão estavam erradas: o `contractCycle` é em **segundos** (1200 s = 20 min) e não em ticks. Com os valores anteriores, um contrato Básico rendia menos do que uma GPU, 20 vezes menos do que as contas diziam. A afinação atual:
 
-- Os contratos são a principal fonte de dinheiro: um Básico rende 2,5× uma GPU no Uptime e 1,7× no Advanced. A mineração fica como rendimento extra e não precisa de clientes.
+- Os contratos são a principal fonte de dinheiro: um Básico rende 2,5× uma GPU no Uptime e 1,7× no Advanced. (A mineração de crypto, medida aqui, está desligada desde a 0.9.0.)
 - **Uptime:** pagamentos ×3 e `requireMapping = false`. A Consola SAN só aparece no capítulo 4, e sem mapeamento o primeiro cliente não pagava.
 - **Advanced:** pagamentos ×2 e `fanCooling` a 0,025. As ventoinhas continuam a chegar para racks pequenos, mas um rack cheio precisa de 5 ou de arrefecimento a sério. O mapeamento SAN continua obrigatório, e a quest do primeiro contrato pede a Consola SAN e explica porquê.
 
