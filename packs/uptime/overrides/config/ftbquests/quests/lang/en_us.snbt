@@ -1,4 +1,7 @@
 {
+	chapter.09EA1A16294D0BFB.chapter_subtitle: [
+		"Goal: make your own CPUs, up to Extreme"
+	]
 	chapter.09EA1A16294D0BFB.title: "3 · Chip Fab"
 	chapter.0DC27BFA74045363.chapter_subtitle: [
 		"Create and Create: New Age powering the datacenter."
@@ -8,7 +11,17 @@
 		"Fast travel between bases."
 	]
 	chapter.0DC6243E5F3D91B1.title: "Waystones"
+	chapter.11C6A8973DA3F763.chapter_subtitle: [
+		"Goal: a full, cool hall serving an Enterprise contract"
+	]
 	chapter.11C6A8973DA3F763.title: "4 · Hyperscaler"
+	chapter.11E25B22BA27F538.chapter_subtitle: [
+		"Goal: learn from every outage: the quests show up when it happens"
+	]
+	chapter.11E25B22BA27F538.title: "Incidents"
+	chapter.186E1AB5AFD7175A.chapter_subtitle: [
+		"Goal: reach the network from the Moon"
+	]
 	chapter.186E1AB5AFD7175A.title: "5 · Cloud"
 	chapter.1DFA41EC6B0511EE.chapter_subtitle: [
 		"From rose quartz to the mechanical arm."
@@ -34,6 +47,9 @@
 		"The whole pack's path, stage by stage."
 	]
 	chapter.273264674C61AEF4.title: "Roadmap"
+	chapter.3E743DE62AEEA8CF.chapter_subtitle: [
+		"Goal: the Mainframe online and five nines for a whole day"
+	]
 	chapter.3E743DE62AEEA8CF.title: "6 · Endgame"
 	chapter.444AA28C4A7AB516.chapter_subtitle: [
 		"Paste, orb and crystals."
@@ -51,11 +67,17 @@
 		"A moon base and the trip to Mars."
 	]
 	chapter.6DA11BF59729D7A8.title: "2 · Moon and Mars"
+	chapter.6FB51D13AE453242.chapter_subtitle: [
+		"Goal: paying customers and a network that never loses power"
+	]
 	chapter.6FB51D13AE453242.title: "2 · Startup"
 	chapter.70294D325F656F7F.chapter_subtitle: [
 		"More ingots per ore."
 	]
 	chapter.70294D325F656F7F.title: "3 · Processing"
+	chapter.719A41C71BC88746.chapter_subtitle: [
+		"Goal: one server running, on a terminal, kept cool"
+	]
 	chapter.719A41C71BC88746.title: "1 · Garage"
 	chapter.7A776C0CD65AF3C1.chapter_subtitle: [
 		"Storage before the datacenter network."
@@ -67,6 +89,13 @@
 	chapter_group.64A4C84C41F65FB9.title: "Ad Astra"
 	chapter_group.78721B1463D42BF6.title: "Logistics"
 	file.0000000000000001.title: "Uptime"
+	quest.0504D57438EC97AD.quest_desc: [
+		"The contracts ask for &bmore cores&r than the network has: all of them fail at once."
+		"Only servers running the &bcompute OS&r count (hypervisors at 75 %). Remove a contract or build more servers."
+		"{\"text\": \"» Guide: contracts and cores\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:contracts.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.0504D57438EC97AD.quest_subtitle: "Post-mortem"
+	quest.0504D57438EC97AD.title: "Oversold"
 	quest.06FA3806E6FCB3E5.quest_desc: [
 		"Catch a blaze with an &bEmpty Blaze Burner&r (in the Nether) and put it under the basin."
 	]
@@ -79,6 +108,14 @@
 		"&bStorage&r customers pay for the free space you keep for them."
 	]
 	quest.07AE772E6608DAFB.title: "Storage for Rent"
+	quest.0831249272EB72E3.quest_desc: [
+		"A rack hit &b100 °C&r and went critical: it shut down to cool."
+		"It only comes back below &b70 °C&r. Every load settles at its own temperature: more CPUs run hotter."
+		"Fans facing the rack's front, aisles closed with panels, and for full racks a chiller or immersion."
+		"{\"text\": \"» Guide: heat and cooling\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:heat.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.0831249272EB72E3.quest_subtitle: "Post-mortem"
+	quest.0831249272EB72E3.title: "Thermal Runaway"
 	quest.083968CE52C8247B.quest_desc: [
 		"Diamonds in the orb make &bniotic crystals&r; emeralds make &bspirited&r ones. Each opens a tier."
 	]
@@ -160,6 +197,14 @@
 	]
 	quest.173DF65C6E56DC7E.quest_subtitle: "Stage 5"
 	quest.173DF65C6E56DC7E.title: "Fab and Space"
+	quest.17423BB9226EEAF1.quest_desc: [
+		"Open the rack and click a server: the screen says what is missing, in this order:"
+		"motherboard → CPU → RAM → boot drive → operating system → installing → &brunning&r."
+		"The OS installs from the USB stick (which is not used up) in 20 s, with the rack powered and not critical."
+		"LEDs: green normal · orange from 70 °C (takes no new items) · blinking red at 100 °C (critical)."
+		"{\"text\": \"» Guide: servers\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:servers.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.17423BB9226EEAF1.title: "Reading the Rack"
 	quest.1770E41554DFD071.quest_desc: [
 		"Land on the &bMoon&r."
 	]
@@ -197,6 +242,7 @@
 	quest.1B3ED3CBC6342078.title: "Treasury"
 	quest.1BEEFBA59E4CFEBF.quest_desc: [
 		"The &bArc Furnace&r (multiblock) turns quartz into metallurgical silicon."
+		"{\"text\": \"» Guide: multiblocks (in 3D)\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:multiblocks.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
 	]
 	quest.1BEEFBA59E4CFEBF.title: "Silicon"
 	quest.1C8AFDB574ADD798.quest_desc: [
@@ -260,6 +306,7 @@
 		"Fans aren't enough for many racks. &bChillers&r, &bimmersion tanks&r or a"
 		"&bcooling tower&r carry the heat away."
 		"The chiller uses water: a &bwater source next to it&r fills it by itself (2 buckets at the ends of a 3×1 hole make an infinite source)."
+		"{\"text\": \"» Guide: heat and cooling\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:heat.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
 	]
 	quest.2598E55B2732FCD2.title: "Cold Blooded"
 	quest.26DC8081A0856169.quest_desc: [
@@ -290,6 +337,7 @@
 		"Connect it to the &bcontroller&r with a &bpower cable&r: it does not reach it through the generators."
 		"It only charges with the surplus: it needs more generation than the base uses (one more generator)."
 		"Without power the terminal does not open: keep some fuel outside the network for an outage."
+		"{\"text\": \"» Guide: power\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:power.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
 	]
 	quest.2CA00B5183186403.title: "No Break"
 	quest.2D6C29C1693050D0.quest_desc: [
@@ -341,6 +389,13 @@
 		"A &bFan&r blows items through water (washes them), lava (smelts them) or fire (smokes them)."
 	]
 	quest.35DB3DB9B82613B7.title: "Air Flow"
+	quest.36B48F7CFB5C13C9.quest_desc: [
+		"The drive you put in the array became a &bhot spare&r: the volume already held data, so it does not grow."
+		"The spare steps in when a drive dies. For more space, build &banother array&r."
+		"{\"text\": \"» Guide: storage\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:storage.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.36B48F7CFB5C13C9.quest_subtitle: "Post-mortem"
+	quest.36B48F7CFB5C13C9.title: "Hot Spare"
 	quest.36D14FC551A7A7F7.quest_desc: [
 		"The &bHypervisor&r OS runs compute and storage on the same server."
 	]
@@ -353,6 +408,7 @@
 		"Everything in the datacenter uses FE. The &bCombustion Generator&r burns coal and is enough to start."
 		"Hook it up with &bPower Cable&r."
 		"The cable takes copper and dried kelp or &bwool&r."
+		"{\"text\": \"» Guide: power\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:power.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
 	]
 	quest.39ED11BDE7EFC0D3.title: "First Power"
 	quest.3B150625926B541A.quest_desc: [
@@ -361,8 +417,7 @@
 	quest.3B150625926B541A.title: "Enterprise"
 	quest.3C4C8FA2BF445895.quest_desc: [
 		"The &bStorage Array&r puts disks in RAID. A dead disk is no longer a disaster."
-		"RAID5 needs &b3 drives&r. Drives you add later to a volume that holds data become &bhot spares&r:"
-		"for more space, build another array."
+		"{\"text\": \"» Guide: storage\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:storage.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
 	]
 	quest.3C4C8FA2BF445895.title: "Redundancy"
 	quest.3CFEBE3CDFBA6AB4.quest_desc: [
@@ -383,6 +438,13 @@
 		"The &bEnergizing Orb&r, with &benergizing rods&r facing it, transforms items with FE."
 	]
 	quest.3F61884DBAF3684B.title: "Energizing"
+	quest.40CB66236FE0CB8C.quest_desc: [
+		"An array stores items in a &bvolume&r made of several drives. RAID5 needs at least 3 and survives losing 1."
+		"A drive you add later to a volume that already holds data becomes a &bhot spare&r: it steps in when another dies,"
+		"but adds no space. For more space, &bbuild another array&r."
+		"{\"text\": \"» Guide: storage\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:storage.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.40CB66236FE0CB8C.title: "Drives and RAID"
 	quest.43E7DFB78563428A.quest_desc: [
 		"An empty server does nothing: it needs a &bCPU&r, &bRAM&r, an &boperating system&r and &bdisks&r."
 		"Put the parts in the server and the server in the rack."
@@ -396,6 +458,12 @@
 		"With a &bbelt&r in hand, link two shafts: it carries items (and players)."
 	]
 	quest.44D13D28293ADB9A.title: "Conveyor"
+	quest.456238A521C9D1DA.quest_desc: [
+		"In a real datacenter, every outage ends in a &bpost-mortem&r: what happened, why, and what changes."
+		"This chapter starts empty. When something goes wrong, a quest shows up here to explain it."
+		"{\"text\": \"» Guide: incidents\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:incidents.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.456238A521C9D1DA.title: "Blameless Post-Mortems"
 	quest.46A24390F82ABD8C.quest_desc: [
 		"A &bMechanical Press&r over a depot or a belt makes sheets from ingots."
 		"&bIron sheets&r go into the datacenter's racks."
@@ -409,6 +477,14 @@
 		"Martian &bostrum&r opens the tier 3 rocket."
 	]
 	quest.48C80D9FAB135A32.title: "Ostrum"
+	quest.4941371BD58AD6C5.quest_desc: [
+		"Before you grow, do the sums. A &bCombustion Generator&r gives 60 FE/t and burns 1 coal every 80 s."
+		"Usage: controller 10, rack 5, each CPU 4 (Basic) · 8 (Pro) · 16 (Extreme), chiller 80, immersion tank 10 FE/t."
+		"The endgame needs ~640 cores: 400+ FE/t of IT alone. On coal that is 7+ generators and hundreds of coal an hour."
+		"Move to real power: a Powah &bReactor&r gives 1000 FE/t (Basic), the &bMagmator&r burns lava, and solar panels and geothermal are free. Datacenter cables take FE from other mods."
+		"{\"text\": \"» Guide: power\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:power.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.4941371BD58AD6C5.title: "Power Budget"
 	quest.4AC457398852A1D8.quest_desc: [
 		"The &bStock Keeper&r keeps quantities up and the &bLevel Emitter&r gives redstone when stock is low."
 	]
@@ -423,6 +499,8 @@
 		"The mode is &bCASUAL&r: a hot rack shuts down until it cools, losing nothing."
 		""
 		"The Manual (item) and JEI explain every block. Check this quest to start."
+		"Every quest links to the &bguide&r page that explains it; in the inventory, hold &bG&r over an item."
+		"{\"text\": \"» Guide: start here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:index.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
 	]
 	quest.4CCDA49060A81CA3.title: "Welcome to Uptime"
 	quest.4CD50573E3BC722D.quest_desc: [
@@ -445,6 +523,7 @@
 		"99.999% uptime: five minutes of downtime a year. Three Enterprise contracts at once."
 		"Contracts count only the cores of &bCompute&r servers (hypervisors at 75%), added up across the network."
 		"Three Enterprise contracts reserve 384 cores; the Mainframe wants 256 more: plan for &b640&r."
+		"{\"text\": \"» Guide: endgame\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:endgame.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
 	]
 	quest.4FE559E43F5228C6.title: "Five Nines"
 	quest.5101210367294D7B.quest_desc: [
@@ -475,6 +554,14 @@
 		"The &bOxygen Distributor&r fills a sealed room with air: the moon base becomes livable."
 	]
 	quest.547D07D2750247FB.title: "Air to Breathe"
+	quest.5491A5BA1A546D37.quest_desc: [
+		"Every contract &breserves cores&r of the servers running the &bcompute OS&r (a hypervisor counts 75 %),"
+		"added up across the network. Storage servers do not count."
+		"Basic 8 · Burst 16 · Business 32 · Enterprise 128 cores. CPU Basic 8 · Pro 16 · Extreme 64."
+		"If there are not enough cores, &bevery&r contract fails at once: add it up before you sign."
+		"{\"text\": \"» Guide: contracts and cores\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:contracts.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.5491A5BA1A546D37.title: "Counting Cores"
 	quest.5752333354EF5504.quest_desc: [
 		"Iron and gold in the orb make &bEnergized Steel&r, the base of the next tiers."
 	]
@@ -538,6 +625,13 @@
 		"&bWaystones&r appear in villages or can be crafted. Activate them and travel between them."
 	]
 	quest.642CAFC271AFF41B.title: "Waystone"
+	quest.6582601224AC8EBB.quest_desc: [
+		"Every die has a &bquality&r. The tester rolls its bin: the better the quality, the more Pro and Extreme come out."
+		"Quality comes from the mask, the clean room and the lens: with the &bEUV&r lens about 1 in 5 is Extreme."
+		"Weak chips are not wasted: they become controller chips or scrap that goes back into the chain."
+		"{\"text\": \"» Guide: chip fab\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:fab.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.6582601224AC8EBB.title: "Silicon Lottery"
 	quest.677016C39973D9A1.quest_desc: [
 		"Real power at last, and the vacuum tubes the datacenter will ask for."
 		"- First Power"
@@ -559,6 +653,7 @@
 		"The &bBilling Console&r takes hosting contracts. Customers pay every cycle"
 		"as long as the uptime SLA is met. Outages cost money."
 		"They pay in &bemeralds&r: look for emerald ore in the &bmountains&r."
+		"{\"text\": \"» Guide: contracts and SLA\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:contracts.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
 	]
 	quest.6B8E94EBCC625B09.title: "First Customers"
 	quest.6DB60C30A50DA458.quest_desc: [
@@ -595,6 +690,14 @@
 		"With &bsandpaper&r in hand (right-click), or in a Deployer, rose quartz gets polished."
 	]
 	quest.7680C7F3CD0A675B.title: "Sanded"
+	quest.7817CCAE816CA779.quest_desc: [
+		"The network &blost power&r: the controller stopped, the racks went down and contracts logged an outage."
+		"It is nearly always fuel running out or a hungry machine on the same grid."
+		"A &bBattery Bank&r buys time; one generator more lets it charge; and swap coal for power that does not run out."
+		"{\"text\": \"» Guide: power\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:power.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.7817CCAE816CA779.quest_subtitle: "Post-mortem"
+	quest.7817CCAE816CA779.title: "Lights Out"
 	quest.78257D65C424CD45.quest_desc: [
 		"&bFunnels&r put items on and take them off belts, depots and chests."
 	]
@@ -619,10 +722,26 @@
 		"Racks full of Extreme CPUs run hot: a chiller and an immersion tank before you boot them."
 	]
 	quest.7C06C279D086E22C.title: "Hyperscaler"
+	quest.7F1C8F81FDEEB823.quest_desc: [
+		"A customer &bcancelled&r after too many breaches. The contract is gone."
+		"Before you sign the next one: backup power, cooling with headroom and spare cores."
+		"{\"text\": \"» Guide: incidents\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:incidents.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.7F1C8F81FDEEB823.quest_subtitle: "Post-mortem"
+	quest.7F1C8F81FDEEB823.title: "Churn"
 	quest.7F1D087E13BE94E8.quest_desc: [
 		"Servers get hot. Without airflow the rack reaches &bcritical&r and shuts down."
 		"Each load settles at its own temperature: more CPUs run hotter, each fan brings it down."
 		"Add fans and leave room for the air to get out."
+		"{\"text\": \"» Guide: heat and cooling\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:heat.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
 	]
 	quest.7F1D087E13BE94E8.title: "Keep It Running"
+	quest.7F2CFFC448725708.quest_desc: [
+		"A contract &bfailed a cycle&r: the network was down or short of cores during the cycle."
+		"A clean cycle wipes an old breach; too many and the customer cancels."
+		"Check each contract's uptime on the console, and add up the cores they reserve."
+		"{\"text\": \"» Guide: contracts and SLA\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:contracts.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.7F2CFFC448725708.quest_subtitle: "Post-mortem"
+	quest.7F2CFFC448725708.title: "SLA Breach"
 }

@@ -1,7 +1,7 @@
 {
 	id: "44414FB670DDA70E"
 	group: "2723BDF75E6A1A59"
-	order_index: 20
+	order_index: 21
 	filename: "ap"
 	icon: {
 		id: "advancedperipherals:energy_detector"

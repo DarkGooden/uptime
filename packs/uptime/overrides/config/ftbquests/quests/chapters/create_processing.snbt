@@ -1,7 +1,7 @@
 {
 	id: "70294D325F656F7F"
 	group: "5BB0CD8EDA51BEA8"
-	order_index: 9
+	order_index: 10
 	filename: "create_processing"
 	icon: {
 		id: "create:crushing_wheel"

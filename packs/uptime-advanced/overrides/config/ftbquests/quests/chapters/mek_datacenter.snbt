@@ -1,7 +1,7 @@
 {
 	id: "06881F78801D48BA"
 	group: "5AE310D5B2FB2E69"
-	order_index: 13
+	order_index: 14
 	filename: "mek_datacenter"
 	icon: {
 		id: "mekanism:qio_drive_array"

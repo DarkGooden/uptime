@@ -8,12 +8,22 @@
 		count: 1
 	}
 	default_quest_shape: ""
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "35F20810B5FB924F"
+			linked_quest: "6D8C4DAD1396158A"
+			x: -0.875d
+			y: -4.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+	]
 	quests: [
 		{
 			id: "6B8E94EBCC625B09"
 			x: -2.625d
-			y: 0.0d
+			y: 1.5d
 			shape: "circle"
 			size: 1.0d
 			icon: {
@@ -46,7 +56,7 @@
 		{
 			id: "3D85CE665E11F5F3"
 			x: -0.875d
-			y: 0.0d
+			y: 3.0d
 			shape: "circle"
 			size: 1.0d
 			icon: {
@@ -91,7 +101,7 @@
 		{
 			id: "3C4C8FA2BF445895"
 			x: -2.625d
-			y: -1.5d
+			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
 			icon: {
@@ -125,9 +135,67 @@
 			]
 		}
 		{
+			id: "5491A5BA1A546D37"
+			x: -0.875d
+			y: 1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:cpu_basic"
+				count: 1
+			}
+			dependencies: [
+				"6B8E94EBCC625B09"
+			]
+			hide_until_deps_visible: true
+			optional: true
+			tasks: [
+				{
+					id: "636EF2144D585DA6"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "21D325AC33B761C3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "40CB66236FE0CB8C"
+			x: -0.875d
+			y: -3.0d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:hdd_drive"
+				count: 1
+			}
+			dependencies: [
+				"3C4C8FA2BF445895"
+			]
+			hide_until_deps_visible: true
+			optional: true
+			tasks: [
+				{
+					id: "65E44F2C9C13F79D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2540E30F88330DD6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
 			id: "44CBF777618C04B6"
 			x: -0.875d
-			y: -1.5d
+			y: 0.0d
 			shape: "rsquare"
 			size: 1.0d
 			icon: {
@@ -169,7 +237,7 @@
 		{
 			id: "4AC457398852A1D8"
 			x: 0.875d
-			y: -1.5d
+			y: 0.0d
 			shape: "rsquare"
 			size: 1.0d
 			icon: {
@@ -199,7 +267,7 @@
 		{
 			id: "2A1FD92535DFA022"
 			x: 2.625d
-			y: -1.5d
+			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
 			icon: {
@@ -244,7 +312,7 @@
 		{
 			id: "2B45DB342DAE7A2C"
 			x: 0.875d
-			y: 0.0d
+			y: 3.0d
 			shape: "circle"
 			size: 1.0d
 			icon: {
@@ -280,7 +348,7 @@
 		{
 			id: "2CA00B5183186403"
 			x: -0.875d
-			y: 1.5d
+			y: -1.5d
 			shape: "circle"
 			size: 1.0d
 			icon: {

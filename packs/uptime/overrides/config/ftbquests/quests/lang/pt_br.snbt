@@ -1,4 +1,7 @@
 {
+	chapter.09EA1A16294D0BFB.chapter_subtitle: [
+		"Objetivo: fazer os teus próprios CPUs, até ao Extreme"
+	]
 	chapter.09EA1A16294D0BFB.title: "3 · Fábrica de Chips"
 	chapter.0DC27BFA74045363.chapter_subtitle: [
 		"Create e Create: New Age a alimentar o datacenter."
@@ -8,7 +11,17 @@
 		"Viajar depressa entre bases."
 	]
 	chapter.0DC6243E5F3D91B1.title: "Waystones"
+	chapter.11C6A8973DA3F763.chapter_subtitle: [
+		"Objetivo: uma sala cheia e fresca a servir um contrato Enterprise"
+	]
 	chapter.11C6A8973DA3F763.title: "4 · Hyperscaler"
+	chapter.11E25B22BA27F538.chapter_subtitle: [
+		"Objetivo: aprender com cada falha: as quests aparecem quando a falha acontece"
+	]
+	chapter.11E25B22BA27F538.title: "Incidentes"
+	chapter.186E1AB5AFD7175A.chapter_subtitle: [
+		"Objetivo: chegar à rede a partir da Lua"
+	]
 	chapter.186E1AB5AFD7175A.title: "5 · Nuvem"
 	chapter.1DFA41EC6B0511EE.chapter_subtitle: [
 		"Do quartzo rosa ao braço mecânico."
@@ -34,6 +47,9 @@
 		"O caminho de todo o pack, estágio a estágio."
 	]
 	chapter.273264674C61AEF4.title: "Roteiro"
+	chapter.3E743DE62AEEA8CF.chapter_subtitle: [
+		"Objetivo: o Mainframe online e cinco noves durante um dia inteiro"
+	]
 	chapter.3E743DE62AEEA8CF.title: "6 · Fim de Jogo"
 	chapter.444AA28C4A7AB516.chapter_subtitle: [
 		"Pasta, orbe e cristais."
@@ -51,11 +67,17 @@
 		"Uma base na Lua e a viagem a Marte."
 	]
 	chapter.6DA11BF59729D7A8.title: "2 · Lua e Marte"
+	chapter.6FB51D13AE453242.chapter_subtitle: [
+		"Objetivo: clientes a pagar e a rede sempre com energia"
+	]
 	chapter.6FB51D13AE453242.title: "2 · Startup"
 	chapter.70294D325F656F7F.chapter_subtitle: [
 		"Mais lingotes por minério."
 	]
 	chapter.70294D325F656F7F.title: "3 · Processamento"
+	chapter.719A41C71BC88746.chapter_subtitle: [
+		"Objetivo: um servidor a correr, ligado ao terminal e fresco"
+	]
 	chapter.719A41C71BC88746.title: "1 · Garagem"
 	chapter.7A776C0CD65AF3C1.chapter_subtitle: [
 		"Armazenamento antes da rede do datacenter."
@@ -67,6 +89,13 @@
 	chapter_group.64A4C84C41F65FB9.title: "Ad Astra"
 	chapter_group.78721B1463D42BF6.title: "Logística"
 	file.0000000000000001.title: "Uptime"
+	quest.0504D57438EC97AD.quest_desc: [
+		"Os contratos pedem &bmais núcleos&r do que a rede tem: todos ficam em falha ao mesmo tempo."
+		"Só contam servidores com o &bSO de computação&r (hipervisores a 75 %). Tira um contrato ou monta mais servidores."
+		"{\"text\": \"» Guia: contratos e núcleos\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:contracts.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.0504D57438EC97AD.quest_subtitle: "Post-mortem"
+	quest.0504D57438EC97AD.title: "Vendido a Mais"
 	quest.06FA3806E6FCB3E5.quest_desc: [
 		"Apanha um blaze com um &bQueimador Vazio&r (no Nether) e põe-no por baixo da bacia."
 	]
@@ -79,6 +108,14 @@
 		"Clientes de &barmazenamento&r pagam pelo espaço livre que lhes guardas."
 	]
 	quest.07AE772E6608DAFB.title: "Armazenamento à Venda"
+	quest.0831249272EB72E3.quest_desc: [
+		"Um rack chegou a &b100 °C&r e ficou crítico: desligou-se para arrefecer."
+		"Só volta abaixo de &b70 °C&r. Cada carga estabiliza numa temperatura: mais CPUs aquecem mais."
+		"Ventoinhas viradas para a frente do rack, corredores fechados com painéis, e para racks cheios um chiller ou imersão."
+		"{\"text\": \"» Guia: calor e arrefecimento\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:heat.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.0831249272EB72E3.quest_subtitle: "Post-mortem"
+	quest.0831249272EB72E3.title: "Fuga Térmica"
 	quest.083968CE52C8247B.quest_desc: [
 		"Diamantes no orbe dão &bcristais nióticos&r; esmeraldas dão &bespirituosos&r. Cada um abre um tier."
 	]
@@ -160,6 +197,14 @@
 	]
 	quest.173DF65C6E56DC7E.quest_subtitle: "Estágio 5"
 	quest.173DF65C6E56DC7E.title: "Fábrica e Espaço"
+	quest.17423BB9226EEAF1.quest_desc: [
+		"Abre o rack e clica num servidor: o ecrã diz o que falta, por esta ordem:"
+		"placa-mãe → CPU → RAM → disco de arranque → sistema operativo → a instalar → &ba correr&r."
+		"O SO instala-se a partir da pen (que não se gasta) em 20 s, com o rack ligado e abaixo de crítico."
+		"LEDs: verde normal · laranja a partir de 70 °C (não aceita itens novos) · vermelho a piscar a 100 °C (crítico)."
+		"{\"text\": \"» Guia: servidores\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:servers.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.17423BB9226EEAF1.title: "Ler o Rack"
 	quest.1770E41554DFD071.quest_desc: [
 		"Aterra na &bLua&r."
 	]
@@ -197,6 +242,7 @@
 	quest.1B3ED3CBC6342078.title: "Tesouraria"
 	quest.1BEEFBA59E4CFEBF.quest_desc: [
 		"O &bForno de Arco&r (multibloco) transforma quartzo em silício metalúrgico."
+		"{\"text\": \"» Guia: multiblocos (em 3D)\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:multiblocks.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
 	]
 	quest.1BEEFBA59E4CFEBF.title: "Silício"
 	quest.1C8AFDB574ADD798.quest_desc: [
@@ -260,6 +306,7 @@
 		"Ventoinhas não chegam para muitos racks. &bChillers&r, &btanques de imersão&r ou uma"
 		"&btorre de arrefecimento&r levam o calor para fora."
 		"O chiller gasta água: uma &bfonte de água encostada&r enche-o sozinha (2 baldes nas pontas de um buraco 3×1 fazem uma fonte infinita)."
+		"{\"text\": \"» Guia: calor e arrefecimento\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:heat.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
 	]
 	quest.2598E55B2732FCD2.title: "Sangue Frio"
 	quest.26DC8081A0856169.quest_desc: [
@@ -290,6 +337,7 @@
 		"Liga-o ao &bcontrolador&r com um &bcabo de energia&r: através dos geradores não chega."
 		"Só carrega com o que sobra: precisa de mais geração do que a base gasta (um gerador a mais)."
 		"Sem energia, o terminal não abre: guarda algum combustível fora da rede para um apagão."
+		"{\"text\": \"» Guia: energia\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:power.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
 	]
 	quest.2CA00B5183186403.title: "Sem Interrupções"
 	quest.2D6C29C1693050D0.quest_desc: [
@@ -341,6 +389,13 @@
 		"Uma &bVentoinha&r sopra itens através de água (lava-os), lava (funde-os) ou fogo (assa-os)."
 	]
 	quest.35DB3DB9B82613B7.title: "Corrente de Ar"
+	quest.36B48F7CFB5C13C9.quest_desc: [
+		"O disco que meteste no array ficou como &bhot spare&r: o volume já tinha dados, por isso não cresce."
+		"O spare entra sozinho quando um disco morre. Para mais espaço, monta &boutro array&r."
+		"{\"text\": \"» Guia: armazenamento\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:storage.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.36B48F7CFB5C13C9.quest_subtitle: "Post-mortem"
+	quest.36B48F7CFB5C13C9.title: "Disco de Reserva"
 	quest.36D14FC551A7A7F7.quest_desc: [
 		"O SO &bHipervisor&r junta computação e armazenamento no mesmo servidor."
 	]
@@ -353,6 +408,7 @@
 		"Tudo no datacenter gasta FE. O &bGerador a Combustão&r queima carvão e chega para começar."
 		"Liga-o com &bCabo de Energia&r."
 		"O cabo leva cobre e alga seca ou &blã&r."
+		"{\"text\": \"» Guia: energia\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:power.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
 	]
 	quest.39ED11BDE7EFC0D3.title: "Primeira Energia"
 	quest.3B150625926B541A.quest_desc: [
@@ -361,8 +417,7 @@
 	quest.3B150625926B541A.title: "Enterprise"
 	quest.3C4C8FA2BF445895.quest_desc: [
 		"O &bStorage Array&r junta discos em RAID. Um disco que morre deixa de ser um desastre."
-		"O RAID5 pede &b3 discos&r. Discos que juntas depois a um volume com dados ficam como &bhot spares&r:"
-		"para mais espaço, monta outro array."
+		"{\"text\": \"» Guia: armazenamento\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:storage.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
 	]
 	quest.3C4C8FA2BF445895.title: "Redundância"
 	quest.3CFEBE3CDFBA6AB4.quest_desc: [
@@ -383,6 +438,13 @@
 		"O &bOrbe Energizante&r, com &bhastes energizantes&r viradas para ele, transforma itens com FE."
 	]
 	quest.3F61884DBAF3684B.title: "Energizar"
+	quest.40CB66236FE0CB8C.quest_desc: [
+		"Um array guarda os itens num &bvolume&r feito de vários discos. RAID5 pede pelo menos 3 e aguenta a morte de 1."
+		"Um disco que metes depois num volume que já tem dados fica como &bhot spare&r: entra sozinho quando outro morre,"
+		"mas não dá espaço. Para mais espaço, &bmonta outro array&r."
+		"{\"text\": \"» Guia: armazenamento\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:storage.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.40CB66236FE0CB8C.title: "Discos e RAID"
 	quest.43E7DFB78563428A.quest_desc: [
 		"Um servidor vazio não faz nada: precisa de &bCPU&r, &bRAM&r, &bsistema operativo&r e &bdiscos&r."
 		"Mete as peças no servidor e o servidor no rack."
@@ -396,6 +458,12 @@
 		"Com a &bpassadeira&r na mão, liga dois eixos: leva itens (e jogadores)."
 	]
 	quest.44D13D28293ADB9A.title: "Passadeira"
+	quest.456238A521C9D1DA.quest_desc: [
+		"Num datacenter a sério, cada falha acaba num &bpost-mortem&r: o que aconteceu, porquê, e o que muda."
+		"Este capítulo começa vazio. Quando algo correr mal, aparece aqui uma quest a explicar o que foi."
+		"{\"text\": \"» Guia: incidentes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:incidents.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.456238A521C9D1DA.title: "Post-Mortems sem Culpados"
 	quest.46A24390F82ABD8C.quest_desc: [
 		"A &bPrensa Mecânica&r sobre um depósito ou uma passadeira faz chapas a partir de lingotes."
 		"As &bchapas de ferro&r entram nos racks do datacenter."
@@ -409,6 +477,14 @@
 		"O &bostrum&r de Marte abre o foguetão de nível 3."
 	]
 	quest.48C80D9FAB135A32.title: "Ostrum"
+	quest.4941371BD58AD6C5.quest_desc: [
+		"Antes de crescer, faz as contas. Um &bGerador a Combustão&r dá 60 FE/t e queima 1 carvão a cada 80 s."
+		"Gastos: controlador 10, rack 5, cada CPU 4 (Basic) · 8 (Pro) · 16 (Extreme), chiller 80, tanque de imersão 10 FE/t."
+		"O fim de jogo pede ~640 núcleos: 400+ FE/t só de TI. A carvão são 7+ geradores e centenas de carvões por hora."
+		"Passa a energia a sério: um &bReator&r do Powah dá 1000 FE/t (Basic), o &bMagmator&r queima lava, e os painéis solares e a geotermia são grátis. Os cabos do datacenter aceitam FE de outros mods."
+		"{\"text\": \"» Guia: energia\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:power.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.4941371BD58AD6C5.title: "Orçamento de Energia"
 	quest.4AC457398852A1D8.quest_desc: [
 		"O &bStock Keeper&r mantém quantidades e o &bLevel Emitter&r dá redstone quando há pouco."
 	]
@@ -423,6 +499,8 @@
 		"O modo é &bCASUAL&r: um rack quente desliga-se até arrefecer, sem perder nada."
 		""
 		"O Manual (item) e o JEI explicam cada bloco. Marca esta quest para começar."
+		"Cada quest tem um link para a página do &bguia&r que explica o assunto; no inventário, segura &bG&r sobre um item."
+		"{\"text\": \"» Guia: começar aqui\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:index.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
 	]
 	quest.4CCDA49060A81CA3.title: "Bem-vindo ao Uptime"
 	quest.4CD50573E3BC722D.quest_desc: [
@@ -445,6 +523,7 @@
 		"99,999% de uptime: cinco minutos de falha por ano. Três contratos Enterprise ao mesmo tempo."
 		"Os contratos só contam núcleos de servidores &bCompute&r (hipervisores a 75%), somados em toda a rede."
 		"Três Enterprise reservam 384 núcleos; o Mainframe pede mais 256: planeia &b640&r."
+		"{\"text\": \"» Guia: fim de jogo\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:endgame.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
 	]
 	quest.4FE559E43F5228C6.title: "Cinco Noves"
 	quest.5101210367294D7B.quest_desc: [
@@ -475,6 +554,14 @@
 		"O &bDistribuidor de Oxigénio&r enche de ar uma sala fechada: a base lunar fica habitável."
 	]
 	quest.547D07D2750247FB.title: "Ar para Respirar"
+	quest.5491A5BA1A546D37.quest_desc: [
+		"Cada contrato &breserva núcleos&r dos servidores com o &bSO de computação&r (um hipervisor conta 75 %),"
+		"somados em toda a rede. Os servidores de armazenamento não contam."
+		"Básico 8 · Burst 16 · Business 32 · Enterprise 128 núcleos. CPU Basic 8 · Pro 16 · Extreme 64."
+		"Se os núcleos não chegam, &btodos&r os contratos falham ao mesmo tempo: soma antes de assinar."
+		"{\"text\": \"» Guia: contratos e núcleos\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:contracts.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.5491A5BA1A546D37.title: "Contar Núcleos"
 	quest.5752333354EF5504.quest_desc: [
 		"Ferro e ouro no orbe dão &bAço Energizado&r, a base dos tiers seguintes."
 	]
@@ -538,6 +625,13 @@
 		"As &bwaystones&r aparecem nas aldeias ou fazem-se. Ativa-as e viaja entre elas."
 	]
 	quest.642CAFC271AFF41B.title: "Waystone"
+	quest.6582601224AC8EBB.quest_desc: [
+		"Cada die tem uma &bqualidade&r. O testador sorteia o bin: quanto melhor a qualidade, mais Pro e Extreme saem."
+		"A qualidade vem da máscara, da sala limpa e da lente: com a lente &bEUV&r um Extreme sai ~1 vez em 5."
+		"Os chips fracos não se perdem: viram controller chips ou sucata que volta à cadeia."
+		"{\"text\": \"» Guia: fábrica de chips\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:fab.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.6582601224AC8EBB.title: "Lotaria do Silício"
 	quest.677016C39973D9A1.quest_desc: [
 		"A primeira energia a sério, e as válvulas que o datacenter vai pedir."
 		"- Primeira Energia"
@@ -559,6 +653,7 @@
 		"A &bConsola de Faturação&r aceita contratos de alojamento. Os clientes pagam a cada ciclo"
 		"enquanto o SLA de uptime for cumprido. Falhas custam dinheiro."
 		"Pagam em &besmeraldas&r: procura minério de esmeralda nas &bmontanhas&r."
+		"{\"text\": \"» Guia: contratos e SLA\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:contracts.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
 	]
 	quest.6B8E94EBCC625B09.title: "Primeiros Clientes"
 	quest.6DB60C30A50DA458.quest_desc: [
@@ -595,6 +690,14 @@
 		"Com &blixa&r na mão (botão direito), ou num Deployer, o quartzo rosa fica polido."
 	]
 	quest.7680C7F3CD0A675B.title: "Lixado"
+	quest.7817CCAE816CA779.quest_desc: [
+		"A rede ficou &bsem energia&r: o controlador parou, os racks desligaram e os contratos contaram uma falha."
+		"Quase sempre é combustível a acabar ou uma máquina gulosa ligada à mesma rede."
+		"Um &bBanco de Baterias&r dá autonomia; um gerador a mais deixa-o carregar; e troca o carvão por energia que não acaba."
+		"{\"text\": \"» Guia: energia\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:power.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.7817CCAE816CA779.quest_subtitle: "Post-mortem"
+	quest.7817CCAE816CA779.title: "Apagão"
 	quest.78257D65C424CD45.quest_desc: [
 		"&bFunis&r põem e tiram itens de passadeiras, depósitos e baús."
 	]
@@ -619,10 +722,26 @@
 		"Racks cheios de CPUs Extreme aquecem muito: chiller e tanque de imersão antes de os ligar."
 	]
 	quest.7C06C279D086E22C.title: "Hyperscaler"
+	quest.7F1C8F81FDEEB823.quest_desc: [
+		"Um cliente &bcancelou&r o contrato depois de demasiadas falhas. O contrato perdeu-se."
+		"Antes de assinar o próximo: energia de reserva, arrefecimento com margem e núcleos a sobrar."
+		"{\"text\": \"» Guia: incidentes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:incidents.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.7F1C8F81FDEEB823.quest_subtitle: "Post-mortem"
+	quest.7F1C8F81FDEEB823.title: "Cliente Perdido"
 	quest.7F1D087E13BE94E8.quest_desc: [
 		"Servidores aquecem. Sem ventilação o rack chega a &bcrítico&r e desliga-se."
 		"Cada carga estabiliza numa temperatura: mais CPUs aquecem mais, cada ventoinha baixa-a."
 		"Põe ventoinhas e deixa espaço para o ar sair."
+		"{\"text\": \"» Guia: calor e arrefecimento\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:heat.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
 	]
 	quest.7F1D087E13BE94E8.title: "Mantém-no a Funcionar"
+	quest.7F2CFFC448725708.quest_desc: [
+		"Um contrato &bfalhou um ciclo&r: a rede esteve em baixo ou faltaram núcleos durante o ciclo."
+		"Um ciclo limpo apaga uma falha antiga; falhas a mais e o cliente cancela."
+		"Vê na consola o uptime de cada contrato, e soma os núcleos que reservam."
+		"{\"text\": \"» Guia: contratos e SLA\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:contracts.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.7F2CFFC448725708.quest_subtitle: "Post-mortem"
+	quest.7F2CFFC448725708.title: "Falha de SLA"
 }

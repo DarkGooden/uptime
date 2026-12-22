@@ -1,7 +1,7 @@
 {
 	id: "422EB1D3BE521CEA"
 	group: "5AE310D5B2FB2E69"
-	order_index: 12
+	order_index: 13
 	filename: "mek_power"
 	icon: {
 		id: "mekanismgenerators:fission_reactor_casing"

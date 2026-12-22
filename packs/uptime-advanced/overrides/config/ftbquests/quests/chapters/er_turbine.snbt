@@ -1,7 +1,7 @@
 {
 	id: "0A89726661716E38"
 	group: "34B43C3F58073AE5"
-	order_index: 18
+	order_index: 19
 	filename: "er_turbine"
 	icon: {
 		id: "bigreactors:reinforced_turbinecontroller"

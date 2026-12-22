@@ -1,7 +1,7 @@
 {
 	id: "046E6776C99E7FBA"
 	group: "5AE310D5B2FB2E69"
-	order_index: 11
+	order_index: 12
 	filename: "mek_ore"
 	icon: {
 		id: "mekanism:purification_chamber"

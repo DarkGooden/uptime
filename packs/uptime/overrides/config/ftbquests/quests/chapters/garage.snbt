@@ -301,6 +301,35 @@
 			]
 		}
 		{
+			id: "17423BB9226EEAF1"
+			x: 1.75d
+			y: 1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:server_1u"
+				count: 1
+			}
+			dependencies: [
+				"4C95D7FB96C09DBB"
+			]
+			hide_until_deps_visible: true
+			optional: true
+			tasks: [
+				{
+					id: "1269B98A868010E7"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1952389E64748488"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
 			id: "09392AE1BC2A3931"
 			x: 5.25d
 			y: 0.0d

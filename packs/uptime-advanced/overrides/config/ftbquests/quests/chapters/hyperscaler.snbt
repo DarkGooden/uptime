@@ -8,7 +8,26 @@
 		count: 1
 	}
 	default_quest_shape: ""
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "6AC4D432540FF139"
+			linked_quest: "76A12B2B23211A4F"
+			x: -3.5d
+			y: 3.0d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			id: "518ABF6B3E2A1969"
+			linked_quest: "6B1A6A16BD40D79D"
+			x: -3.5d
+			y: 4.5d
+			shape: ""
+			size: 1.0d
+			hide_dependency_lines: true
+		}
+	]
 	quests: [
 		{
 			id: "2598E55B2732FCD2"
@@ -37,6 +56,35 @@
 					id: "2B2784FEA508D22C"
 					type: "xp_levels"
 					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "4941371BD58AD6C5"
+			x: -3.5d
+			y: 1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:combustion_generator"
+				count: 1
+			}
+			dependencies: [
+				"2598E55B2732FCD2"
+			]
+			hide_until_deps_visible: true
+			optional: true
+			tasks: [
+				{
+					id: "4B0BF1A606FC974D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1586586499F0403B"
+					type: "xp_levels"
+					xp_levels: 10
 				}
 			]
 		}
@@ -79,7 +127,7 @@
 		{
 			id: "2D6C29C1693050D0"
 			x: -3.5d
-			y: 1.5d
+			y: -1.5d
 			shape: "circle"
 			size: 1.0d
 			icon: {
@@ -187,7 +235,7 @@
 		{
 			id: "36D14FC551A7A7F7"
 			x: 1.75d
-			y: -1.5d
+			y: 1.5d
 			shape: "circle"
 			size: 1.0d
 			icon: {

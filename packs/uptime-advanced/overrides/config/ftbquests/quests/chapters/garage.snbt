@@ -13,7 +13,7 @@
 		{
 			id: "4CCDA49060A81CA3"
 			x: -6.125d
-			y: -0.75d
+			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
 			icon: {
@@ -40,7 +40,7 @@
 		{
 			id: "39ED11BDE7EFC0D3"
 			x: -4.375d
-			y: -0.75d
+			y: 0.0d
 			shape: "rsquare"
 			size: 1.0d
 			icon: {
@@ -85,7 +85,7 @@
 		{
 			id: "1C8AFDB574ADD798"
 			x: -2.625d
-			y: -0.75d
+			y: 0.0d
 			shape: "rsquare"
 			size: 1.0d
 			icon: {
@@ -148,7 +148,7 @@
 		{
 			id: "2D4EE80BA090837F"
 			x: -0.875d
-			y: -0.75d
+			y: 0.0d
 			shape: "rsquare"
 			size: 1.0d
 			icon: {
@@ -190,7 +190,7 @@
 		{
 			id: "45F934E151630E67"
 			x: 0.875d
-			y: -0.75d
+			y: 0.0d
 			shape: "rsquare"
 			size: 1.0d
 			icon: {
@@ -226,7 +226,7 @@
 		{
 			id: "7311006C33AC0C9E"
 			x: 2.625d
-			y: -0.75d
+			y: 0.0d
 			shape: "gear"
 			size: 1.25d
 			icon: {
@@ -261,7 +261,7 @@
 		{
 			id: "256E71924ED0AD9E"
 			x: 4.375d
-			y: 0.75d
+			y: 1.5d
 			shape: "circle"
 			size: 1.0d
 			icon: {
@@ -297,7 +297,7 @@
 		{
 			id: "09392AE1BC2A3931"
 			x: 6.125d
-			y: 0.75d
+			y: 1.5d
 			shape: "circle"
 			size: 1.0d
 			icon: {
@@ -330,7 +330,7 @@
 		{
 			id: "4C95D7FB96C09DBB"
 			x: 4.375d
-			y: -0.75d
+			y: 0.0d
 			shape: "rsquare"
 			size: 1.0d
 			icon: {
@@ -361,9 +361,38 @@
 			]
 		}
 		{
+			id: "17423BB9226EEAF1"
+			x: 6.125d
+			y: -1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:server_1u"
+				count: 1
+			}
+			dependencies: [
+				"4C95D7FB96C09DBB"
+			]
+			hide_until_deps_visible: true
+			optional: true
+			tasks: [
+				{
+					id: "1269B98A868010E7"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1952389E64748488"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
 			id: "7F1D087E13BE94E8"
 			x: 6.125d
-			y: -0.75d
+			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
 			icon: {

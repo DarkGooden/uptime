@@ -11,7 +11,7 @@ Dois modpacks para **Minecraft 1.21.1 / NeoForge** construídos à volta do [Adv
 | Logística | Pipez | XNet |
 | Integração (KubeJS) | Racks com chapas de ferro do Create, controlador com um tubo eletrónico | Nos dois sentidos: o datacenter precisa de aço e de circuitos do Mekanism, e os computadores dos outros mods precisam de chips do datacenter (ver [Integração](#integração-uptime-advanced)) |
 | Economia | Contratos pagam o triplo; sem mapeamento SAN obrigatório | Contratos pagam o dobro; ventoinhas com metade do efeito (um rack cheio precisa de 5 ou de um chiller) |
-| Quests (FTB Quests) | 112: o Roteiro (6 estágios) e 19 capítulos em 5 grupos: Advanced Datacenter, Create, Powah, Ad Astra, Logística | 137: o Roteiro (7 estágios) e 25 capítulos em 9 grupos: Advanced Datacenter, Immersive Engineering, Mekanism, Modern Industrialization, Oritech, Extreme Reactors, Computadores, Ad Astra, Logística |
+| Quests (FTB Quests) | 127: o Roteiro (6 estágios) e 20 capítulos em 5 grupos: Advanced Datacenter, Create, Powah, Ad Astra, Logística | 152: o Roteiro (7 estágios) e 26 capítulos em 9 grupos: Advanced Datacenter, Immersive Engineering, Mekanism, Modern Industrialization, Oritech, Extreme Reactors, Computadores, Ad Astra, Logística |
 | Computadores | (sem CC: Tweaked: a versão da CurseForge não funciona com o Create 6) | CC: Tweaked + Advanced Peripherals, XNet |
 | Em ambos | Ad Astra, Storage Drawers, Sophisticated Backpacks, JEI, Jade, Sodium + Iris | |
 
@@ -81,7 +81,7 @@ Por exemplo: *"joga o Uptime desde o início até teres o primeiro rack a funcio
 - `playtest.js`: o teste de jogo simulado (só para o `test_boot.sh --playtest`, não vai nos packs).
 - `quests_en.py`: o inglês das descrições mais antigas, linha a linha (as novas têm o inglês ao lado do português).
 - `questbook.py`: o aspeto do livro de quests. Pega no tema do FTB Quests, troca as cores pelas dos ecrãs do mod (painéis ardósia escuros, destaque azul, verde para o que está feito) e desenha o fundo do mapa como chão técnico de datacenter, em `shared/kubejs/assets/`. Corre outra vez depois de atualizar o FTB Quests.
-- `preview_quests.sh <pack> [quest ...]`: tira capturas do livro de quests sem jogar (um cliente do pack, com algumas quests feitas para se verem todos os estados) em `test/<pack>-client/screenshots/`. Serve para ver mudanças ao tema ou à arrumação. As capturas saem em inglês; `LANG_CODE=pt_pt` mostra o livro em português, e `STAGES_DONE=N` faz os primeiros N estágios, como um jogador, para ver que capítulos já abriram.
+- `preview_quests.sh <pack> [quest ...]`: tira capturas do livro de quests sem jogar (um cliente do pack, com algumas quests feitas para se verem todos os estados) em `test/<pack>-client/screenshots/`. Serve para ver mudanças ao tema ou à arrumação. As capturas saem em inglês; `LANG_CODE=pt_pt` mostra o livro em português, e `STAGES_DONE=N` faz os primeiros N estágios, como um jogador, para ver que capítulos já abriram. `GUIDE="index heat"` também abre essas páginas do guia do mod, `WORLD=<pasta>` joga uma cópia de outro mundo e `RUN_FILE=<ficheiro>` corre comandos no servidor antes das capturas (o `tools/incidents.txt` provoca os seis incidentes no mundo do playtest 6).
 - `art.py`: gera `art/<pack>/icon.png` (ícone 512×512, desenhado com as texturas do mod) e `art/<pack>/gallery/` (capturas do mod com o nome do pack), para a página da CurseForge.
 - `shared/`: ficheiros comuns aos dois packs: o tema do livro de quests e `config/ftbquests-client.snbt`, com a lista de capítulos sempre aberta à esquerda (`chapter_panel_pinned`).
 
@@ -93,9 +93,20 @@ No topo do livro está o **Roteiro**: uma coluna por estágio (Uptime: Era Mecâ
 
 Os capítulos **abrem-se à medida que se joga**: as primeiras quests de um capítulo ficam escondidas até as dependências estarem feitas, e o resto do capítulo aparece com elas. Um capítulo cujas primeiras quests não dependem de nada abre logo, ou abre com um estágio (`opens` no `STAGES` do `quests.py`: por exemplo o Powah abre com a Era Mecânica e a Fábrica de Chips com a Garagem). Não há itens bloqueados: os estágios só arrumam o livro.
 
-- **Advanced Datacenter:** Garagem → Startup → Fábrica de Chips → Hyperscaler → Nuvem → Fim de Jogo.
+- **Advanced Datacenter:** Garagem → Startup → Fábrica de Chips → Hyperscaler → Nuvem → Fim de Jogo, e **Incidentes**.
 - **Uptime:** Create (Primeiros Passos, Latão e Eletrónica, Processamento, Logística, Energia), Powah (Básico, Geração), Ad Astra (Foguetões, Lua e Marte) e Logística (Pipez, Storage Drawers, mochilas, Waystones).
 - **Uptime Advanced:** Immersive Engineering (Aço, Energia, Indústria), Mekanism (Início, Minério, Geração, Datacenter), Modern Industrialization (Vapor, Elétrica), Oritech, Extreme Reactors (Reator, Turbina), Computadores (CC: Tweaked, Advanced Peripherals, XNet), Ad Astra e Logística.
+
+### Como o livro guia o jogador
+
+O datacenter é um mod novo e com muitas peças, por isso o livro ensina-o aos poucos, como fazem os modpacks de progressão (Create: Above and Beyond, GregTech: New Horizons):
+
+- **Um objetivo por capítulo**: a primeira quest de cada capítulo diz o que se vai construir e porquê.
+- **Quests de lição** (opcionais): explicam uma ideia sem pedir itens (ler os LEDs de um rack, o corredor frio e o quente, o PUE) e confirmam-se com um clique.
+- **Ligações ao guia do mod**: as descrições têm links que abrem a página certa do guia do Advanced Datacenter (GuideME, com cenas 3D). A tecla **G** num item do mod faz o mesmo.
+- **Pontes entre mods**: quests que mostram onde outro mod resolve um problema do datacenter (no Uptime, o Furnator e o reator do Powah para a energia do datacenter; no Advanced, o gerador termoelétrico do Mekanism, o Extreme Reactors e a fissão), e recompensas que dão a peça difícil do passo seguinte (o foguetão dá a plataforma de lançamento).
+- **Quests escondidas**: o que vem depois fica invisível até ser preciso, para o livro não assustar no início.
+- **Incidentes**: um capítulo de post-mortems. Cada quest abre quando o problema acontece pela primeira vez (um rack sobreaquecido, um apagão, uma falha de SLA, um cliente que cancela, núcleos a menos, um disco que fica de reserva), através dos avanços escondidos do mod, e explica o que correu mal e como evitar.
 
 A arrumação de cada capítulo é automática (`layout()` no `quests.py`), a partir das dependências: uma coluna por passo, o caminho mais comprido numa linha a direito ao centro, os ramos que alimentam esse caminho por cima e os outros por baixo. A forma diz o tipo de quest: **hexágono** para o início e o fim do capítulo, **engrenagem** para uma máquina multibloco, **quadrado** para o caminho principal e **círculo** para os ramos.
 

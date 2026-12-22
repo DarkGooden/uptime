@@ -1,0 +1,17 @@
+# Causes the six incidents near a real player in the playtest 6 world (preview_quests.sh RUN_FILE), one every 2 s.
+gamemode creative @a
+tp @a 1 68 35
+say start
+data merge block -1 67 31 {Items:[{count:1,Slot:0b,id:"datacenter:contract_enterprise",components:{"datacenter:contract":{seconds:1199,up:0,breaches:2}}}]}
+data merge block -1 67 31 {Items:[{count:1,Slot:0b,id:"datacenter:contract_enterprise"},{count:1,Slot:1b,id:"datacenter:contract_enterprise"},{count:1,Slot:2b,id:"datacenter:contract_enterprise"},{count:1,Slot:3b,id:"datacenter:contract_enterprise"},{count:1,Slot:4b,id:"datacenter:contract_enterprise"},{count:1,Slot:5b,id:"datacenter:contract_enterprise"},{count:1,Slot:6b,id:"datacenter:contract_enterprise"},{count:1,Slot:7b,id:"datacenter:contract_enterprise"},{count:1,Slot:8b,id:"datacenter:contract_enterprise"}]}
+data modify block -2 68 29 bays.Items append value {count:1,Slot:11,id:"datacenter:hdd_drive"}
+data merge block 0 67 30 {temperature:120.0d}
+data merge block -2 67 30 {energy:0}
+say checks
+execute if entity @p[advancements={datacenter:incident_breach=true}] run say HAS breach
+execute if entity @p[advancements={datacenter:incident_cancelled=true}] run say HAS cancelled
+execute if entity @p[advancements={datacenter:incident_no_cores=true}] run say HAS no_cores
+execute if entity @p[advancements={datacenter:incident_spare=true}] run say HAS spare
+execute if entity @p[advancements={datacenter:incident_overheat=true}] run say HAS overheat
+execute if entity @p[advancements={datacenter:incident_blackout=true}] run say HAS blackout
+say end

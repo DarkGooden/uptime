@@ -1,7 +1,7 @@
 {
 	id: "58298C42ED557E75"
 	group: "64A4C84C41F65FB9"
-	order_index: 14
+	order_index: 15
 	filename: "astra_rockets"
 	icon: {
 		id: "ad_astra:tier_1_rocket"
@@ -213,6 +213,14 @@
 			rewards: [
 				{
 					id: "56D387C90F43006F"
+					type: "item"
+					item: {
+						id: "ad_astra:launch_pad"
+						count: 1
+					}
+				}
+				{
+					id: "53661C7DA9A81061"
 					type: "xp_levels"
 					xp_levels: 20
 				}

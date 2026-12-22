@@ -14,7 +14,7 @@ Usage: python quests.py   (build.py runs it too)
 import hashlib, json, os, re, shutil, sys
 
 from quests_en import EN
-from quests_lib import item, adv, dim, check, give, xp, q, ch, group
+from quests_lib import item, adv, dim, check, give, xp, q, ch, group, guide, chapter_goal
 import quests_mods as mods
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -25,6 +25,21 @@ X_STEP, Y_STEP = 1.75, 1.5  # grid units between two columns, two rows
 SHAPE = {"milestone": ("hexagon", 1.5), "machine": ("gear", 1.25), "main": ("rsquare", 1.0), "side": ("circle", 1.0)}
 
 # ---- chapters ----------------------------------------------------------------------------------------------------
+# Each datacenter chapter says, under its title, the one goal it is for (the way Create: Above and Beyond's chapters
+# each have one aim). Side quests marked optional are lessons: a checkmark that explains one idea before it bites.
+
+GOAL_GARAGE = chapter_goal("um servidor a correr, ligado ao terminal e fresco", "one server running, on a terminal, kept cool")
+GOAL_STARTUP = chapter_goal("clientes a pagar e a rede sempre com energia", "paying customers and a network that never loses power")
+GOAL_FAB = chapter_goal("fazer os teus próprios CPUs, até ao Extreme", "make your own CPUs, up to Extreme")
+GOAL_HYPER = chapter_goal("uma sala cheia e fresca a servir um contrato Enterprise", "a full, cool hall serving an Enterprise contract")
+GOAL_CLOUD = chapter_goal("chegar à rede a partir da Lua", "reach the network from the Moon")
+GOAL_END = chapter_goal("o Mainframe online e cinco noves durante um dia inteiro", "the Mainframe online and five nines for a whole day")
+GOAL_INCIDENTS = chapter_goal("aprender com cada falha: as quests aparecem quando a falha acontece",
+                              "learn from every outage: the quests show up when it happens")
+
+# where the datacenter needs another mod, that mod's quest shows in the datacenter chapter as a link
+POWER_LINKS = {False: [("furnator", "ups"), ("reactor", "lesson_power"), ("magmator", "lesson_power")],
+               True: [("thermoelectric", "ups"), ("bigreactor", "lesson_power"), ("fission", "lesson_power")]}
 
 def server_quests(hard, pos, deps):
     """The first server and its parts. In REALISTIC recipes (Uptime Advanced) CPUs come out of the Chip Tester, so these
@@ -50,7 +65,7 @@ def server_quests(hard, pos, deps):
 def garage(hard):
     if hard:
         return garage_hard()
-    return ch("garage", "1 · Garagem", "1 · Garage", "datacenter:server_rack", [
+    return ch("garage", "1 · Garagem", "1 · Garage", "datacenter:server_rack", sub=GOAL_GARAGE, quests=[
         q("welcome", (0, 0), "datacenter:manual", "Welcome to Uptime", "Bem-vindo ao Uptime",
           ["Constróis um **datacenter a sério**: racks, servidores, energia, calor e clientes que pagam.",
            "",
@@ -58,11 +73,15 @@ def garage(hard):
            ("um rack quente corrompe dados e queima peças, e os clientes saem à 2.ª falha."
             if hard else "um rack quente desliga-se até arrefecer, sem perder nada."),
            "",
-           "O Manual (item) e o JEI explicam cada bloco. Marca esta quest para começar."],
+           "O Manual (item) e o JEI explicam cada bloco. Marca esta quest para começar.",
+           ("Cada quest tem um link para a página do **guia** que explica o assunto; no inventário, segura **G** sobre um item.",
+            "Every quest links to the **guide** page that explains it; in the inventory, hold **G** over an item."),
+           guide("index", "começar aqui", "start here")],
           [check()], rewards=[give("datacenter:manual")]),
         q("power", (2, 0), "datacenter:combustion_generator", "First Power", "Primeira Energia",
           ["Tudo no datacenter gasta FE. O **Gerador a Combustão** queima carvão e chega para começar.",
-           "Liga-o com **Cabo de Energia**.", "O cabo leva cobre e alga seca ou **lã**."],
+           "Liga-o com **Cabo de Energia**.", "O cabo leva cobre e alga seca ou **lã**.",
+           guide("power", "energia", "power")],
           [item("datacenter:combustion_generator"), item("datacenter:power_cable", 8)], ["welcome"],
           [give("minecraft:coal", 32)]),
         q("controller", (4, 0), "datacenter:controller", "The Controller", "O Controlador",
@@ -79,6 +98,17 @@ def garage(hard):
           ["Um **Rack** leva até 8 servidores. Cada servidor precisa de energia e arrefecimento."],
           [item("datacenter:server_rack")], ["controller", "press"], [xp(5)]),
         *server_quests(False, (8, 0), ["rack"]),
+        q("lesson_rack", (7, 3), "datacenter:server_1u", "Reading the Rack", "Ler o Rack",
+          [("Abre o rack e clica num servidor: o ecrã diz o que falta, por esta ordem:",
+            "Open the rack and click a server: the screen says what is missing, in this order:"),
+           ("placa-mãe → CPU → RAM → disco de arranque → sistema operativo → a instalar → **a correr**.",
+            "motherboard → CPU → RAM → boot drive → operating system → installing → **running**."),
+           ("O SO instala-se a partir da pen (que não se gasta) em 20 s, com o rack ligado e abaixo de crítico.",
+            "The OS installs from the USB stick (which is not used up) in 20 s, with the rack powered and not critical."),
+           ("LEDs: verde normal · laranja a partir de 70 °C (não aceita itens novos) · vermelho a piscar a 100 °C (crítico).",
+            "LEDs: green normal · orange from 70 °C (takes no new items) · blinking red at 100 °C (critical)."),
+           guide("servers", "servidores", "servers")],
+          [check()], ["rack"], [xp(5)], optional=True),
         q("terminal", (6, 2), "datacenter:terminal", "Single Pane of Glass", "Painel Único",
           ["O **Terminal** mostra tudo o que está guardado nos discos da rede. Pesquisa, tira e põe.",
            "Só funciona com núcleos de computação na rede (um servidor com o SO de computação)."],
@@ -86,7 +116,8 @@ def garage(hard):
         q("cooling", (10, 0), "datacenter:cooling_fan", "Keep It Running", "Mantém-no a Funcionar",
           ["Servidores aquecem. Sem ventilação o rack chega a **crítico** e desliga-se.",
            "Cada carga estabiliza numa temperatura: mais CPUs aquecem mais, cada ventoinha baixa-a.",
-           "Põe ventoinhas e deixa espaço para o ar sair."],
+           "Põe ventoinhas e deixa espaço para o ar sair.",
+           guide("heat", "calor e arrefecimento", "heat and cooling")],
           [item("datacenter:cooling_fan", 2)], ["server"], [xp(5)]),
     ])
 
@@ -101,18 +132,22 @@ def workshop(pos, deps, sub=None):
 
 def garage_hard():
     """REALISTIC recipes: circuit boards come out of the Chemical Reactor, so the machines come before the network."""
-    return ch("garage", "1 · Garagem", "1 · Garage", "datacenter:server_rack", [
+    return ch("garage", "1 · Garagem", "1 · Garage", "datacenter:server_rack", sub=GOAL_GARAGE, quests=[
         q("welcome", (0, 0), "datacenter:manual", "Welcome to Uptime", "Bem-vindo ao Uptime",
           ["Constróis um **datacenter a sério**: racks, servidores, energia, calor e clientes que pagam.",
            "",
            "O modo é **HARDCORE**: um rack quente corrompe dados e queima peças, e os clientes saem à 2.ª falha.",
            "As receitas são **realistas**: placas, CPUs, RAM e discos só saem das máquinas.",
            "",
-           "O Manual (item) e o JEI explicam cada bloco. Marca esta quest para começar."],
+           "O Manual (item) e o JEI explicam cada bloco. Marca esta quest para começar.",
+           ("Cada quest tem um link para a página do **guia** que explica o assunto; no inventário, segura **G** sobre um item.",
+            "Every quest links to the **guide** page that explains it; in the inventory, hold **G** over an item."),
+           guide("index", "começar aqui", "start here")],
           [check()], rewards=[give("datacenter:manual")]),
         q("power", (2, 0), "datacenter:combustion_generator", "First Power", "Primeira Energia",
           ["Tudo gasta FE. O **Gerador a Combustão** queima carvão e chega para começar.",
-           "Liga-o às máquinas com **Cabo de Energia**.", "O cabo leva cobre e alga seca ou **lã**."],
+           "Liga-o às máquinas com **Cabo de Energia**.", "O cabo leva cobre e alga seca ou **lã**.",
+           guide("power", "energia", "power")],
           [item("datacenter:combustion_generator"), item("datacenter:power_cable", 8)], ["welcome"],
           [give("minecraft:coal", 32)]),
         workshop((4, 0), ["power"]),
@@ -137,10 +172,22 @@ def garage_hard():
         q("rack", (10, 2), "datacenter:server_rack", "Server Rack", "Rack de Servidores",
           ["Um **Rack** leva até 8 servidores. Os servidores e as peças fazem-se no capítulo 3."],
           [item("datacenter:server_rack")], ["controller"], [xp(5)]),
+        q("lesson_rack", (7, 3), "datacenter:server_1u", "Reading the Rack", "Ler o Rack",
+          [("Abre o rack e clica num servidor: o ecrã diz o que falta, por esta ordem:",
+            "Open the rack and click a server: the screen says what is missing, in this order:"),
+           ("placa-mãe → CPU → RAM → disco de arranque → sistema operativo → a instalar → **a correr**.",
+            "motherboard → CPU → RAM → boot drive → operating system → installing → **running**."),
+           ("O SO instala-se a partir da pen (que não se gasta) em 20 s, com o rack ligado e abaixo de crítico.",
+            "The OS installs from the USB stick (which is not used up) in 20 s, with the rack powered and not critical."),
+           ("LEDs: verde normal · laranja a partir de 70 °C (não aceita itens novos) · vermelho a piscar a 100 °C (crítico).",
+            "LEDs: green normal · orange from 70 °C (takes no new items) · blinking red at 100 °C (critical)."),
+           guide("servers", "servidores", "servers")],
+          [check()], ["rack"], [xp(5)], optional=True),
         q("cooling", (12, 2), "datacenter:cooling_fan", "Keep It Running", "Mantém-no a Funcionar",
           ["Servidores aquecem. Sem ventilação o rack chega a **crítico** e queima peças.",
            "Cada carga estabiliza numa temperatura: mais CPUs aquecem mais, cada ventoinha baixa-a.",
-           "Põe ventoinhas e deixa espaço para o ar sair."],
+           "Põe ventoinhas e deixa espaço para o ar sair.",
+           guide("heat", "calor e arrefecimento", "heat and cooling")],
           [item("datacenter:cooling_fan", 2)], ["rack"], [xp(5)]),
     ])
 
@@ -148,11 +195,13 @@ def garage_hard():
 def startup(hard):
     k = 2 if hard else 1
     first = "parts" if hard else "terminal"  # a server with parts, in the garage or (Advanced) in the chip fab
-    return ch("startup", "2 · Startup", "2 · Startup", "datacenter:billing_console", [
+    return ch("startup", "2 · Startup", "2 · Startup", "datacenter:billing_console", sub=GOAL_STARTUP,
+              xlinks=POWER_LINKS[hard][:1], quests=[
         q("billing", (0, 0), "datacenter:billing_console", "First Customers", "Primeiros Clientes",
           ["A **Consola de Faturação** aceita contratos de alojamento. Os clientes pagam a cada ciclo",
            "enquanto o SLA de uptime for cumprido. Falhas custam dinheiro" + (" e clientes." if hard else "."),
-           "Pagam em **esmeraldas**: procura minério de esmeralda nas **montanhas**."],
+           "Pagam em **esmeraldas**: procura minério de esmeralda nas **montanhas**.",
+           guide("contracts", "contratos e SLA", "contracts and SLA")],
           [item("datacenter:billing_console")], [first], [xp(10)]),
         q("contract", (2, 0), "datacenter:contract_basic", "Signed", "Assinado",
           ["Um contrato **Básico** é o primeiro cliente. Mete-o na consola e mantém a rede ligada.",
@@ -164,10 +213,28 @@ def startup(hard):
           [give("minecraft:emerald", 8 // k)]),
         q("array", (0, 2), "datacenter:storage_array", "Redundancy", "Redundância",
           ["O **Storage Array** junta discos em RAID. Um disco que morre deixa de ser um desastre.",
-           ("O RAID5 pede **3 discos**. Discos que juntas depois a um volume com dados ficam como **hot spares**:",
-            "RAID5 needs **3 drives**. Drives you add later to a volume that holds data become **hot spares**:"),
-           ("para mais espaço, monta outro array.", "for more space, build another array.")],
+           guide("storage", "armazenamento", "storage")],
           [item("datacenter:storage_array")], [first], [give("datacenter:hdd_drive", 2)]),
+        q("lesson_cores", (2, -2), "datacenter:cpu_basic", "Counting Cores", "Contar Núcleos",
+          [("Cada contrato **reserva núcleos** dos servidores com o **SO de computação** (um hipervisor conta 75 %),",
+            "Every contract **reserves cores** of the servers running the **compute OS** (a hypervisor counts 75 %),"),
+           ("somados em toda a rede. Os servidores de armazenamento não contam.",
+            "added up across the network. Storage servers do not count."),
+           ("Básico 8 · Burst 16 · Business 32 · Enterprise 128 núcleos. CPU Basic 8 · Pro 16 · Extreme 64.",
+            "Basic 8 · Burst 16 · Business 32 · Enterprise 128 cores. CPU Basic 8 · Pro 16 · Extreme 64."),
+           ("Se os núcleos não chegam, **todos** os contratos falham ao mesmo tempo: soma antes de assinar.",
+            "If there are not enough cores, **every** contract fails at once: add it up before you sign."),
+           guide("contracts", "contratos e núcleos", "contracts and cores")],
+          [check()], ["billing"], [xp(5)], optional=True),
+        q("lesson_raid", (0, 6), "datacenter:hdd_drive", "Drives and RAID", "Discos e RAID",
+          [("Um array guarda os itens num **volume** feito de vários discos. RAID5 pede pelo menos 3 e aguenta a morte de 1.",
+            "An array stores items in a **volume** made of several drives. RAID5 needs at least 3 and survives losing 1."),
+           ("Um disco que metes depois num volume que já tem dados fica como **hot spare**: entra sozinho quando outro morre,",
+            "A drive you add later to a volume that already holds data becomes a **hot spare**: it steps in when another dies,"),
+           ("mas não dá espaço. Para mais espaço, **monta outro array**.",
+            "but adds no space. For more space, **build another array**."),
+           guide("storage", "armazenamento", "storage")],
+          [check()], ["array"], [xp(5)], optional=True),
         q("buses", (2, 2), "datacenter:import_bus", "In and Out", "Entrada e Saída",
           ["Os **Buses** de importação e exportação ligam a rede a baús e máquinas."],
           [item("datacenter:import_bus"), item("datacenter:export_bus")], ["array"], [xp(10)]),
@@ -188,16 +255,18 @@ def startup(hard):
            "com um datacenter pequeno, dá mais de 10 minutos de autonomia.",
            "Liga-o ao **controlador** com um **cabo de energia**: através dos geradores não chega.",
            "Só carrega com o que sobra: precisa de mais geração do que a base gasta (um gerador a mais).",
-           "Sem energia, o terminal não abre: guarda algum combustível fora da rede para um apagão."],
+           "Sem energia, o terminal não abre: guarda algum combustível fora da rede para um apagão.",
+           guide("power", "energia", "power")],
           [item("datacenter:battery_bank")], ["billing"], [give("minecraft:coal", 32)]),
     ])
 
 
 def fab(hard):
     first = [] if hard else [workshop((0, 0), [], sub="Opcional no Uptime: as receitas simples também fazem chips")]
-    return ch("fab", "3 · Fábrica de Chips", "3 · Chip Fab", "datacenter:silicon_wafer", first + [
+    return ch("fab", "3 · Fábrica de Chips", "3 · Chip Fab", "datacenter:silicon_wafer", sub=GOAL_FAB, quests=first + [
         q("silicon", (2, 0), "datacenter:metallurgical_silicon", "Silicon", "Silício",
-          ["O **Forno de Arco** (multibloco) transforma quartzo em silício metalúrgico."],
+          ["O **Forno de Arco** (multibloco) transforma quartzo em silício metalúrgico.",
+           guide("multiblocks", "multiblocos (em 3D)", "multiblocks (in 3D)")],
           [item("datacenter:arc_furnace_controller"), item("datacenter:metallurgical_silicon", 8)],
           ["assembly" if hard else "machines"],
           [give("datacenter:graphite_electrode", 2)]),
@@ -215,6 +284,15 @@ def fab(hard):
         q("tester", (8, 0), "datacenter:chip_tester", "Binning", "Binning",
           ["O **Testador de Chips** separa os dies por qualidade. Os melhores dão CPUs Pro."],
           [item("datacenter:chip_tester"), item("datacenter:cpu_pro")], ["litho"], [xp(20)]),
+        q("lesson_binning", (8, -2), "datacenter:chip_tester", "Silicon Lottery", "Lotaria do Silício",
+          [("Cada die tem uma **qualidade**. O testador sorteia o bin: quanto melhor a qualidade, mais Pro e Extreme saem.",
+            "Every die has a **quality**. The tester rolls its bin: the better the quality, the more Pro and Extreme come out."),
+           ("A qualidade vem da máscara, da sala limpa e da lente: com a lente **EUV** um Extreme sai ~1 vez em 5.",
+            "Quality comes from the mask, the clean room and the lens: with the **EUV** lens about 1 in 5 is Extreme."),
+           ("Os chips fracos não se perdem: viram controller chips ou sucata que volta à cadeia.",
+            "Weak chips are not wasted: they become controller chips or scrap that goes back into the chain."),
+           guide("fab", "fábrica de chips", "chip fab")],
+          [check()], ["tester"], [xp(5)], optional=True),
         *(server_quests(True, (8, 2), ["tester", "rack"]) if hard else []),
         q("euv", (10, 0), "datacenter:euv_lens", "Extreme Ultraviolet", "Ultravioleta Extremo",
           ["A lente **EUV** abre os chips topo de gama."],
@@ -226,12 +304,33 @@ def fab(hard):
 
 
 def hyperscaler(hard):
-    return ch("hyperscaler", "4 · Hyperscaler", "4 · Hyperscaler", "datacenter:noc_display", [
+    return ch("hyperscaler", "4 · Hyperscaler", "4 · Hyperscaler", "datacenter:noc_display", sub=GOAL_HYPER,
+              xlinks=POWER_LINKS[hard][1:], quests=[
         q("chiller", (0, 0), "datacenter:chiller", "Cold Blooded", "Sangue Frio",
           ["Ventoinhas não chegam para muitos racks. **Chillers**, **tanques de imersão** ou uma",
            "**torre de arrefecimento** levam o calor para fora.",
-           "O chiller gasta água: uma **fonte de água encostada** enche-o sozinha (2 baldes nas pontas de um buraco 3×1 fazem uma fonte infinita)."],
+           "O chiller gasta água: uma **fonte de água encostada** enche-o sozinha (2 baldes nas pontas de um buraco 3×1 fazem uma fonte infinita).",
+           guide("heat", "calor e arrefecimento", "heat and cooling")],
           [adv("datacenter:keep_cool")], ["business"], [xp(20)]),
+        q("lesson_power", (0, 2), "datacenter:combustion_generator", "Power Budget", "Orçamento de Energia",
+          [("Antes de crescer, faz as contas. Um **Gerador a Combustão** dá 60 FE/t e queima 1 carvão a cada 80 s.",
+            "Before you grow, do the sums. A **Combustion Generator** gives 60 FE/t and burns 1 coal every 80 s."),
+           ("Gastos: controlador 10, rack 5, cada CPU 4 (Basic) · 8 (Pro) · 16 (Extreme), chiller 80, tanque de imersão 10 FE/t.",
+            "Usage: controller 10, rack 5, each CPU 4 (Basic) · 8 (Pro) · 16 (Extreme), chiller 80, immersion tank 10 FE/t."),
+           ("O fim de jogo pede ~640 núcleos: 400+ FE/t só de TI. A carvão são 7+ geradores e centenas de carvões por hora.",
+            "The endgame needs ~640 cores: 400+ FE/t of IT alone. On coal that is 7+ generators and hundreds of coal an hour."),
+           (("Passa a energia a sério: um **Reator** do Powah dá 1000 FE/t (Basic), o **Magmator** queima lava,"
+             " e os painéis solares e a geotermia são grátis. Os cabos do datacenter aceitam FE de outros mods.")
+            if not hard else
+            ("Passa a energia a sério: um **Big Reactor**, a **fissão** do Mekanism ou as turbinas a vapor."
+             " Os cabos do datacenter aceitam FE de outros mods."),
+            ("Move to real power: a Powah **Reactor** gives 1000 FE/t (Basic), the **Magmator** burns lava,"
+             " and solar panels and geothermal are free. Datacenter cables take FE from other mods.")
+            if not hard else
+            ("Move to real power: a **Big Reactor**, Mekanism **fission** or steam turbines."
+             " Datacenter cables take FE from other mods.")),
+           guide("power", "energia", "power")],
+          [check()], ["chiller"], [xp(10)], optional=True),
         q("aisles", (2, 0), "datacenter:containment_panel", "Hot Aisle, Cold Aisle", "Corredor Quente, Corredor Frio",
           ["Os **painéis de contenção** separam o ar quente do frio. Os racks ficam mais frescos."],
           [item("datacenter:containment_panel", 8)], ["chiller"], [give("datacenter:containment_panel", 8)]),
@@ -265,7 +364,7 @@ def hyperscaler(hard):
 
 def cloud(hard):
     """The datacenter's side of space: reach the network from the Moon (Ad Astra group)."""
-    return ch("cloud", "5 · Nuvem", "5 · Cloud", "datacenter:cloud_gateway", [
+    return ch("cloud", "5 · Nuvem", "5 · Cloud", "datacenter:cloud_gateway", sub=GOAL_CLOUD, quests=[
         q("cloud", (6, 0), "datacenter:cloud_gateway", "Head in the Clouds", "Cabeça nas Nuvens",
           ["O **Cloud Gateway** deixa-te chegar à rede a partir de qualquer dimensão, com latência e custo em FE.",
            "Monta um posto avançado lunar ligado ao datacenter da Terra."] +
@@ -283,13 +382,14 @@ def endgame(hard):
     tasks = [item("datacenter:server_rack", 16 * m), item("datacenter:cpu_extreme", 8 * m)]
     if hard:
         tasks.append(item("mekanism:pellet_antimatter"))
-    return ch("endgame", "6 · Fim de Jogo", "6 · Endgame", "datacenter:cpu_extreme", [
+    return ch("endgame", "6 · Fim de Jogo", "6 · Endgame", "datacenter:cpu_extreme", sub=GOAL_END, quests=[
         q("five_nines", (0, 0), "datacenter:contract_enterprise", "Five Nines", "Cinco Noves",
           ["99,999% de uptime: cinco minutos de falha por ano. Três contratos Enterprise ao mesmo tempo.",
            ("Os contratos só contam núcleos de servidores **Compute** (hipervisores a 75%), somados em toda a rede.",
             "Contracts count only the cores of **Compute** servers (hypervisors at 75%), added up across the network."),
            ("Três Enterprise reservam 384 núcleos; o Mainframe pede mais 256: planeia **640**.",
-            "Three Enterprise contracts reserve 384 cores; the Mainframe wants 256 more: plan for **640**.")],
+            "Three Enterprise contracts reserve 384 cores; the Mainframe wants 256 more: plan for **640**."),
+           guide("endgame", "fim de jogo", "endgame")],
           [item("datacenter:contract_enterprise", 3)], ["enterprise"], [give("minecraft:emerald_block", 4 * m)]),
         q("treasury", (2, 0), "minecraft:emerald_block", "Treasury", "Tesouraria",
           [("Os clientes pagam em esmeraldas: junta uma reserva a sério para os meses maus.",
@@ -322,15 +422,76 @@ def endgame(hard):
     ])
 
 
+def incidents(hard):
+    """Post-mortems: one invisible quest per kind of outage, shown (and done) when it first happens to you. Each
+    explains what happened and how to stop it happening again, at the moment the player most wants to know."""
+    def pm(key, icon, en, pt, lines, page, rewards):
+        return q(f"incident_{key}", (0, 0), icon, en, pt, lines + [guide(*page)],
+                 [adv(f"datacenter:incident_{key}")], [], rewards, sub=("Post-mortem", "Post-mortem"), invisible=True)
+    return ch("incidents", "Incidentes", "Incidents", "minecraft:redstone_torch", sub=GOAL_INCIDENTS, quests=[
+        q("incidents_intro", (0, 0), "minecraft:redstone_torch", "Blameless Post-Mortems", "Post-Mortems sem Culpados",
+          [("Num datacenter a sério, cada falha acaba num **post-mortem**: o que aconteceu, porquê, e o que muda.",
+            "In a real datacenter, every outage ends in a **post-mortem**: what happened, why, and what changes."),
+           ("Este capítulo começa vazio. Quando algo correr mal, aparece aqui uma quest a explicar o que foi.",
+            "This chapter starts empty. When something goes wrong, a quest shows up here to explain it."),
+           guide("incidents", "incidentes", "incidents")],
+          [check()], [], [xp(1)]),
+        pm("overheat", "datacenter:cooling_fan", "Thermal Runaway", "Fuga Térmica",
+           [("Um rack chegou a **100 °C** e ficou crítico" + (": os discos começam a corromper." if hard else ": desligou-se para arrefecer."),
+             "A rack hit **100 °C** and went critical" + (": its drives start to corrupt." if hard else ": it shut down to cool."),),
+            ("Só volta abaixo de **70 °C**. Cada carga estabiliza numa temperatura: mais CPUs aquecem mais.",
+             "It only comes back below **70 °C**. Every load settles at its own temperature: more CPUs run hotter."),
+            ("Ventoinhas viradas para a frente do rack, corredores fechados com painéis, e para racks cheios um chiller ou imersão.",
+             "Fans facing the rack's front, aisles closed with panels, and for full racks a chiller or immersion."),],
+           ("heat", "calor e arrefecimento", "heat and cooling"), [give("datacenter:cooling_fan", 2)]),
+        pm("blackout", "datacenter:battery_bank", "Lights Out", "Apagão",
+           [("A rede ficou **sem energia**: o controlador parou, os racks desligaram e os contratos contaram uma falha.",
+             "The network **lost power**: the controller stopped, the racks went down and contracts logged an outage."),
+            ("Quase sempre é combustível a acabar ou uma máquina gulosa ligada à mesma rede.",
+             "It is nearly always fuel running out or a hungry machine on the same grid."),
+            ("Um **Banco de Baterias** dá autonomia; um gerador a mais deixa-o carregar; e troca o carvão por energia que não acaba.",
+             "A **Battery Bank** buys time; one generator more lets it charge; and swap coal for power that does not run out."),],
+           ("power", "energia", "power"), [give("minecraft:coal", 32)]),
+        pm("breach", "datacenter:billing_console", "SLA Breach", "Falha de SLA",
+           [("Um contrato **falhou um ciclo**: a rede esteve em baixo ou faltaram núcleos durante o ciclo.",
+             "A contract **failed a cycle**: the network was down or short of cores during the cycle."),
+            ("Um ciclo limpo apaga uma falha antiga; falhas a mais e o cliente cancela.",
+             "A clean cycle wipes an old breach; too many and the customer cancels."),
+            ("Vê na consola o uptime de cada contrato, e soma os núcleos que reservam.",
+             "Check each contract's uptime on the console, and add up the cores they reserve."),],
+           ("contracts", "contratos e SLA", "contracts and SLA"), [xp(5)]),
+        pm("no_cores", "datacenter:cpu_basic", "Oversold", "Vendido a Mais",
+           [("Os contratos pedem **mais núcleos** do que a rede tem: todos ficam em falha ao mesmo tempo.",
+             "The contracts ask for **more cores** than the network has: all of them fail at once."),
+            ("Só contam servidores com o **SO de computação** (hipervisores a 75 %). Tira um contrato ou monta mais servidores.",
+             "Only servers running the **compute OS** count (hypervisors at 75 %). Remove a contract or build more servers."),],
+           ("contracts", "contratos e núcleos", "contracts and cores"), [xp(5)]),
+        pm("cancelled", "datacenter:contract_basic", "Churn", "Cliente Perdido",
+           [("Um cliente **cancelou** o contrato depois de demasiadas falhas. O contrato perdeu-se.",
+             "A customer **cancelled** after too many breaches. The contract is gone."),
+            ("Antes de assinar o próximo: energia de reserva, arrefecimento com margem e núcleos a sobrar.",
+             "Before you sign the next one: backup power, cooling with headroom and spare cores."),],
+           ("incidents", "incidentes", "incidents"), [xp(5)]),
+        pm("spare", "datacenter:hdd_drive", "Hot Spare", "Disco de Reserva",
+           [("O disco que meteste no array ficou como **hot spare**: o volume já tinha dados, por isso não cresce.",
+             "The drive you put in the array became a **hot spare**: the volume already held data, so it does not grow."),
+            ("O spare entra sozinho quando um disco morre. Para mais espaço, monta **outro array**.",
+             "The spare steps in when a drive dies. For more space, build **another array**."),],
+           ("storage", "armazenamento", "storage"), [xp(5)]),
+    ])
+
+
 PACKS = {
     "uptime": [
         group("datacenter", "Advanced Datacenter", "Advanced Datacenter", "datacenter:server_rack",
-              [garage(False), startup(False), fab(False), hyperscaler(False), cloud(False), endgame(False)]),
+              [garage(False), startup(False), fab(False), hyperscaler(False), cloud(False), endgame(False),
+               incidents(False)]),
         mods.create(), mods.powah(), mods.space(), mods.logistics(False),
     ],
     "uptime-advanced": [
         group("datacenter", "Advanced Datacenter", "Advanced Datacenter", "datacenter:server_rack",
-              [garage(True), startup(True), fab(True), hyperscaler(True), cloud(True), endgame(True)]),
+              [garage(True), startup(True), fab(True), hyperscaler(True), cloud(True), endgame(True),
+               incidents(True)]),
         mods.immersive(), mods.mekanism(), mods.modern(), mods.oritech(), mods.reactors(), mods.computers(True),
         mods.space(), mods.logistics(True),
     ],
@@ -489,7 +650,10 @@ class Long(int):
     pass
 
 def fmt(line):
-    """quests_lib's **highlight** in FTB colour codes (&b aqua, &r reset); & on its own is escaped."""
+    """quests_lib's **highlight** in FTB colour codes (&b aqua, &r reset); & on its own is escaped. A JSON text
+    component line (a guide link) goes as it is."""
+    if line.startswith("{") and line.endswith("}"):
+        return line
     line = line.replace("&", "\\&")
     return re.sub(r"\*\*(.+?)\*\*", r"&b\1&r", line)
 
@@ -640,6 +804,11 @@ def write(pack_id):
                             quest["hide_until_deps_visible"] = True
                         else:
                             quest["hide_until_deps_complete"] = True
+                if qd.get("optional"):
+                    quest["optional"] = True
+                if qd.get("invisible"):
+                    quest["invisible"] = True
+                    quest["invisible_until_tasks"] = 1
                 quest["tasks"] = [{"id": hexid(f"task:{qd['id']}:{n}"), **t} for n, t in enumerate(tasks_of(qd))]
                 if qd["rewards"]:
                     quest["rewards"] = [{"id": hexid(f"reward:{qd['id']}:{n}"), **r} for n, r in enumerate(rewards_of(qd))]
@@ -652,12 +821,22 @@ def write(pack_id):
                 desc = lines(qd["desc"])
                 pt[f"quest.{qid}.quest_desc"] = [fmt(p) for p, _ in desc]
                 en[f"quest.{qid}.quest_desc"] = [fmt(e) for _, e in desc]
+            xl = []
+            taken = {(round(x, 3), round(y, 3)) for x, y in pos.values()}
+            for other, anchor in c.get("xlinks", []):
+                assert other in ids and other not in here, f"{c['key']}: link to unknown or local quest {other}"
+                ax, ay = pos[anchor]
+                spot = next((ax + dx * X_STEP, ay + dy * Y_STEP) for dy, dx in
+                            ((1, 0), (-1, 0), (2, 0), (-2, 0), (1, -1), (-1, -1), (1, 1), (-1, 1), (3, 0), (-3, 0))
+                            if (round(ax + dx * X_STEP, 3), round(ay + dy * Y_STEP, 3)) not in taken)
+                taken.add((round(spot[0], 3), round(spot[1], 3)))
+                xl.append({"quest": other, "x": round(spot[0], 3), "y": round(spot[1], 3), "lines": False})
             chapter = {"id": cid, "group": gid, "order_index": order, "filename": c["key"],
                        "icon": {"id": c["icon"], "count": 1}, "default_quest_shape": "",
                        "quest_links": [{"id": hexid(f"link:{c['key']}:{l['quest']}"), "linked_quest": ids[l["quest"]],
                                         "x": float(l["x"]), "y": float(l["y"]), "shape": "", "size": 1.0,
                                         "hide_dependency_lines": True}
-                                       for l in c.get("links", [])],
+                                       for l in c.get("links", []) + xl],
                        "quests": quests}
             order += 1
             with open(os.path.join(out, "chapters", c["key"] + ".snbt"), "w", encoding="utf-8", newline="\n") as f:

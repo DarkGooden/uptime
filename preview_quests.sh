@@ -4,6 +4,10 @@
 # shows, opens each chapter and a few quests, saves the screenshots in test/<pack>-client/screenshots and quits.
 # Usage: JAVA_HOME=<jdk21> ./preview_quests.sh <pack id> [quest ...]   (quests to open; default: welcome rack)
 #   LANG_CODE=pt_pt for the Portuguese book (default en_us)
+#   GUIDE="index heat ..." also opens those pages of the Advanced Datacenter guide (GuideME), top and scrolled down
+#   WORLD=<dir> plays a copy of that world instead of the boot test's (e.g. test/uptime-play/world)
+#   RUN_FILE=<file> runs its lines as server commands first, one every 2 s (e.g. to cause incidents)
+#   NO_CHAPTERS=1 skips the chapter screenshots
 #   STAGES_DONE=N: instead of a third of each chapter, finish the Roadmap's first N stages (and everything they need),
 #   as a player would, so the chapters that are still closed stay hidden
 set -uo pipefail
@@ -17,7 +21,7 @@ rm -f "$DIR"/mods/advanced-datacenter-*.jar "$DIR"/*.zip   # the dev environment
 rm -rf "$DIR/saves/Preview" "$DIR/screenshots" "$DIR/config/heracles" "$DIR/config/ftbquests" "$DIR/logs" \
   "$DIR/kubejs/assets/heracles" "$DIR/kubejs/client_scripts/heracles_client_fix.js"   # left from the Heracles book
 mkdir -p "$DIR/saves" "$DIR/kubejs/client_scripts" "$DIR/config"
-cp -r "test/$PACK/world" "$DIR/saves/Preview"
+cp -r "${WORLD:-test/$PACK/world}" "$DIR/saves/Preview"
 rm -rf "$DIR/saves/Preview/ftbquests"   # progress from the server's run
 cp -r "packs/$PACK/overrides/config/ftbquests" "$DIR/config/ftbquests"
 rm -f "$DIR/saves/Preview/session.lock"
@@ -41,10 +45,17 @@ else:
     done = [quests.hexid('quest:' + i) for i in want]
 opened = [quests.hexid('quest:' + q) for q in sys.argv[3:]]
 print(json.dumps(chapters, separators=(',', ':')), json.dumps(done, separators=(',', ':')), json.dumps(opened, separators=(',', ':')))" "$PACK" "${STAGES_DONE:--1}" $QUESTS | tr -d '\r')
+RUN=$(python -c "
+import json, sys
+print(json.dumps([l.strip() for l in open(sys.argv[1], encoding='utf-8') if l.strip() and l[0] != '#'] if sys.argv[1] else []))" "${RUN_FILE:-}" | tr -d '\r')
 cat > "$DIR/kubejs/client_scripts/zz_preview.js" <<JS
+const RUN = $RUN
 const CHAPTERS = $CHAPTERS
 const DONE = $DONE
 const OPEN = $OPEN
+const GUIDE = "${GUIDE:-}".split(' ').filter(p => p.length > 0)
+const CLICK = "${CLICK:-}".split(' ').filter(p => p.length > 0).map(p => parseFloat(p))
+const NO_CHAPTERS = "${NO_CHAPTERS:-}" == "1"
 const MC = Java.loadClass('net.minecraft.client.Minecraft')
 const Screenshot = Java.loadClass('net.minecraft.client.Screenshot')
 const CQF = Java.loadClass('dev.ftb.mods.ftbquests.client.ClientQuestFile')
@@ -58,20 +69,38 @@ NativeEvents.onEvent('net.neoforged.neoforge.client.event.ScreenEvent\$Init\$Pos
   if (buttons.length > 1) buttons[1].onPress()
 })
 const shots = []
-CHAPTERS.forEach((c, i) => shots.push([c, 'chapter_' + (i + 1)]))
+if (!NO_CHAPTERS) CHAPTERS.forEach((c, i) => shots.push([c, 'chapter_' + (i + 1)]))
 OPEN.forEach(q => shots.push([q, 'quest_' + q]))
+GUIDE.forEach(p => { for (let s = 0; s < 4; s++) shots.push(['guide', 'guide_' + p + '_' + s, p, s]) })
 ClientEvents.tick(event => {
   let mc = MC.getInstance()
   if (!mc.player) return
   t++
   if (t == 100) {
     let srv = mc.getSingleplayerServer()
-    DONE.forEach(d => srv.getCommands().performPrefixedCommand(srv.createCommandSourceStack(), 'ftbquests change_progress @a complete ' + d))
+    // on the server thread: from the render thread the commands see no block entities
+    srv.execute(() => DONE.forEach(d => srv.getCommands().performPrefixedCommand(srv.createCommandSourceStack(), 'ftbquests change_progress @a complete ' + d)))
   }
-  let k = Math.floor((t - 200) / 60), phase = (t - 200) % 60
-  if (t < 200 || k > shots.length) return
+  let start = 200 + RUN.length * 40
+  if (t >= 160 && t < start && (t - 160) % 40 == 0 && RUN[(t - 160) / 40]) {
+    let srv = mc.getSingleplayerServer(), line = RUN[(t - 160) / 40]
+    srv.execute(() => srv.getCommands().performPrefixedCommand(srv.createCommandSourceStack(), line))
+    console.info('PREVIEW_RUN ' + line)
+  }
+  let k = Math.floor((t - start) / 60), phase = (t - start) % 60
+  if (t < start || k > shots.length) return
   if (k == shots.length) { if (phase == 0) { console.info('PREVIEW_DONE'); mc.stop() } return }
-  if (phase == 0) CQF.openBookToQuestObject(JLong.parseLong(shots[k][0], 16))
+  if (shots[k][0] == 'guide') {
+    if (phase == 0 && shots[k][3] == 0) mc.player.connection.sendCommand('guidemec datacenter:guide open datacenter:' + shots[k][2] + '.md')
+    if (phase == 5 && shots[k][3] > 0 && mc.screen) for (let n = 0; n < 12; n++) mc.screen.mouseScrolled(mc.screen.width / 2, mc.screen.height / 2, 0, -1)
+  } else if (phase == 0) CQF.openBookToQuestObject(JLong.parseLong(shots[k][0], 16))
+  // CLICK="x y" (gui pixels) clicks there in every quest opened, e.g. on its guide link, before the screenshot
+  if (phase == 25 && CLICK.length == 2 && String(shots[k][1]).indexOf('quest_') == 0 && mc.screen) {
+    if (mc.screen.getGui) mc.screen.getGui().updateGui(CLICK[0], CLICK[1], 0)   // FTB reads the mouse from its last frame
+    let hit = mc.screen.mouseClicked(CLICK[0], CLICK[1], 0)
+    console.info('PREVIEW_CLICK ' + hit + ' -> ' + mc.screen)
+    if (mc.screen) mc.screen.mouseReleased(CLICK[0], CLICK[1], 0)
+  }
   if (phase == 50) Screenshot.grab(mc.gameDirectory, shots[k][1] + '.png', mc.getMainRenderTarget(), m => {})
 })
 JS

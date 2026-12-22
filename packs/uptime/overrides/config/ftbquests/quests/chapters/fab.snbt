@@ -13,7 +13,7 @@
 		{
 			id: "1C8AFDB574ADD798"
 			x: -5.25d
-			y: 0.75d
+			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
 			icon: {
@@ -76,7 +76,7 @@
 		{
 			id: "1BEEFBA59E4CFEBF"
 			x: -3.5d
-			y: 0.75d
+			y: 0.0d
 			shape: "gear"
 			size: 1.25d
 			icon: {
@@ -121,7 +121,7 @@
 		{
 			id: "20635EB2A25685B7"
 			x: -1.75d
-			y: 0.75d
+			y: 0.0d
 			shape: "gear"
 			size: 1.25d
 			icon: {
@@ -166,7 +166,7 @@
 		{
 			id: "5ADBB87C7C1B6E90"
 			x: 0.0d
-			y: 0.75d
+			y: 0.0d
 			shape: "gear"
 			size: 1.25d
 			icon: {
@@ -205,7 +205,7 @@
 		{
 			id: "5209D5AAB405558B"
 			x: 1.75d
-			y: -0.75d
+			y: -1.5d
 			shape: "circle"
 			size: 1.0d
 			icon: {
@@ -250,7 +250,7 @@
 		{
 			id: "79269E3B3C5F4B0A"
 			x: 1.75d
-			y: 0.75d
+			y: 0.0d
 			shape: "rsquare"
 			size: 1.0d
 			icon: {
@@ -290,9 +290,38 @@
 			]
 		}
 		{
+			id: "6582601224AC8EBB"
+			x: 3.5d
+			y: 1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:chip_tester"
+				count: 1
+			}
+			dependencies: [
+				"79269E3B3C5F4B0A"
+			]
+			hide_until_deps_visible: true
+			optional: true
+			tasks: [
+				{
+					id: "08F84F6BD69AF36E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "06BE2FC1BE8261CC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
 			id: "52ACB5700A62A107"
 			x: 3.5d
-			y: 0.75d
+			y: 0.0d
 			shape: "rsquare"
 			size: 1.0d
 			icon: {
@@ -323,7 +352,7 @@
 		{
 			id: "4F1F1C6B8EDA7B02"
 			x: 5.25d
-			y: 0.75d
+			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
 			icon: {

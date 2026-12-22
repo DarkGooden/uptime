@@ -1,7 +1,7 @@
 {
 	id: "210A42643ACFA5F2"
 	group: "1BA372C42AA7442D"
-	order_index: 13
+	order_index: 14
 	filename: "powah_power"
 	icon: {
 		id: "powah:reactor_basic"

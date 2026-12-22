@@ -1,7 +1,7 @@
 {
 	id: "007E8A83DF34AC3E"
 	group: "5AE310D5B2FB2E69"
-	order_index: 10
+	order_index: 11
 	filename: "mek_start"
 	icon: {
 		id: "mekanism:metallurgic_infuser"

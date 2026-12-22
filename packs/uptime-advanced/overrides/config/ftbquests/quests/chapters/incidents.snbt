@@ -1,0 +1,212 @@
+{
+	id: "11E25B22BA27F538"
+	group: "1A8CF473CCF07CB1"
+	order_index: 7
+	filename: "incidents"
+	icon: {
+		id: "minecraft:redstone_torch"
+		count: 1
+	}
+	default_quest_shape: ""
+	quest_links: [ ]
+	quests: [
+		{
+			id: "456238A521C9D1DA"
+			x: 0.0d
+			y: 1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "minecraft:redstone_torch"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "3462D3EE9A7459C5"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0D6814D03FBDA082"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+		}
+		{
+			id: "0831249272EB72E3"
+			x: 0.0d
+			y: -1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:cooling_fan"
+				count: 1
+			}
+			invisible: true
+			invisible_until_tasks: 1
+			tasks: [
+				{
+					id: "6639F0CDB4FF3878"
+					type: "advancement"
+					advancement: "datacenter:incident_overheat"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "00ADFCEDC712A8A4"
+					type: "item"
+					item: {
+						id: "datacenter:cooling_fan"
+						count: 2
+					}
+				}
+			]
+		}
+		{
+			id: "7817CCAE816CA779"
+			x: 0.0d
+			y: 3.0d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:battery_bank"
+				count: 1
+			}
+			invisible: true
+			invisible_until_tasks: 1
+			tasks: [
+				{
+					id: "4E3F0E094BC5A071"
+					type: "advancement"
+					advancement: "datacenter:incident_blackout"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "76C731CECFCBD8F5"
+					type: "item"
+					item: {
+						id: "minecraft:coal"
+						count: 32
+					}
+				}
+			]
+		}
+		{
+			id: "7F2CFFC448725708"
+			x: 0.0d
+			y: -3.0d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:billing_console"
+				count: 1
+			}
+			invisible: true
+			invisible_until_tasks: 1
+			tasks: [
+				{
+					id: "0CFDFA01CE0CD608"
+					type: "advancement"
+					advancement: "datacenter:incident_breach"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0D713A18372BF25B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "0504D57438EC97AD"
+			x: 0.0d
+			y: 4.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:cpu_basic"
+				count: 1
+			}
+			invisible: true
+			invisible_until_tasks: 1
+			tasks: [
+				{
+					id: "144FEAB60F0750A6"
+					type: "advancement"
+					advancement: "datacenter:incident_no_cores"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "211F569AB1E6969A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "7F1C8F81FDEEB823"
+			x: 0.0d
+			y: -4.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:contract_basic"
+				count: 1
+			}
+			invisible: true
+			invisible_until_tasks: 1
+			tasks: [
+				{
+					id: "75F516CE71BF8FBB"
+					type: "advancement"
+					advancement: "datacenter:incident_cancelled"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "395218DE9B1B391A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "36B48F7CFB5C13C9"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:hdd_drive"
+				count: 1
+			}
+			invisible: true
+			invisible_until_tasks: 1
+			tasks: [
+				{
+					id: "43E3D92F38BCBD8D"
+					type: "advancement"
+					advancement: "datacenter:incident_spare"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "09FB3EEDCA10BD8A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+	]
+}

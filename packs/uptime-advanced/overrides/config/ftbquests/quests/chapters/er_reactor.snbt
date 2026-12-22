@@ -1,7 +1,7 @@
 {
 	id: "601319E0389E245D"
 	group: "34B43C3F58073AE5"
-	order_index: 17
+	order_index: 18
 	filename: "er_reactor"
 	icon: {
 		id: "bigreactors:basic_reactorcontroller"

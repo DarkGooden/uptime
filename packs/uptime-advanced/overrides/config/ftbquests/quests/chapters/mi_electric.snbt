@@ -1,7 +1,7 @@
 {
 	id: "3F76245506FC8E76"
 	group: "2CDB4444BF7296FD"
-	order_index: 15
+	order_index: 16
 	filename: "mi_electric"
 	icon: {
 		id: "modern_industrialization:assembler"

@@ -601,7 +601,7 @@ def space():
            ("Cada viagem gasta **3000 mB**. Leva uma **Plataforma de Lançamento** e combustível para a volta:",
             "Each trip burns **3000 mB**. Take a **Launch Pad** and fuel for the way back:"),
            ("o foguetão só se coloca e só descola numa plataforma.", "the rocket can only be placed on, and launch from, a pad.")],
-          [item("ad_astra:tier_1_rocket")], ["workbench", "fuel"], [xp(20)]),
+          [item("ad_astra:tier_1_rocket")], ["workbench", "fuel"], [give("ad_astra:launch_pad"), xp(20)]),
     ], sub=("Aço, combustível e o primeiro foguetão.", "Steel, fuel and the first rocket."))
 
     planets = ch("astra_planets", "2 · Lua e Marte", "2 · Moon and Mars", "ad_astra:desh_ingot", [

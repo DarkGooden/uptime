@@ -1,7 +1,7 @@
 {
 	id: "0DC27BFA74045363"
 	group: "5BB0CD8EDA51BEA8"
-	order_index: 11
+	order_index: 12
 	filename: "create_power"
 	icon: {
 		id: "create_new_age:generator_coil"

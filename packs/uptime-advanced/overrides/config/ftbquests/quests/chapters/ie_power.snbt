@@ -1,7 +1,7 @@
 {
 	id: "460B6C9D4F256CF6"
 	group: "13A8F57D1AB29217"
-	order_index: 8
+	order_index: 9
 	filename: "ie_power"
 	icon: {
 		id: "immersiveengineering:capacitor_lv"

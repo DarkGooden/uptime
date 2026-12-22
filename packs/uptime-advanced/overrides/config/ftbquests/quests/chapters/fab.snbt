@@ -227,9 +227,38 @@
 			]
 		}
 		{
-			id: "43E7DFB78563428A"
+			id: "6582601224AC8EBB"
 			x: 2.625d
 			y: 1.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:chip_tester"
+				count: 1
+			}
+			dependencies: [
+				"79269E3B3C5F4B0A"
+			]
+			hide_until_deps_visible: true
+			optional: true
+			tasks: [
+				{
+					id: "08F84F6BD69AF36E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "06BE2FC1BE8261CC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "43E7DFB78563428A"
+			x: 2.625d
+			y: -1.5d
 			shape: "circle"
 			size: 1.0d
 			icon: {
@@ -266,7 +295,7 @@
 		{
 			id: "5A3C942C0ED0177A"
 			x: 4.375d
-			y: 1.5d
+			y: -1.5d
 			shape: "circle"
 			size: 1.0d
 			icon: {

@@ -1,7 +1,7 @@
 {
 	id: "635C55333B506375"
 	group: "359466736F402E9A"
-	order_index: 16
+	order_index: 17
 	filename: "ori_start"
 	icon: {
 		id: "oritech:atomic_forge_block"

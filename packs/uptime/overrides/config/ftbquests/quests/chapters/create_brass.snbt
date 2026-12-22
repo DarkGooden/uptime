@@ -1,7 +1,7 @@
 {
 	id: "1DFA41EC6B0511EE"
 	group: "5BB0CD8EDA51BEA8"
-	order_index: 8
+	order_index: 9
 	filename: "create_brass"
 	icon: {
 		id: "create:electron_tube"
