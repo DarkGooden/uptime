@@ -178,5 +178,5 @@ Se o Advanced Datacenter tiver uma versão nova, publica-a primeiro na CurseForg
 
 ## A seguir
 
-- Passar da beta do Modrinth (2026-12-08 a 2026-12-18) para a CurseForge.
+- ~~Passar da beta do Modrinth para a CurseForge~~: feito a 2026-12-22 (projetos do Modrinth apagados).
 - Jogar os dois packs e afinar com a lista acima; ler os Issues dos jogadores da beta.
