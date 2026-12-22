@@ -19,7 +19,7 @@ A lista completa e as versões estão em `packs/<pack>/MODS.md`.
 
 ## Instalar (beta)
 
-Os dois packs estão em **beta**: o servidor arranca, as quests carregam e a economia foi medida num teste simulado, mas ainda ninguém os jogou de ponta a ponta. Estão na **CurseForge** e em cada [lançamento](https://github.com/DarkGooden/uptime/releases) do GitHub, como `.zip` de pack da CurseForge, que se abre na **app da CurseForge** ou no **Prism Launcher** (Adicionar instância → Importar). Problemas e opiniões sobre o ritmo vão para os [Issues](https://github.com/DarkGooden/uptime/issues).
+Os dois packs estão em **beta**: o servidor arranca, as quests carregam e o Uptime foi jogado de ponta a ponta no playtest 6 (até ao Mainframe Exascale e ao dia sem falhas). Estão na **CurseForge** (projetos 1893291 e 1893297, à espera da moderação) e em cada [lançamento](https://github.com/DarkGooden/uptime/releases) do GitHub, como `.zip` de pack da CurseForge, que se abre na **app da CurseForge** ou no **Prism Launcher** (Adicionar instância → Importar). Problemas e opiniões sobre o ritmo vão para os [Issues](https://github.com/DarkGooden/uptime/issues).
 
 ## Construir
 
