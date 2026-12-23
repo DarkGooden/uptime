@@ -58,7 +58,7 @@ if [ "$PLAYTEST" = "--playtest" ]; then
     sleep 5
   done
 fi
-powershell -NoProfile -Command "Get-CimInstance Win32_Process | Where-Object { (\$_.Name -match 'java') -and \$_.CommandLine -match 'datacenter' -and \$_.CommandLine -notmatch 'GradleDaemon' } | ForEach-Object { Stop-Process -Id \$_.ProcessId -Force }" || true
+powershell -NoProfile -Command "Get-CimInstance Win32_Process | Where-Object { (\$_.Name -match 'java') -and \$_.CommandLine -match 'datacenter' -and \$_.CommandLine -notmatch 'GradleDaemon' -and \$_.CommandLine -notmatch 'datacenter-host' } | ForEach-Object { Stop-Process -Id \$_.ProcessId -Force }" || true
 sleep 3
 echo "--- errors"; grep -E "/ERROR\]|Exception|Missing or unsupported" "$LOG" | grep -v "No key layers" | cut -c1-260 | head -25
 echo "--- quests"
