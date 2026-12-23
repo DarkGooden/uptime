@@ -5,8 +5,10 @@
 'use strict'
 const { client } = require('./rcon')
 const J = s => { try { return JSON.parse(s) } catch { return { ok: false, error: s } } }
-const FURNACES = ['-11 64 19', '-11 64 20', '-11 64 21', '-11 64 22', '-11 64 23', '-11 64 24']
-const STAND = '-10 64 20'
+// the base furnaces and where to stand: env SMELT_FURNACES="x y z;x y z;..." and SMELT_STAND="x y z" (default: playtest 6's base)
+const FURNACES = (process.env.SMELT_FURNACES || '-11 64 19;-11 64 20;-11 64 21;-11 64 22;-11 64 23;-11 64 24').split(';').map(s => s.trim())
+const STAND = process.env.SMELT_STAND || '-10 64 20'
+const FUEL = process.env.SMELT_FUEL || 'minecraft:coal'   // any furnace fuel the bot carries
 const [input, countArg, output] = process.argv.slice(2)
 const sleep = ms => new Promise(r => setTimeout(r, ms))
 
@@ -22,7 +24,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms))
     if (left <= 0) break
     const r = await bot(`insert ${f} ${input} ${Math.min(each, left)} up`)
     left -= r.inserted || 0
-    await bot(`insert ${f} minecraft:coal ${Math.ceil(Math.min(each, 64) / 8) + 1} north`)
+    await bot(`insert ${f} ${FUEL} ${Math.ceil(Math.min(each, 64) / 8) + 1} north`)
   }
   let got = 0, idle = 0, stuck = 0
   while (idle < 3 && stuck < 4) {
@@ -34,7 +36,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms))
       if (items['0']) {
         busy = true
         if (!items['1'] && !/lit=true/.test((await bot(`block ${f}`)).state || '')) {   // out of fuel: top it up
-          const r = await bot(`insert ${f} minecraft:coal 4 north`)
+          const r = await bot(`insert ${f} ${FUEL} 4 north`)
           if (!r.inserted) starving = true
         }
       }

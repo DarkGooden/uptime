@@ -8,6 +8,8 @@ const [filter, count = '16', radius = '16'] = process.argv.slice(2)
 const yi = process.argv.indexOf('-y')
 const yMin = yi > 0 ? Number(process.argv[yi + 1]) : -64, yMax = yi > 0 ? Number(process.argv[yi + 2]) : 320
 const avoid = (process.env.GATHER_AVOID || '').split(/\s+/).filter(Boolean).map(Number)
+// GATHER_KEEP="regex": rubble the player is collecting on purpose (netherrack, magma...), never thrown away
+const KEEP = process.env.GATHER_KEEP ? new RegExp(process.env.GATHER_KEEP) : null
 const J = s => { try { return JSON.parse(s) } catch { return { ok: false, raw: s } } }
 
 ;(async () => {
@@ -15,12 +17,12 @@ const J = s => { try { return JSON.parse(s) } catch { return { ok: false, raw: s
   const bot = async a => J(await c.cmd('dcbot ' + a))
   let got = 0, misses = 0, skip = new Set()
   const NATURAL = /^minecraft:(.*(dirt|grass_block|stone|deepslate|tuff|granite|diorite|andesite|gravel|sand|clay|snow|ice|leaves|log|netherrack|basalt|calcite|terracotta|moss|mud|podzol|mycelium|ore|kelp|seagrass))|^[a-z_]+:.*_ore$/
-  const RUBBLE = /^(create:(limestone|asurine|crimsite|ochrum|veridium|scorchia|scoria)$)|^minecraft:(dirt|cobblestone|cobbled_deepslate|tuff|granite|diorite|andesite|calcite|smooth_basalt|netherrack|stone|deepslate|dripstone_block|pointed_dripstone|snow_block|ice|packed_ice|sandstone|terracotta|blackstone|basalt|magma_block|.*_flower|cornflower|dandelion|poppy|wheat_seeds|rotten_flesh)$/
+  const RUBBLE = /^(create:(limestone|asurine|crimsite|ochrum|veridium|scorchia|scoria)$)|^minecraft:(dirt|cobblestone|cobbled_deepslate|tuff|granite|diorite|andesite|calcite|smooth_basalt|netherrack|stone|deepslate|dripstone_block|pointed_dripstone|snow_block|ice|packed_ice|sandstone|terracotta|blackstone|basalt|.*_flower|cornflower|dandelion|poppy|wheat_seeds|rotten_flesh)$/
   const dropRubble = async () => {   // keep a stack of cobblestone for building
     const inv = await bot('inv'); let freed = 0
     for (const [id, n] of Object.entries(inv.items || {})) {
-      if (id.includes(filter) || !RUBBLE.test(id)) continue
-      const keep = (id === 'minecraft:cobblestone' || id === 'minecraft:netherrack') ? 16 : 0
+      if (id.includes(filter) || !RUBBLE.test(id) || (KEEP && KEEP.test(id))) continue
+      const keep = id === 'minecraft:cobblestone' ? 16 : id === 'minecraft:netherrack' ? 64 : 0
       if (n > keep) { await bot(`drop ${id} ${n - keep}`); freed++ }
     }
     return freed
