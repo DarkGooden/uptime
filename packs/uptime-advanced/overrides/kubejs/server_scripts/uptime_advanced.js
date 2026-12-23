@@ -60,6 +60,9 @@ function addEarly(event, tag) {
 
 ServerEvents.recipes(event => {
   addEarly(event, 'Uptime Advanced')
+  // one bronze: the datacenter's alloy furnace bronze and Modern Industrialization's trade 1 for 1 (playtest 7)
+  event.shapeless('modern_industrialization:bronze_ingot', ['datacenter:bronze_ingot']).id('uptime:bronze_to_mi')
+  event.shapeless('datacenter:bronze_ingot', ['modern_industrialization:bronze_ingot']).id('uptime:bronze_from_mi')
   UPTIME_TIES.forEach(t => event.replaceInput({ output: t[0] }, t[1], t[2]))
   Object.keys(UPTIME_REWRITES).forEach(id => {
     event.remove({ id: id })

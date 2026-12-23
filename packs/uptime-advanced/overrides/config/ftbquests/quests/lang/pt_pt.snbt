@@ -331,6 +331,7 @@
 	quest.2598E55B2732FCD2.title: "Sangue Frio"
 	quest.26CB1992A45CFEF6.quest_desc: [
 		"Cobre e estanho dão &bbronze&r, o metal das máquinas a vapor."
+		"O bronze do datacenter (forno de ligas) troca-se por este na mesa de trabalho, 1 por 1, e ao contrário."
 	]
 	quest.26CB1992A45CFEF6.title: "Bronze"
 	quest.2759308EC7C42DBB.quest_desc: [
@@ -374,6 +375,7 @@
 	quest.2CA00B5183186403.title: "Sem Interrupções"
 	quest.2D4EE80BA090837F.quest_desc: [
 		"Com bronze fazes a &bMontadora&r e o &bReator Químico&r: daqui saem placas, RAM e discos."
+		"O Reator Químico leva 2 &bsuportes de poções&r, que pedem varas de blaze: vai a uma fortaleza do Nether antes."
 	]
 	quest.2D4EE80BA090837F.title: "Linha de Montagem"
 	quest.2D6C29C1693050D0.quest_desc: [
@@ -822,6 +824,8 @@
 	quest.76A12B2B23211A4F.title: "Grande Reator"
 	quest.76E2CEA3156F4B0C.quest_desc: [
 		"O &bForno de Coque&r (27 tijolos de coque, 3×3×3) transforma carvão em coque e creosoto."
+		"Carvão solto rende mal (16 carvão → 1 coque). Usa &bblocos de carvão&r: 2 dão 1 bloco de coque, que são 9 coques."
+		"O forno para quando o tanque de creosoto enche: tira-o com baldes. Serve para a madeira tratada."
 	]
 	quest.76E2CEA3156F4B0C.title: "Coque"
 	quest.7817CCAE816CA779.quest_desc: [
