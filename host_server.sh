@@ -3,6 +3,8 @@
 # runs in test/<pack>-host. Port 25565 on this machine only; reach it from outside through a tunnel such as playit.gg
 # so the home IP stays private. Stays in the foreground; the log goes to test/<pack>-host/boot.log.
 # Usage: JAVA_HOME=<jdk21> ./host_server.sh <pack id> [--fresh]
+# DATACENTER_DIR=<dir> runs the mod from another checkout, e.g. a worktree at the released tag, so work on ../datacenter
+# never touches the running server.
 # Add players with "whitelist add <name>" in the server console (or ops.json/whitelist.json before starting).
 set -uo pipefail
 cd "$(dirname "$0")"
@@ -20,4 +22,4 @@ if [ ! -f "$DIR/server.properties" ]; then
     "$(python -c "import json;print(json.load(open('packs/$PACK/pack.json'))['name'] + ' ' + json.load(open('packs/$PACK/pack.json'))['version'])")" \
     > "$DIR/server.properties"
 fi
-cd ../datacenter && exec ./gradlew runServer -PserverDir="$DIR" > "$DIR/boot.log" 2>&1
+cd "${DATACENTER_DIR:-../datacenter}" && exec ./gradlew runServer -PserverDir="$DIR" > "$DIR/boot.log" 2>&1
