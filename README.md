@@ -1,6 +1,6 @@
 # Uptime e Uptime Advanced
 
-Dois modpacks para **Minecraft 1.21.1 / NeoForge** construídos à volta do [Advanced Datacenter](https://github.com/DarkGooden/datacenter).
+Dois modpacks para **Minecraft 1.21.1 / NeoForge** construídos à volta do [Advanced Datacenter](https://github.com/DarkGooden/datacenter). Instalam-se pela CurseForge: [Uptime](https://www.curseforge.com/minecraft/modpacks/uptime) e [Uptime Advanced](https://www.curseforge.com/minecraft/modpacks/uptime-advanced).
 
 | | **Uptime** | **Uptime Advanced** |
 |---|---|---|
@@ -19,7 +19,7 @@ A lista completa e as versões estão em `packs/<pack>/MODS.md`.
 
 ## Instalar (beta)
 
-Os dois packs estão em **beta**: o servidor arranca, as quests carregam e o Uptime foi jogado de ponta a ponta no playtest 6 (até ao Mainframe Exascale e ao dia sem falhas). Estão na **CurseForge** (projetos 1893291 e 1893297, à espera da moderação) e em cada [lançamento](https://github.com/DarkGooden/uptime/releases) do GitHub, como `.zip` de pack da CurseForge, que se abre na **app da CurseForge** ou no **Prism Launcher** (Adicionar instância → Importar). Problemas e opiniões sobre o ritmo vão para os [Issues](https://github.com/DarkGooden/uptime/issues).
+Os dois packs estão em **beta**: o servidor arranca, as quests carregam e o Uptime foi jogado de ponta a ponta no playtest 6 (até ao Mainframe Exascale e ao dia sem falhas). Estão na **CurseForge**, aprovados: [Uptime](https://www.curseforge.com/minecraft/modpacks/uptime) e [Uptime Advanced](https://www.curseforge.com/minecraft/modpacks/uptime-advanced), e em cada [lançamento](https://github.com/DarkGooden/uptime/releases) do GitHub, como `.zip` de pack da CurseForge, que se abre na **app da CurseForge** ou no **Prism Launcher** (Adicionar instância → Importar). Problemas e opiniões sobre o ritmo vão para os [Issues](https://github.com/DarkGooden/uptime/issues).
 
 ## Construir
 
