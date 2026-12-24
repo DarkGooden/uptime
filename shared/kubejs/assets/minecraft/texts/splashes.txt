@@ -1,0 +1,42 @@
+Five nines!
+Have you tried turning it off and on again?
+It works on my machine!
+Now with hot aisles!
+Cold aisle, hot aisle, happy customers!
+RAID is not a backup!
+Never deploy on a Friday!
+Uptime is a lifestyle!
+99.999% of the time, it works every time!
+Ask the NOC!
+Powered by coal and optimism!
+Have you checked the cables?
+It's always DNS!
+Customers pay, racks heat up!
+Keep calm and check the SLA!
+Mind the brownout!
+Fans go brrr!
+Now with real heat!
+Redundant power supplies!
+Hot spares included!
+No single point of failure!
+Scheduled maintenance tonight!
+The cloud is just someone else's rack!
+All systems nominal!
+Smoke test passed... literally!
+Blinkenlights!
+Rack it, stack it, ship it!
+Latency is the enemy!
+Tape is not dead!
+Rebuilding array, please wait!
+Exascale or bust!
+Pager duty at 3 AM!
+Zero downtime migration!
+Better than a server closet!
+Now in 2U!
+The liquidator says hi!
+Built from a bankrupt hosting company!
+Fiber all the things!
+Every emerald counts!
+Thermal throttling is a feature!
+Datacenter on the Moon? Why not!
+Check the post-mortem!

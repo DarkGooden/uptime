@@ -494,11 +494,14 @@
 	]
 	quest.4C95D7FB96C09DBB.title: "Rack de Servidores"
 	quest.4CCDA49060A81CA3.quest_desc: [
-		"Constróis um &bdatacenter a sério&r: racks, servidores, energia, calor e clientes que pagam."
+		"&bDe:&r o Liquidatário · &bAssunto:&r A sua herança"
+		"Caro herdeiro, a &bUptime Hosting&r faliu. Os clientes foram-se, a equipa foi-se e os credores levaram quase tudo."
+		"O que sobra é seu: uma sala de servidores em ruínas ao lado do ponto de partida, dois racks que já não arrancam e um baú com o que ninguém quis. A minha carta está no atril."
+		"Se quiser recomeçar, faça um &bdatacenter a sério&r: racks, servidores, energia, calor e clientes que pagam. E que nunca vá abaixo."
 		""
 		"O modo é &bCASUAL&r: um rack quente desliga-se até arrefecer, sem perder nada."
 		""
-		"O Manual (item) e o JEI explicam cada bloco. Marca esta quest para começar."
+		"O Manual (item) e o JEI explicam cada bloco. Marque esta quest para assinar a herança."
 		"Cada quest tem um link para a página do &bguia&r que explica o assunto; no inventário, segura &bG&r sobre um item."
 		"{\"text\": \"» Guia: começar aqui\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:index.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
 	]

@@ -4,16 +4,12 @@ A Portuguese line missing here fails the build: add its translation."""
 
 EN = {
     # 1 · Garage
-    "Constróis um **datacenter a sério**: racks, servidores, energia, calor e clientes que pagam.":
-        "You build a **real datacenter**: racks, servers, power, heat and paying customers.",
     "O modo é **CASUAL**: um rack quente desliga-se até arrefecer, sem perder nada.":
         "The mode is **CASUAL**: a hot rack shuts down until it cools, losing nothing.",
     "O modo é **HARDCORE**: um rack quente corrompe dados e queima peças, e os clientes saem à 2.ª falha.":
         "The mode is **HARDCORE**: a hot rack corrupts data and burns parts, and customers leave after the 2nd outage.",
     "As receitas são **realistas**: placas, CPUs, RAM e discos só saem das máquinas.":
         "Recipes are **realistic**: boards, CPUs, RAM and disks only come out of machines.",
-    "O Manual (item) e o JEI explicam cada bloco. Marca esta quest para começar.":
-        "The Manual (item) and JEI explain every block. Check this quest to start.",
     "Tudo no datacenter gasta FE. O **Gerador a Combustão** queima carvão e chega para começar.":
         "Everything in the datacenter uses FE. The **Combustion Generator** burns coal and is enough to start.",
     "Tudo gasta FE. O **Gerador a Combustão** queima carvão e chega para começar.":

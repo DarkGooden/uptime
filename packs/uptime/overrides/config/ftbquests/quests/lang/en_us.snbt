@@ -494,11 +494,14 @@
 	]
 	quest.4C95D7FB96C09DBB.title: "Server Rack"
 	quest.4CCDA49060A81CA3.quest_desc: [
-		"You build a &breal datacenter&r: racks, servers, power, heat and paying customers."
+		"&bFrom:&r the Liquidator · &bSubject:&r Your inheritance"
+		"Dear heir, &bUptime Hosting&r has gone bankrupt. The customers left, the staff left and the creditors took nearly everything."
+		"What remains is yours: a ruined server room next to the world spawn, two racks that no longer boot and a chest of what nobody wanted. My letter is on the lectern."
+		"If you mean to start again, build a &breal datacenter&r: racks, servers, power, heat and paying customers. And never let it go down."
 		""
 		"The mode is &bCASUAL&r: a hot rack shuts down until it cools, losing nothing."
 		""
-		"The Manual (item) and JEI explain every block. Check this quest to start."
+		"The Manual (item) and JEI explain every block. Check this quest to sign for the inheritance."
 		"Every quest links to the &bguide&r page that explains it; in the inventory, hold &bG&r over an item."
 		"{\"text\": \"» Guide: start here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:index.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
 	]

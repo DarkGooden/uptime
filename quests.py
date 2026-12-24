@@ -62,18 +62,38 @@ def server_quests(hard, pos, deps):
     ]
 
 
+# The story start (shared/kubejs/server_scripts/uptime_story.js builds the ruin and the letter on a new world): the
+# welcome quest reads as the liquidator's email. Lore only: the quest still just asks for a checkmark.
+LIQUIDATOR_EMAIL = [
+    ("**De:** o Liquidatário · **Assunto:** A sua herança",
+     "**From:** the Liquidator · **Subject:** Your inheritance"),
+    ("Caro herdeiro, a **Uptime Hosting** faliu. Os clientes foram-se, a equipa foi-se e os credores levaram quase tudo.",
+     "Dear heir, **Uptime Hosting** has gone bankrupt. The customers left, the staff left and the creditors took nearly everything."),
+    ("O que sobra é seu: uma sala de servidores em ruínas ao lado do ponto de partida, dois racks que já não arrancam "
+     "e um baú com o que ninguém quis. A minha carta está no atril.",
+     "What remains is yours: a ruined server room next to the world spawn, two racks that no longer boot "
+     "and a chest of what nobody wanted. My letter is on the lectern."),
+    ("Se quiser recomeçar, faça um **datacenter a sério**: racks, servidores, energia, calor e clientes que pagam. "
+     "E que nunca vá abaixo.",
+     "If you mean to start again, build a **real datacenter**: racks, servers, power, heat and paying customers. "
+     "And never let it go down."),
+]
+LIQUIDATOR_SIGN = ("O Manual (item) e o JEI explicam cada bloco. Marque esta quest para assinar a herança.",
+                   "The Manual (item) and JEI explain every block. Check this quest to sign for the inheritance.")
+
+
 def garage(hard):
     if hard:
         return garage_hard()
     return ch("garage", "1 · Garagem", "1 · Garage", "datacenter:server_rack", sub=GOAL_GARAGE, quests=[
         q("welcome", (0, 0), "datacenter:manual", "Welcome to Uptime", "Bem-vindo ao Uptime",
-          ["Constróis um **datacenter a sério**: racks, servidores, energia, calor e clientes que pagam.",
+          [*LIQUIDATOR_EMAIL,
            "",
            "O modo é **" + ("HARDCORE" if hard else "CASUAL") + "**: " +
            ("um rack quente corrompe dados e queima peças, e os clientes saem à 2.ª falha."
             if hard else "um rack quente desliga-se até arrefecer, sem perder nada."),
            "",
-           "O Manual (item) e o JEI explicam cada bloco. Marca esta quest para começar.",
+           LIQUIDATOR_SIGN,
            ("Cada quest tem um link para a página do **guia** que explica o assunto; no inventário, segura **G** sobre um item.",
             "Every quest links to the **guide** page that explains it; in the inventory, hold **G** over an item."),
            guide("index", "começar aqui", "start here")],
@@ -134,12 +154,12 @@ def garage_hard():
     """REALISTIC recipes: circuit boards come out of the Chemical Reactor, so the machines come before the network."""
     return ch("garage", "1 · Garagem", "1 · Garage", "datacenter:server_rack", sub=GOAL_GARAGE, quests=[
         q("welcome", (0, 0), "datacenter:manual", "Welcome to Uptime", "Bem-vindo ao Uptime",
-          ["Constróis um **datacenter a sério**: racks, servidores, energia, calor e clientes que pagam.",
+          [*LIQUIDATOR_EMAIL,
            "",
            "O modo é **HARDCORE**: um rack quente corrompe dados e queima peças, e os clientes saem à 2.ª falha.",
            "As receitas são **realistas**: placas, CPUs, RAM e discos só saem das máquinas.",
            "",
-           "O Manual (item) e o JEI explicam cada bloco. Marca esta quest para começar.",
+           LIQUIDATOR_SIGN,
            ("Cada quest tem um link para a página do **guia** que explica o assunto; no inventário, segura **G** sobre um item.",
             "Every quest links to the **guide** page that explains it; in the inventory, hold **G** over an item."),
            guide("index", "começar aqui", "start here")],
