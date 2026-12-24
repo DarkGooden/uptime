@@ -12,7 +12,7 @@
 		{
 			id: "5E0C147C7FAEB1BC"
 			linked_quest: "24E76213A198AD5A"
-			x: -3.5d
+			x: -4.375d
 			y: 3.0d
 			shape: ""
 			size: 1.0d
@@ -21,7 +21,7 @@
 		{
 			id: "124D5D7E20283022"
 			linked_quest: "5F6018EDDA34D1DB"
-			x: -3.5d
+			x: -4.375d
 			y: 4.5d
 			shape: ""
 			size: 1.0d
@@ -31,7 +31,7 @@
 	quests: [
 		{
 			id: "2598E55B2732FCD2"
-			x: -5.25d
+			x: -6.125d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
@@ -61,7 +61,7 @@
 		}
 		{
 			id: "4941371BD58AD6C5"
-			x: -3.5d
+			x: -4.375d
 			y: 1.5d
 			shape: "circle"
 			size: 1.0d
@@ -90,7 +90,7 @@
 		}
 		{
 			id: "24BAE056E0CC7305"
-			x: -3.5d
+			x: -4.375d
 			y: 0.0d
 			shape: "rsquare"
 			size: 1.0d
@@ -126,7 +126,7 @@
 		}
 		{
 			id: "2D6C29C1693050D0"
-			x: -3.5d
+			x: -4.375d
 			y: -1.5d
 			shape: "circle"
 			size: 1.0d
@@ -159,7 +159,7 @@
 		}
 		{
 			id: "59C8BBA6AC5D4AA5"
-			x: -1.75d
+			x: -2.625d
 			y: 0.0d
 			shape: "rsquare"
 			size: 1.0d
@@ -201,7 +201,7 @@
 		}
 		{
 			id: "587F9642A042C09C"
-			x: 0.0d
+			x: -0.875d
 			y: 0.0d
 			shape: "rsquare"
 			size: 1.0d
@@ -234,7 +234,7 @@
 		}
 		{
 			id: "36D14FC551A7A7F7"
-			x: 1.75d
+			x: 0.875d
 			y: 1.5d
 			shape: "circle"
 			size: 1.0d
@@ -276,7 +276,7 @@
 		}
 		{
 			id: "087F92DA7E45C52C"
-			x: 1.75d
+			x: 0.875d
 			y: 0.0d
 			shape: "rsquare"
 			size: 1.0d
@@ -309,7 +309,7 @@
 		}
 		{
 			id: "07AE772E6608DAFB"
-			x: 3.5d
+			x: 2.625d
 			y: -1.5d
 			shape: "circle"
 			size: 1.0d
@@ -345,7 +345,7 @@
 		}
 		{
 			id: "7497F9D66C03773F"
-			x: 3.5d
+			x: 2.625d
 			y: 0.0d
 			shape: "rsquare"
 			size: 1.0d
@@ -381,10 +381,10 @@
 		}
 		{
 			id: "3B150625926B541A"
-			x: 5.25d
+			x: 4.375d
 			y: 0.0d
-			shape: "hexagon"
-			size: 1.5d
+			shape: "rsquare"
+			size: 1.0d
 			icon: {
 				id: "datacenter:contract_enterprise"
 				count: 1
@@ -392,6 +392,7 @@
 			dependencies: [
 				"7497F9D66C03773F"
 				"07AE772E6608DAFB"
+				"1FB549F6D4CB3ECC"
 			]
 			hide_until_deps_visible: true
 			tasks: [
@@ -413,6 +414,37 @@
 						id: "minecraft:emerald_block"
 						count: 4
 					}
+				}
+			]
+		}
+		{
+			id: "369165AC0914A234"
+			x: 6.125d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:exascale_mainframe"
+				count: 1
+			}
+			dependencies: [
+				"3B150625926B541A"
+			]
+			hide_until_deps_visible: true
+			optional: true
+			tasks: [
+				{
+					id: "54E348905A48B851"
+					type: "advancement"
+					advancement: "datacenter:stage_hyperscaler"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6DB1D81F2F1C3DA8"
+					type: "xp_levels"
+					xp_levels: 50
 				}
 			]
 		}

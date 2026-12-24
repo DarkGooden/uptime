@@ -136,6 +136,18 @@
 	]
 	quest.0504D57438EC97AD.quest_subtitle: "Post-mortem"
 	quest.0504D57438EC97AD.title: "Vendido a Mais"
+	quest.0580E07920D62B0E.quest_desc: [
+		"Num servidor com amigos, cada dono de rede tem a sua empresa. A barra lateral mostra a faturação de todas."
+		"&b/sla top&r mostra a classificação: faturação, uptime e tickets resolvidos. Quem chega primeiro a Hyperscaler?"
+	]
+	quest.0580E07920D62B0E.title: "Classificação"
+	quest.066CB3DB5AFA14DA.quest_desc: [
+		"O &bFornecedor de Hardware&r vende peças pelas esmeraldas dos clientes: cabos, ventoinhas, módulos PSU, discos."
+		"Não precisa de rede. As ofertas esgotadas são de fases que a tua empresa ainda não atingiu."
+		"Guarda uns &bmódulos PSU&r de reserva: uma fonte avariada só se arranja com um."
+		"{\"text\": \"» Guia: a tua empresa\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:contracts.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.066CB3DB5AFA14DA.title: "Compras"
 	quest.07AE772E6608DAFB.quest_desc: [
 		"Clientes de &barmazenamento&r pagam pelo espaço livre que lhes guardas."
 	]
@@ -216,6 +228,20 @@
 		"O manual do Immersive Engineering mostra cada estrutura."
 	]
 	quest.1355E2177E3F6A9D.title: "Martelo de Engenheiro"
+	quest.13A845A3E0A76C4C.quest_desc: [
+		"A &bfonte de alimentação&r de um servidor avariou e ele foi abaixo: os núcleos dele saíram das contas."
+		"Clica no rack com um &bmódulo PSU&r para a trocar. Guarda sempre uns de reserva (o Fornecedor vende-os)."
+		"{\"text\": \"» Guia: incidentes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:incidents.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.13A845A3E0A76C4C.quest_subtitle: "Post-mortem"
+	quest.13A845A3E0A76C4C.title: "Fonte Avariada"
+	quest.14F9A1D0DFB0650F.quest_desc: [
+		"Uma &bonda de calor&r subiu 15 °C ao ar à volta dos racks durante 3 minutos."
+		"Racks que já andavam nos 60 °C passam o crítico. Arrefecimento com &bfolga&r é o que te salva: um chiller a mais, imersão, corredores fechados."
+		"{\"text\": \"» Guia: calor e arrefecimento\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:heat.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.14F9A1D0DFB0650F.quest_subtitle: "Post-mortem"
+	quest.14F9A1D0DFB0650F.title: "Onda de Calor"
 	quest.1646CF4AE55D4F29.quest_desc: [
 		"Uma falha de energia é uma falha de SLA. Os cubos de energia seguram os picos."
 	]
@@ -285,6 +311,12 @@
 		"O &bNúcleo de Teletransporte&r faz teletransportadores e, no Uptime Advanced, o &bCloud Gateway&r."
 	]
 	quest.1DD3714E879D8DF3.title: "Teletransporte"
+	quest.1FB549F6D4CB3ECC.quest_desc: [
+		"Quando os clientes tiverem pago &b240&r esmeraldas no total, a empresa passa a &bColocation&r."
+		"Os clientes &bEnterprise&r só assinam com um fornecedor de Colocation: até lá o contrato fica em espera."
+		"Escreve &b/sla&r para ver a faturação, o uptime médio e os tickets da tua empresa."
+	]
+	quest.1FB549F6D4CB3ECC.title: "Fora da Garagem"
 	quest.2038EEE6D641AF5C.quest_desc: [
 		"&bMelhorias de armazenamento&r multiplicam o que cabe numa gaveta."
 	]
@@ -297,6 +329,13 @@
 		"O &bQIO Drive Array&r guarda os discos QIO e leva &bchips controladores&r do datacenter."
 	]
 	quest.20A13DCE691C55BC.title: "QIO"
+	quest.2120025EC748F3DD.quest_desc: [
+		"Na Lua o ar está a &b−30 °C&r e em órbita a &b−40 °C&r: os racks arrefecem quase de graça."
+		"Monta uma rede lá em cima com uma Consola de Faturação e cumpre o SLA de um contrato durante um ciclo inteiro."
+		"No Nether é ao contrário: 40 °C, e em Vénus 60 °C."
+		"{\"text\": \"» Guia: calor e arrefecimento\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:heat.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.2120025EC748F3DD.title: "Uptime Fora da Terra"
 	quest.22911306C899B725.quest_desc: [
 		"Os &bblocos de engenharia ligeira&r são o esqueleto da prensa, do triturador e das outras máquinas grandes."
 	]
@@ -423,6 +462,11 @@
 		"O &bgrafite&r (carvão fundido) faz as hastes e a carcaça do reator."
 	]
 	quest.36653DB7FD7E33DB.title: "Grafite"
+	quest.369165AC0914A234.quest_desc: [
+		"&b2400&r esmeraldas pagas pelos clientes fazem da tua empresa um &bHyperscaler&r."
+		"O Fornecedor abre as ofertas de topo: CPUs Extreme, GPUs Pro, ótica EUV e netherite."
+	]
+	quest.369165AC0914A234.title: "Empresa Hyperscaler"
 	quest.36B48F7CFB5C13C9.quest_desc: [
 		"O disco que meteste no array ficou como &bhot spare&r: o volume já tinha dados, por isso não cresce."
 		"O spare entra sozinho quando um disco morre. Para mais espaço, monta &boutro array&r."
@@ -463,6 +507,7 @@
 	quest.3ABD6205837EAD75.title: "Forno de Coque"
 	quest.3B150625926B541A.quest_desc: [
 		"O contrato mais exigente e o que paga melhor. Nada pode falhar."
+		"Só corre quando a empresa é &bColocation&r; antes disso fica em espera na consola."
 	]
 	quest.3B150625926B541A.title: "Enterprise"
 	quest.3B8E8C3403E28A23.quest_desc: [
@@ -498,6 +543,13 @@
 		"{\"text\": \"» Guia: armazenamento\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:storage.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
 	]
 	quest.40CB66236FE0CB8C.title: "Discos e RAID"
+	quest.420A0E6521A44DBC.quest_desc: [
+		"Alguma coisa &broeu um cabo de fibra&r. Se era o único caminho, metade da rede ficou isolada."
+		"Volta a pôr o cabo. Melhor ainda: liga os racks por &bdois caminhos&r, e um corte deixa de ser um incidente."
+		"{\"text\": \"» Guia: incidentes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:incidents.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.420A0E6521A44DBC.quest_subtitle: "Post-mortem"
+	quest.420A0E6521A44DBC.title: "Fibra Cortada"
 	quest.42675C9BB372D117.quest_desc: [
 		"A &bCarcaça de Aço&r é a base de todas as máquinas do Mekanism."
 	]
@@ -526,6 +578,7 @@
 	quest.456238A521C9D1DA.quest_desc: [
 		"Num datacenter a sério, cada falha acaba num &bpost-mortem&r: o que aconteceu, porquê, e o que muda."
 		"Este capítulo começa vazio. Quando algo correr mal, aparece aqui uma quest a explicar o que foi."
+		"Com contratos a correr, de vez em quando chega um &bticket&r no chat: um incidente com prazo. &b/sla tickets&r mostra os abertos."
 		"{\"text\": \"» Guia: incidentes\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:incidents.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
 	]
 	quest.456238A521C9D1DA.title: "Post-Mortems sem Culpados"
@@ -813,6 +866,13 @@
 		"No Uptime Advanced leva aço (Immersive Engineering) e circuitos avançados (Mekanism)."
 	]
 	quest.7311006C33AC0C9E.title: "O Controlador"
+	quest.7351C20582DD0F63.quest_desc: [
+		"Os geradores &bdispararam&r: durante 90 segundos só as baterias alimentaram o controlador."
+		"Sem &bBanco de Baterias&r ligado ao controlador, o buffer dele acaba e a rede cai. Com uma bateria carregada, nem dás por isso."
+		"{\"text\": \"» Guia: energia\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:power.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Abrir o guia do Advanced Datacenter\"}}"
+	]
+	quest.7351C20582DD0F63.quest_subtitle: "Post-mortem"
+	quest.7351C20582DD0F63.title: "Disparo dos Geradores"
 	quest.744DCCFC40160583.quest_desc: [
 		"O &bAlto-Forno Elétrico&r com &bbobinas de cuproníquel&r funde as ligas difíceis."
 	]

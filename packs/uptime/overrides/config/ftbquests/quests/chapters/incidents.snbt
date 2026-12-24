@@ -183,9 +183,9 @@
 		{
 			id: "36B48F7CFB5C13C9"
 			x: 0.0d
-			y: 0.0d
-			shape: "hexagon"
-			size: 1.5d
+			y: 6.0d
+			shape: "circle"
+			size: 1.0d
 			icon: {
 				id: "datacenter:hdd_drive"
 				count: 1
@@ -205,6 +205,127 @@
 					id: "09FB3EEDCA10BD8A"
 					type: "xp_levels"
 					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "14F9A1D0DFB0650F"
+			x: 0.0d
+			y: -6.0d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:chiller"
+				count: 1
+			}
+			invisible: true
+			invisible_until_tasks: 1
+			tasks: [
+				{
+					id: "177C4DF2798C3C0B"
+					type: "advancement"
+					advancement: "datacenter:incident_heat_wave"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0753108B87232254"
+					type: "item"
+					item: {
+						id: "datacenter:cooling_fan"
+						count: 2
+					}
+				}
+			]
+		}
+		{
+			id: "7351C20582DD0F63"
+			x: 0.0d
+			y: 7.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:battery_bank"
+				count: 1
+			}
+			invisible: true
+			invisible_until_tasks: 1
+			tasks: [
+				{
+					id: "47B8D9B9257E3761"
+					type: "advancement"
+					advancement: "datacenter:incident_grid_fault"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "65BD4CB483ECABD6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+		}
+		{
+			id: "13A845A3E0A76C4C"
+			x: 0.0d
+			y: -7.5d
+			shape: "circle"
+			size: 1.0d
+			icon: {
+				id: "datacenter:psu_module"
+				count: 1
+			}
+			invisible: true
+			invisible_until_tasks: 1
+			tasks: [
+				{
+					id: "35939125DD75367C"
+					type: "advancement"
+					advancement: "datacenter:incident_psu_fault"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0908CFE6F8372001"
+					type: "item"
+					item: {
+						id: "datacenter:psu_module"
+						count: 2
+					}
+				}
+			]
+		}
+		{
+			id: "420A0E6521A44DBC"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:fiber_cable"
+				count: 1
+			}
+			invisible: true
+			invisible_until_tasks: 1
+			tasks: [
+				{
+					id: "173956D1DAF03783"
+					type: "advancement"
+					advancement: "datacenter:incident_fiber_cut"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2F6F19B543596C61"
+					type: "item"
+					item: {
+						id: "datacenter:fiber_cable"
+						count: 16
+					}
 				}
 			]
 		}

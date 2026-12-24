@@ -476,3 +476,26 @@ sounds = true
 	# Default: 10
 	# Range: 1 ~ 600
 	cryptoCloudMinutes = 10
+
+[ambient]
+	#Air temperature per dimension (see the mod's wiki): cold on the Moon and in orbit, hot in the Nether and on Venus.
+	ambientDimensions = ["minecraft:the_nether=40", "minecraft:the_end=10", "ad_astra:moon=-30", "ad_astra:mars=-20", "ad_astra:glacio=-25", "ad_astra:mercury=50", "ad_astra:venus=60", "ad_astra:earth_orbit=-40", "ad_astra:moon_orbit=-40", "ad_astra:mars_orbit=-40", "ad_astra:venus_orbit=-40", "ad_astra:mercury_orbit=-40", "ad_astra:glacio_orbit=-40"]
+	biomeAmbient = true
+
+[incidents]
+	#Random incidents with a ticket (heat wave, generator trip, failed PSU, cut fibre) on networks that run contracts.
+	incidents = true
+	incidentEvery = 2400
+	incidentCooldown = 900
+	incidentKinds = ["heat_wave", "grid_fault", "psu_fault", "fiber_cut"]
+	heatWaveDegrees = 15.0
+	heatWaveSeconds = 180
+	gridFaultSeconds = 90
+	incidentDeadline = 300
+
+[company]
+	#Company stages by total paid (customers pay more in this pack than the mod's defaults).
+	colocationRevenue = 240
+	hyperscalerRevenue = 2400
+	stageGating = true
+	leaderboardSidebar = true

@@ -13,7 +13,7 @@
 		{
 			id: "622A5B10C8538EF3"
 			x: -0.875d
-			y: 0.0d
+			y: -0.75d
 			shape: "hexagon"
 			size: 1.5d
 			icon: {
@@ -59,9 +59,9 @@
 		{
 			id: "0B05E9E7C2F953E7"
 			x: 0.875d
-			y: 0.0d
-			shape: "hexagon"
-			size: 1.5d
+			y: 0.75d
+			shape: "circle"
+			size: 1.0d
 			icon: {
 				id: "datacenter:wireless_terminal"
 				count: 1
@@ -83,6 +83,44 @@
 					id: "2ABF9F05E82186CA"
 					type: "xp_levels"
 					xp_levels: 20
+				}
+			]
+		}
+		{
+			id: "2120025EC748F3DD"
+			x: 0.875d
+			y: -0.75d
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				id: "datacenter:billing_console"
+				count: 1
+			}
+			dependencies: [
+				"622A5B10C8538EF3"
+			]
+			hide_until_deps_visible: true
+			tasks: [
+				{
+					id: "2FC22FE03F4F0F97"
+					type: "advancement"
+					advancement: "datacenter:offworld"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "73CBDC4D478A46C4"
+					type: "item"
+					item: {
+						id: "minecraft:emerald_block"
+						count: 2
+					}
+				}
+				{
+					id: "60D41F53BCA80A40"
+					type: "xp_levels"
+					xp_levels: 50
 				}
 			]
 		}

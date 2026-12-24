@@ -136,6 +136,18 @@
 	]
 	quest.0504D57438EC97AD.quest_subtitle: "Post-mortem"
 	quest.0504D57438EC97AD.title: "Oversold"
+	quest.0580E07920D62B0E.quest_desc: [
+		"On a server with friends, every network owner runs a company. The sidebar shows everyone's revenue."
+		"&b/sla top&r shows the leaderboard: revenue, uptime and tickets met. Who reaches Hyperscaler first?"
+	]
+	quest.0580E07920D62B0E.title: "League Table"
+	quest.066CB3DB5AFA14DA.quest_desc: [
+		"The &bHardware Supplier&r sells parts for your customers' emeralds: cables, fans, PSU modules, drives."
+		"It needs no network. Sold-out offers belong to stages your company has not reached yet."
+		"Keep a few spare &bPSU modules&r: a failed power supply is only fixed with one."
+		"{\"text\": \"» Guide: your company\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:contracts.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.066CB3DB5AFA14DA.title: "Procurement"
 	quest.07AE772E6608DAFB.quest_desc: [
 		"&bStorage&r customers pay for the free space you keep for them."
 	]
@@ -216,6 +228,20 @@
 		"Immersive Engineering's manual shows every structure."
 	]
 	quest.1355E2177E3F6A9D.title: "Engineer's Hammer"
+	quest.13A845A3E0A76C4C.quest_desc: [
+		"A server's &bpower supply&r failed and it went down: its cores left the count."
+		"Click the rack with a &bPSU module&r to swap it. Always keep a few spares (the Supplier sells them)."
+		"{\"text\": \"» Guide: incidents\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:incidents.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.13A845A3E0A76C4C.quest_subtitle: "Post-mortem"
+	quest.13A845A3E0A76C4C.title: "Dead PSU"
+	quest.14F9A1D0DFB0650F.quest_desc: [
+		"A &bheat wave&r added 15 °C to the air around your racks for 3 minutes."
+		"Racks already running at 60 °C cross the critical line. Cooling with &bheadroom&r is what saves you: one more chiller, immersion, closed aisles."
+		"{\"text\": \"» Guide: heat and cooling\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:heat.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.14F9A1D0DFB0650F.quest_subtitle: "Post-mortem"
+	quest.14F9A1D0DFB0650F.title: "Heat Wave"
 	quest.1646CF4AE55D4F29.quest_desc: [
 		"A power outage is an SLA breach. Energy cubes absorb the spikes."
 	]
@@ -285,6 +311,12 @@
 		"The &bTeleportation Core&r makes teleporters and, in Uptime Advanced, the &bCloud Gateway&r."
 	]
 	quest.1DD3714E879D8DF3.title: "Teleportation"
+	quest.1FB549F6D4CB3ECC.quest_desc: [
+		"Once your customers have paid &b240&r emeralds in all, your company becomes a &bColocation&r provider."
+		"&bEnterprise&r customers only sign with a Colocation provider: until then the contract stays on hold."
+		"Type &b/sla&r to see your company's revenue, average uptime and tickets."
+	]
+	quest.1FB549F6D4CB3ECC.title: "Out of the Garage"
 	quest.2038EEE6D641AF5C.quest_desc: [
 		"&bStorage upgrades&r multiply what fits in a drawer."
 	]
@@ -297,6 +329,13 @@
 		"The &bQIO Drive Array&r holds QIO drives and takes the datacenter's &bcontroller chips&r."
 	]
 	quest.20A13DCE691C55BC.title: "QIO"
+	quest.2120025EC748F3DD.quest_desc: [
+		"On the Moon the air is &b−30 °C&r and in orbit &b−40 °C&r: racks cool almost for free."
+		"Build a network up there with a Billing Console and meet a contract's SLA for a whole cycle."
+		"The Nether is the opposite: 40 °C, and Venus 60 °C."
+		"{\"text\": \"» Guide: heat and cooling\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:heat.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.2120025EC748F3DD.title: "Off-World Uptime"
 	quest.22911306C899B725.quest_desc: [
 		"&bLight engineering blocks&r are the frame of the press, the crusher and the other big machines."
 	]
@@ -423,6 +462,11 @@
 		"&bGraphite&r (smelted coal) makes the reactor's rods and casing."
 	]
 	quest.36653DB7FD7E33DB.title: "Graphite"
+	quest.369165AC0914A234.quest_desc: [
+		"&b2400&r emeralds paid by your customers make your company a &bHyperscaler&r."
+		"The Supplier opens its top offers: Extreme CPUs, Pro GPUs, EUV optics and netherite."
+	]
+	quest.369165AC0914A234.title: "Hyperscale Company"
 	quest.36B48F7CFB5C13C9.quest_desc: [
 		"The drive you put in the array became a &bhot spare&r: the volume already held data, so it does not grow."
 		"The spare steps in when a drive dies. For more space, build &banother array&r."
@@ -463,6 +507,7 @@
 	quest.3ABD6205837EAD75.title: "Coke Oven"
 	quest.3B150625926B541A.quest_desc: [
 		"The most demanding contract, and the best paid. Nothing may fail."
+		"It only runs once your company is a &bColocation&r provider; before that it waits on the console."
 	]
 	quest.3B150625926B541A.title: "Enterprise"
 	quest.3B8E8C3403E28A23.quest_desc: [
@@ -498,6 +543,13 @@
 		"{\"text\": \"» Guide: storage\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:storage.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
 	]
 	quest.40CB66236FE0CB8C.title: "Drives and RAID"
+	quest.420A0E6521A44DBC.quest_desc: [
+		"Something &bchewed through a fibre cable&r. If it was the only path, half the network was cut off."
+		"Put the cable back. Better still: wire the racks along &btwo paths&r, and a cut stops being an incident."
+		"{\"text\": \"» Guide: incidents\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:incidents.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.420A0E6521A44DBC.quest_subtitle: "Post-mortem"
+	quest.420A0E6521A44DBC.title: "Backhoe Fade"
 	quest.42675C9BB372D117.quest_desc: [
 		"The &bSteel Casing&r is the base of every Mekanism machine."
 	]
@@ -526,6 +578,7 @@
 	quest.456238A521C9D1DA.quest_desc: [
 		"In a real datacenter, every outage ends in a &bpost-mortem&r: what happened, why, and what changes."
 		"This chapter starts empty. When something goes wrong, a quest shows up here to explain it."
+		"With contracts running, now and then a &bticket&r arrives in chat: an incident with a deadline. &b/sla tickets&r lists the open ones."
 		"{\"text\": \"» Guide: incidents\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:incidents.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
 	]
 	quest.456238A521C9D1DA.title: "Blameless Post-Mortems"
@@ -813,6 +866,13 @@
 		"In Uptime Advanced it takes steel (Immersive Engineering) and advanced circuits (Mekanism)."
 	]
 	quest.7311006C33AC0C9E.title: "The Controller"
+	quest.7351C20582DD0F63.quest_desc: [
+		"Your generators &btripped&r: for 90 seconds only the battery banks fed the controller."
+		"Without a &bBattery Bank&r wired to the controller, its buffer runs dry and the network goes down. With a charged bank you barely notice."
+		"{\"text\": \"» Guide: power\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,datacenter:guide,datacenter:power.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open the Advanced Datacenter guide\"}}"
+	]
+	quest.7351C20582DD0F63.quest_subtitle: "Post-mortem"
+	quest.7351C20582DD0F63.title: "Generator Trip"
 	quest.744DCCFC40160583.quest_desc: [
 		"The &bElectric Blast Furnace&r with &bcupronickel coils&r smelts the hard alloys."
 	]
